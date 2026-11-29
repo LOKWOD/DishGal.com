@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "ghanaian red red" in haystack or "black-eyed pea stew" in haystack:
+    if "japanese tamago sando" in haystack or "tamago sando" in haystack or "egg salad sandwich" in haystack:
+        products = [
+            ("3 quart stainless steel saucepan with lid", "3-quart saucepan", "A medium saucepan holds six eggs in one layer with at least an inch of water above them, supporting the measured 11-minute cook."),
+            ("stainless steel slotted spoon", "Slotted spoon", "A broad perforated spoon lowers eggs into boiling water and moves them directly to the ice bath with less cracking."),
+            ("10 inch serrated bread knife", "Long serrated bread knife", "A long fine-toothed blade trims crusts and cuts the very soft filled bread with gentle strokes instead of compressing the crumb."),
+        ]
+    elif "ghanaian red red" in haystack or "black-eyed pea stew" in haystack:
         products = [
             ("wide 5 quart enameled dutch oven", "Wide 5-quart Dutch oven", "A broad heavy base gives the onion and tomato room to reduce without scorching, then holds the three-cup bean simmer at a steady gentle bubble."),
             ("12 inch heavy skillet shallow frying", "Wide 12-inch heavy skillet", "A broad heat-steady surface keeps the plantain slices in one uncrowded layer and helps the measured oil stay in the 340–350°F frying range."),
@@ -2998,6 +3004,18 @@ CURATED_RECIPE_CLUSTERS = {
         "eyebrow": "West African tomato-and-chile meals by structure",
         "title": "Compare smoky Nigerian party jollof with creamy Ghanaian red red",
         "copy": "Choose Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken, or Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains; compare primary starch, protein, heat source, texture, active work and make-ahead strategy.",
+    },
+    "japanese-tamago-sando-creamy-egg-salad": {
+        "slugs": ["japanese-oyakodon-chicken-egg-steamed-rice"],
+        "eyebrow": "Japanese egg meals by format",
+        "title": "Choose a chilled sandwich or a hot rice bowl",
+        "copy": "Compare creamy tamago sando on soft white bread with savory chicken-and-egg oyakodon over rice by temperature, active time, portability, make-ahead value and defining egg texture.",
+    },
+    "japanese-oyakodon-chicken-egg-steamed-rice": {
+        "slugs": ["japanese-tamago-sando-creamy-egg-salad"],
+        "eyebrow": "Japanese egg meals by format",
+        "title": "Choose a hot rice bowl or a chilled sandwich",
+        "copy": "Compare savory chicken-and-egg oyakodon over rice with creamy tamago sando on soft white bread by temperature, active time, portability, make-ahead value and defining egg texture.",
     },
 }
 
