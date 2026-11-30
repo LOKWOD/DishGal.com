@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "japanese tamago sando" in haystack or "tamago sando" in haystack or "egg salad sandwich" in haystack:
+    if "norwegian creamy salmon" in haystack or "norwegian fish soup" in haystack or "salmon & cod fish soup" in haystack:
+        products = [
+            ("heavy 5 quart stainless steel saucepan", "Heavy 5-quart saucepan", "A broad heavy base holds the measured stock, vegetables, dairy and fish with safe headroom while maintaining the quiet simmer that keeps the pieces intact."),
+            ("instant read food thermometer thin probe", "Thin-probe instant-read thermometer", "A slim probe checks the center of the thickest salmon and cod pieces for 145°F without breaking the surrounding fish apart."),
+            ("stainless steel slotted spoon fish poaching", "Wide slotted spoon", "A broad perforated spoon portions tender salmon and cod with minimal stirring, then lets excess broth drain when checking doneness."),
+        ]
+    elif "japanese tamago sando" in haystack or "tamago sando" in haystack or "egg salad sandwich" in haystack:
         products = [
             ("3 quart stainless steel saucepan with lid", "3-quart saucepan", "A medium saucepan holds six eggs in one layer with at least an inch of water above them, supporting the measured 11-minute cook."),
             ("stainless steel slotted spoon", "Slotted spoon", "A broad perforated spoon lowers eggs into boiling water and moves them directly to the ice bath with less cracking."),
@@ -3004,6 +3010,24 @@ CURATED_RECIPE_CLUSTERS = {
         "eyebrow": "West African tomato-and-chile meals by structure",
         "title": "Compare smoky Nigerian party jollof with creamy Ghanaian red red",
         "copy": "Choose Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken, or Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains; compare primary starch, protein, heat source, texture, active work and make-ahead strategy.",
+    },
+    "norwegian-creamy-salmon-cod-fish-soup": {
+        "slugs": ["finnish-lohikeitto-salmon-potatoes-dill", "norwegian-kvaefjordkake-vanilla-cream-almond-meringue"],
+        "eyebrow": "Scandinavian menu guide",
+        "title": "Compare two Nordic fish soups, then plan a Norwegian dessert",
+        "copy": "Choose this Norwegian bowl for salmon and cod in a lightly thickened celeriac broth, or Finnish lohikeitto for salmon, potatoes and dill in a looser cream broth; add Kvæfjordkake when you need a make-ahead Norwegian celebration dessert.",
+    },
+    "finnish-lohikeitto-salmon-potatoes-dill": {
+        "slugs": ["norwegian-creamy-salmon-cod-fish-soup", "norwegian-kvaefjordkake-vanilla-cream-almond-meringue"],
+        "eyebrow": "Scandinavian soup comparison",
+        "title": "Choose Finnish salmon-potato soup or Norwegian mixed fish soup",
+        "copy": "Compare lohikeitto's salmon, potatoes and dill with a Norwegian-style combination of salmon, cod, celeriac and chives by fish mix, starch, broth body, active time and make-ahead strategy; Kvæfjordkake completes a Norwegian menu.",
+    },
+    "norwegian-kvaefjordkake-vanilla-cream-almond-meringue": {
+        "slugs": ["norwegian-creamy-salmon-cod-fish-soup", "finnish-lohikeitto-salmon-potatoes-dill"],
+        "eyebrow": "Norwegian menu planning",
+        "title": "Pair a Norwegian celebration cake with a Nordic fish soup",
+        "copy": "Plan a savory course with Norwegian creamy salmon and cod soup, compare it with Finnish salmon-potato lohikeitto, then use Kvæfjordkake as the make-ahead vanilla-cream and almond-meringue finish.",
     },
     "japanese-tamago-sando-creamy-egg-salad": {
         "slugs": ["japanese-oyakodon-chicken-egg-steamed-rice"],
