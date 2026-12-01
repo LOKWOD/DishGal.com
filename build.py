@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "norwegian creamy salmon" in haystack or "norwegian fish soup" in haystack or "salmon & cod fish soup" in haystack:
+    if "dominican mangú" in haystack or "dominican mangu" in haystack or "queso frito & salami" in haystack:
+        products = [
+            ("heavy 5 quart stainless steel stockpot", "Heavy 5-quart pot", "The measured capacity gives four large plantains room to simmer in three quarts of water without crowding or overflowing."),
+            ("stainless steel potato masher wide plate", "Wide-plate potato masher", "A broad perforated plate breaks the hot green plantains down quickly while you work in the measured butter and water before the starch firms."),
+            ("12 inch cast iron skillet", "Wide 12-inch skillet", "A broad heat-steady surface keeps the salami rounds and frying-cheese pieces in uncrowded layers so their cut faces brown instead of steam."),
+        ]
+    elif "norwegian creamy salmon" in haystack or "norwegian fish soup" in haystack or "salmon & cod fish soup" in haystack:
         products = [
             ("heavy 5 quart stainless steel saucepan", "Heavy 5-quart saucepan", "A broad heavy base holds the measured stock, vegetables, dairy and fish with safe headroom while maintaining the quiet simmer that keeps the pieces intact."),
             ("instant read food thermometer thin probe", "Thin-probe instant-read thermometer", "A slim probe checks the center of the thickest salmon and cod pieces for 145°F without breaking the surrounding fish apart."),
@@ -3010,6 +3016,24 @@ CURATED_RECIPE_CLUSTERS = {
         "eyebrow": "West African tomato-and-chile meals by structure",
         "title": "Compare smoky Nigerian party jollof with creamy Ghanaian red red",
         "copy": "Choose Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken, or Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains; compare primary starch, protein, heat source, texture, active work and make-ahead strategy.",
+    },
+    "dominican-mangu-queso-frito-salami": {
+        "slugs": ["instant-pot-dominican-style-sancocho-chicken-pork-root-vegetables", "puerto-rican-mofongo-garlic-shrimp"],
+        "eyebrow": "Dominican and Caribbean plantain guide",
+        "title": "Compare boiled mangú, fried mofongo and Dominican sancocho",
+        "copy": "Choose mangú for a 45-minute Dominican breakfast built on boiled green-plantain mash, Puerto Rican mofongo for fried green plantains pounded with garlic and paired with shrimp, or pressure-cooked Dominican sancocho for a root-vegetable family stew.",
+    },
+    "instant-pot-dominican-style-sancocho-chicken-pork-root-vegetables": {
+        "slugs": ["dominican-mangu-queso-frito-salami", "puerto-rican-mofongo-garlic-shrimp"],
+        "eyebrow": "Dominican meal planning",
+        "title": "Choose Dominican breakfast or a pressure-cooked family stew",
+        "copy": "Compare buttery green-plantain mangú with fried cheese and salami against chicken-and-pork sancocho with root vegetables by meal, cooking time, plantain treatment, protein and make-ahead value; Puerto Rican mofongo shows a distinct fried-and-pounded plantain method.",
+    },
+    "puerto-rican-mofongo-garlic-shrimp": {
+        "slugs": ["dominican-mangu-queso-frito-salami", "instant-pot-dominican-style-sancocho-chicken-pork-root-vegetables"],
+        "eyebrow": "Caribbean green-plantain methods",
+        "title": "Choose fried-and-pounded mofongo or boiled Dominican mangú",
+        "copy": "Compare Puerto Rican mofongo's twice-fried green plantains, garlic and shrimp with Dominican mangú's boiled plantain mash, queso frito and salami; Dominican sancocho adds a pressure-cooked stew route for a larger family meal.",
     },
     "norwegian-creamy-salmon-cod-fish-soup": {
         "slugs": ["finnish-lohikeitto-salmon-potatoes-dill", "norwegian-kvaefjordkake-vanilla-cream-almond-meringue"],
