@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "dominican mangú" in haystack or "dominican mangu" in haystack or "queso frito & salami" in haystack:
+    if "czech svíčková" in haystack or "czech svickova" in haystack or "bread dumplings" in haystack:
+        products = [
+            ("7 quart enameled cast iron dutch oven", "Wide 7-quart Dutch oven", "The heavy covered pot browns the beef and root vegetables, then holds a steady 325°F braise with enough room for the measured stock."),
+            ("variable speed immersion blender stainless steel", "Immersion blender", "Blend the hot braising vegetables directly in the pot into the smooth orange-brown cream sauce shown on the finished plate."),
+            ("digital instant read food thermometer", "Instant-read thermometer", "Verify the beef roast's safe minimum and tenderness range, then check the centers of both bread-dumpling logs for 190°F."),
+        ]
+    elif "dominican mangú" in haystack or "dominican mangu" in haystack or "queso frito & salami" in haystack:
         products = [
             ("heavy 5 quart stainless steel stockpot", "Heavy 5-quart pot", "The measured capacity gives four large plantains room to simmer in three quarts of water without crowding or overflowing."),
             ("stainless steel potato masher wide plate", "Wide-plate potato masher", "A broad perforated plate breaks the hot green plantains down quickly while you work in the measured butter and water before the starch firms."),
@@ -3016,6 +3022,24 @@ CURATED_RECIPE_CLUSTERS = {
         "eyebrow": "West African tomato-and-chile meals by structure",
         "title": "Compare smoky Nigerian party jollof with creamy Ghanaian red red",
         "copy": "Choose Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken, or Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains; compare primary starch, protein, heat source, texture, active work and make-ahead strategy.",
+    },
+    "czech-svickova-beef-cream-sauce-bread-dumplings": {
+        "slugs": ["hungarian-chicken-paprikash-nokedli-dumplings", "polish-golabki-beef-rice-tomato-sauce"],
+        "eyebrow": "Central European comfort-food methods",
+        "title": "Compare three Central European beef, sauce and dumpling traditions",
+        "copy": "Choose Czech svíčková for sliced braised beef with root-vegetable cream sauce and bread dumplings, Hungarian paprikash for paprika-rich chicken with tiny nokedli, or Polish gołąbki for beef-and-rice cabbage rolls in tomato sauce; compare braise, sauce base, starch and hands-on work.",
+    },
+    "hungarian-chicken-paprikash-nokedli-dumplings": {
+        "slugs": ["czech-svickova-beef-cream-sauce-bread-dumplings", "polish-golabki-beef-rice-tomato-sauce"],
+        "eyebrow": "Central European sauce and dumpling guide",
+        "title": "Choose paprika chicken, Czech cream-sauce beef or cabbage rolls",
+        "copy": "Compare Hungarian chicken paprikash and its quick nokedli with Czech svíčková's long beef braise and sliced bread dumplings; Polish gołąbki adds a baked cabbage-roll route with beef, rice and tomato sauce.",
+    },
+    "polish-golabki-beef-rice-tomato-sauce": {
+        "slugs": ["czech-svickova-beef-cream-sauce-bread-dumplings", "hungarian-chicken-paprikash-nokedli-dumplings"],
+        "eyebrow": "Central European make-ahead dinners",
+        "title": "Compare cabbage rolls, paprika chicken and Czech braised beef",
+        "copy": "Choose Polish gołąbki for portioned beef-and-rice cabbage rolls, Hungarian paprikash for a faster paprika chicken dinner, or Czech svíčková for a celebratory sliced-beef braise with root-vegetable cream sauce and bread dumplings.",
     },
     "dominican-mangu-queso-frito-salami": {
         "slugs": ["instant-pot-dominican-style-sancocho-chicken-pork-root-vegetables", "puerto-rican-mofongo-garlic-shrimp"],
