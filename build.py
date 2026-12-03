@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "czech svíčková" in haystack or "czech svickova" in haystack or "bread dumplings" in haystack:
+    if "singapore chilli crab" in haystack or "singapore chili crab" in haystack or "sambal tomato sauce" in haystack:
+        products = [
+            ("14 inch carbon steel wok with lid", "Wide lidded wok", "The broad cooking surface sears the crab in uncrowded batches, while the lid contains splatter and steam during the measured sauce braise."),
+            ("stainless steel seafood cracker pick set", "Crab cracker and pick set", "Cracked claws let the sauce reach the meat during cooking, and dedicated picks help diners extract it without biting sharp shells."),
+            ("thin probe digital instant read food thermometer", "Thin-probe instant-read thermometer", "A narrow probe can reach thick body or claw meat between shell plates to support the 145°F seafood check without shredding the crab."),
+        ]
+    elif "czech svíčková" in haystack or "czech svickova" in haystack or "bread dumplings" in haystack:
         products = [
             ("7 quart enameled cast iron dutch oven", "Wide 7-quart Dutch oven", "The heavy covered pot browns the beef and root vegetables, then holds a steady 325°F braise with enough room for the measured stock."),
             ("variable speed immersion blender stainless steel", "Immersion blender", "Blend the hot braising vegetables directly in the pot into the smooth orange-brown cream sauce shown on the finished plate."),
@@ -2310,22 +2316,28 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare Persian kuku sabzi built from five packed cups of herbs, Spanish tortilla structured with sliced potato and onion, and a cottage-cheese frittata lightened with dairy by egg ratio, moisture control, stovetop-to-oven technique, safe center cue and make-ahead texture.",
     },
     "singapore-style-kaya-toast-soft-boiled-eggs": {
-        "slugs": ["instant-pot-hainanese-style-chicken-rice-ginger-scallion-sauce", "malaysian-hainanese-chicken-chop-brown-gravy-fries"],
-        "eyebrow": "Hainanese-influenced kopitiam and chicken dishes",
-        "title": "Compare kaya toast, chicken rice and Malaysian chicken chop",
-        "copy": "Compare crisp kaya-and-butter toast with safely handled soft eggs, pressure-cooked Hainanese-style chicken rice with ginger-scallion sauce, and Malaysian kopitiam-style breaded chicken chop with brown gravy by meal role, cooking method, egg or poultry safety cue, active work and make-ahead strategy.",
+        "slugs": ["instant-pot-hainanese-style-chicken-rice-ginger-scallion-sauce", "singapore-chilli-crab-sweet-spicy-tomato-egg-sauce", "malaysian-hainanese-chicken-chop-brown-gravy-fries"],
+        "eyebrow": "Singapore and kopitiam favorites by meal role",
+        "title": "Compare kaya toast, chicken rice, chilli crab and Malaysian chicken chop",
+        "copy": "Compare crisp kaya-and-butter toast with safely handled soft eggs, pressure-cooked Hainanese-style chicken rice, sweet-spicy Singapore chilli crab with tomato-egg sauce, and Malaysian kopitiam-style chicken chop by meal role, primary protein, cooking vessel, safety cue, active work and make-ahead strategy.",
     },
     "instant-pot-hainanese-style-chicken-rice-ginger-scallion-sauce": {
-        "slugs": ["singapore-style-kaya-toast-soft-boiled-eggs", "malaysian-hainanese-chicken-chop-brown-gravy-fries"],
-        "eyebrow": "Hainanese-influenced kopitiam and chicken dishes",
-        "title": "Compare chicken rice, kaya toast and Malaysian chicken chop",
-        "copy": "Compare pressure-cooked Hainanese-style chicken rice with ginger-scallion sauce, crisp kaya-and-butter toast with safely handled soft eggs, and Malaysian kopitiam-style breaded chicken chop with brown gravy by meal role, cooking method, poultry or egg safety cue, active work and make-ahead strategy.",
+        "slugs": ["singapore-style-kaya-toast-soft-boiled-eggs", "singapore-chilli-crab-sweet-spicy-tomato-egg-sauce", "malaysian-hainanese-chicken-chop-brown-gravy-fries"],
+        "eyebrow": "Singapore and kopitiam favorites by meal role",
+        "title": "Compare chicken rice, kaya toast, chilli crab and Malaysian chicken chop",
+        "copy": "Compare pressure-cooked Hainanese-style chicken rice, crisp kaya-and-butter toast with safely handled soft eggs, sweet-spicy Singapore chilli crab with tomato-egg sauce, and Malaysian kopitiam-style chicken chop by meal role, primary protein, cooking vessel, safety cue, active work and make-ahead strategy.",
+    },
+    "singapore-chilli-crab-sweet-spicy-tomato-egg-sauce": {
+        "slugs": ["instant-pot-hainanese-style-chicken-rice-ginger-scallion-sauce", "singapore-style-kaya-toast-soft-boiled-eggs", "malaysian-hainanese-chicken-chop-brown-gravy-fries"],
+        "eyebrow": "Singapore and kopitiam favorites by meal role",
+        "title": "Compare chilli crab, chicken rice, kaya toast and Malaysian chicken chop",
+        "copy": "Compare sweet-spicy Singapore chilli crab finished with tomato-egg sauce, pressure-cooked Hainanese-style chicken rice, crisp kaya-and-butter toast with safely handled soft eggs, and Malaysian kopitiam-style chicken chop by meal role, primary protein, cooking vessel, safety cue, active work and make-ahead strategy.",
     },
     "malaysian-hainanese-chicken-chop-brown-gravy-fries": {
-        "slugs": ["instant-pot-hainanese-style-chicken-rice-ginger-scallion-sauce", "singapore-style-kaya-toast-soft-boiled-eggs"],
-        "eyebrow": "Hainanese-influenced kopitiam and chicken dishes",
-        "title": "Compare Malaysian chicken chop, chicken rice and kaya toast",
-        "copy": "Compare Malaysian kopitiam-style breaded chicken chop with brown gravy, pressure-cooked Hainanese-style chicken rice with ginger-scallion sauce, and crisp kaya-and-butter toast with safely handled soft eggs by meal role, cooking method, poultry or egg safety cue, active work and make-ahead strategy.",
+        "slugs": ["instant-pot-hainanese-style-chicken-rice-ginger-scallion-sauce", "singapore-style-kaya-toast-soft-boiled-eggs", "singapore-chilli-crab-sweet-spicy-tomato-egg-sauce"],
+        "eyebrow": "Singapore and kopitiam favorites by meal role",
+        "title": "Compare Malaysian chicken chop, chicken rice, kaya toast and chilli crab",
+        "copy": "Compare Malaysian kopitiam-style chicken chop with brown gravy, pressure-cooked Hainanese-style chicken rice, crisp kaya-and-butter toast with safely handled soft eggs, and sweet-spicy Singapore chilli crab with tomato-egg sauce by meal role, primary protein, cooking vessel, safety cue, active work and make-ahead strategy.",
     },
     "afghan-style-aushak-leek-dumplings-tomato-garlic-yogurt": {
         "slugs": ["afghan-style-potato-scallion-bolani-yogurt", "nepali-style-spinach-vegetable-momos-tomato-sesame-achar", "polish-potato-cheese-pierogi"],
