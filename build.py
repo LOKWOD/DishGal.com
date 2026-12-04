@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "singapore chilli crab" in haystack or "singapore chili crab" in haystack or "sambal tomato sauce" in haystack:
+    if "south african milk tart" in haystack or "melktert" in haystack:
+        products = [
+            ("9 inch fluted tart pan removable bottom", "9-inch removable-bottom tart pan", "The fluted metal shell matches the photographed edge, while the lift-out base releases the chilled custard without inverting it."),
+            ("8 inch fine mesh stainless steel strainer", "Fine-mesh strainer", "Straining the tempered custard directly into the warm shell removes any cooked egg flecks and protects the tart's pale, silky finish."),
+            ("thin probe digital instant read food thermometer", "Thin-probe instant-read thermometer", "Check the custard near its center for the FDA's 160°F egg-dish minimum without cutting the filling or guessing from its color."),
+        ]
+    elif "singapore chilli crab" in haystack or "singapore chili crab" in haystack or "sambal tomato sauce" in haystack:
         products = [
             ("14 inch carbon steel wok with lid", "Wide lidded wok", "The broad cooking surface sears the crab in uncrowded batches, while the lid contains splatter and steam during the measured sauce braise."),
             ("stainless steel seafood cracker pick set", "Crab cracker and pick set", "Cracked claws let the sauce reach the meat during cooking, and dedicated picks help diners extract it without biting sharp shells."),
@@ -2424,10 +2430,28 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare Greek lamb moussaka with eggplant and béchamel, individual beef cottage pies with pastry and piped potato, Chilean pastel de choclo with a basil-corn cap, and South African bobotie with a savory egg custard by topping structure, moisture control, portioning and freezer suitability.",
     },
     "south-african-lamb-bobotie-raisin-rice-chutney": {
-        "slugs": ["individual-beef-cottage-pies-golden-potato-swirls", "chilean-pastel-de-choclo-beef-corn-casserole", "greek-style-lamb-moussaka-eggplant-bechamel"],
-        "eyebrow": "Baked meat pies and casseroles",
-        "title": "Choose a baked meat dinner by topping, shell and make-ahead method",
-        "copy": "Compare South African bobotie with a savory egg custard, individual beef cottage pies with pastry and piped potato, Chilean pastel de choclo with a basil-corn cap, and Greek lamb moussaka with eggplant and béchamel by topping structure, moisture control, portioning and freezer suitability.",
+        "slugs": ["south-african-milk-tart-melktert-cinnamon", "durban-chicken-curry-bunny-chow-potatoes", "south-african-style-malva-puddings-cream-sauce-ice-cream"],
+        "eyebrow": "South African menu guide by meal role",
+        "title": "Compare bobotie, bunny chow, melktert and malva pudding",
+        "copy": "Compare savory lamb bobotie with baked egg custard, chicken-curry bunny chow served in a bread loaf, chilled cinnamon milk tart in crisp pastry, and warm malva pudding soaked with cream sauce by meal role, defining vessel, active work, safe doneness cue, serving temperature and make-ahead value.",
+    },
+    "south-african-style-malva-puddings-cream-sauce-ice-cream": {
+        "slugs": ["south-african-milk-tart-melktert-cinnamon", "south-african-lamb-bobotie-raisin-rice-chutney", "durban-chicken-curry-bunny-chow-potatoes"],
+        "eyebrow": "South African menu guide by meal role",
+        "title": "Compare malva pudding, melktert, bobotie and bunny chow",
+        "copy": "Compare warm malva pudding soaked with cream sauce, chilled cinnamon milk tart in crisp pastry, savory lamb bobotie with baked egg custard, and chicken-curry bunny chow served in a bread loaf by meal role, defining vessel, active work, safe doneness cue, serving temperature and make-ahead value.",
+    },
+    "durban-chicken-curry-bunny-chow-potatoes": {
+        "slugs": ["south-african-lamb-bobotie-raisin-rice-chutney", "south-african-milk-tart-melktert-cinnamon", "south-african-style-malva-puddings-cream-sauce-ice-cream"],
+        "eyebrow": "South African menu guide by meal role",
+        "title": "Compare bunny chow, bobotie, melktert and malva pudding",
+        "copy": "Compare chicken-curry bunny chow served in a bread loaf, savory lamb bobotie with baked egg custard, chilled cinnamon milk tart in crisp pastry, and warm malva pudding soaked with cream sauce by meal role, defining vessel, active work, safe doneness cue, serving temperature and make-ahead value.",
+    },
+    "south-african-milk-tart-melktert-cinnamon": {
+        "slugs": ["south-african-style-malva-puddings-cream-sauce-ice-cream", "south-african-lamb-bobotie-raisin-rice-chutney", "durban-chicken-curry-bunny-chow-potatoes"],
+        "eyebrow": "South African menu guide by meal role",
+        "title": "Compare melktert, malva pudding, bobotie and bunny chow",
+        "copy": "Compare chilled cinnamon milk tart in crisp pastry with warm cream-soaked malva pudding, savory lamb bobotie capped with baked egg custard, and chicken-curry bunny chow served in a bread loaf by meal role, defining vessel, active work, safe doneness cue, serving temperature and make-ahead value.",
     },
     "grilled-turmeric-chicken-satay-peanut-sauce-cucumber-salad": {
         "slugs": ["indonesian-gado-gado-tofu-eggs-peanut-sauce", "vietnamese-shrimp-summer-rolls-peanut-hoisin-sauce", "instant-pot-ghanaian-style-chicken-peanut-stew-sweet-potatoes"],
