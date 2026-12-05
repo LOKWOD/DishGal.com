@@ -529,7 +529,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "south african milk tart" in haystack or "melktert" in haystack:
+    if "albanian tavë kosi" in haystack or "albanian tave kosi" in haystack or "yogurt custard" in haystack and "bone-in lamb" in haystack:
+        products = [
+            ("3 quart oval ceramic casserole baking dish", "3-quart oval ceramic baker", "The low oval shape keeps the yogurt custard shallow enough to brown while leaving the bone-in lamb exposed like the photographed dish."),
+            ("12 inch stainless steel skillet oven safe", "Heavy 12-inch skillet", "A broad skillet browns the lamb in uncrowded batches and captures the fond that becomes the measured braising liquid."),
+            ("thin probe digital instant read food thermometer", "Thin-probe instant-read thermometer", "Check the egg-rich yogurt custard for 160°F between the lamb pieces and verify tenderness in the thickest meat without touching bone."),
+        ]
+    elif "south african milk tart" in haystack or "melktert" in haystack:
         products = [
             ("9 inch fluted tart pan removable bottom", "9-inch removable-bottom tart pan", "The fluted metal shell matches the photographed edge, while the lift-out base releases the chilled custard without inverting it."),
             ("8 inch fine mesh stainless steel strainer", "Fine-mesh strainer", "Straining the tempered custard directly into the warm shell removes any cooked egg flecks and protects the tart's pale, silky finish."),
@@ -2424,10 +2430,28 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare Chilean pastel de choclo with a basil-corn cap, individual beef cottage pies with pastry and piped potato, Greek lamb moussaka with eggplant and béchamel, and South African bobotie with a savory egg custard by topping structure, moisture control, portioning and freezer suitability.",
     },
     "greek-style-lamb-moussaka-eggplant-bechamel": {
-        "slugs": ["individual-beef-cottage-pies-golden-potato-swirls", "chilean-pastel-de-choclo-beef-corn-casserole", "south-african-lamb-bobotie-raisin-rice-chutney"],
-        "eyebrow": "Baked meat pies and casseroles",
-        "title": "Choose a baked meat dinner by topping, shell and make-ahead method",
-        "copy": "Compare Greek lamb moussaka with eggplant and béchamel, individual beef cottage pies with pastry and piped potato, Chilean pastel de choclo with a basil-corn cap, and South African bobotie with a savory egg custard by topping structure, moisture control, portioning and freezer suitability.",
+        "slugs": ["albanian-tave-kosi-lamb-yogurt-custard", "novi-pazar-style-cevapi-somun-onions-kajmak", "balkan-style-meat-burek-beef-yogurt"],
+        "eyebrow": "Balkan meat dinners by structure",
+        "title": "Compare moussaka, tavë kosi, ćevapi and meat burek",
+        "copy": "Compare Greek lamb moussaka layered with roasted eggplant and béchamel, Albanian bone-in lamb baked with rice and yogurt-egg custard, grilled Novi Pazar beef-and-lamb ćevapi with somun, and spiral phyllo meat burek by cooking vessel, meat form, dairy role, safe doneness cue and make-ahead value.",
+    },
+    "novi-pazar-style-cevapi-somun-onions-kajmak": {
+        "slugs": ["albanian-tave-kosi-lamb-yogurt-custard", "greek-style-lamb-moussaka-eggplant-bechamel", "balkan-style-meat-burek-beef-yogurt"],
+        "eyebrow": "Balkan meat dinners by structure",
+        "title": "Compare ćevapi, tavë kosi, moussaka and meat burek",
+        "copy": "Compare grilled Novi Pazar beef-and-lamb ćevapi with somun, Albanian bone-in lamb baked with rice and yogurt-egg custard, Greek lamb moussaka layered with roasted eggplant and béchamel, and spiral phyllo meat burek by cooking vessel, meat form, dairy role, safe doneness cue and make-ahead value.",
+    },
+    "balkan-style-meat-burek-beef-yogurt": {
+        "slugs": ["albanian-tave-kosi-lamb-yogurt-custard", "novi-pazar-style-cevapi-somun-onions-kajmak", "greek-style-lamb-moussaka-eggplant-bechamel"],
+        "eyebrow": "Balkan meat dinners by structure",
+        "title": "Compare meat burek, tavë kosi, ćevapi and moussaka",
+        "copy": "Compare spiral phyllo meat burek, Albanian bone-in lamb baked with rice and yogurt-egg custard, grilled Novi Pazar beef-and-lamb ćevapi with somun, and Greek lamb moussaka layered with roasted eggplant and béchamel by cooking vessel, meat form, dairy role, safe doneness cue and make-ahead value.",
+    },
+    "albanian-tave-kosi-lamb-yogurt-custard": {
+        "slugs": ["novi-pazar-style-cevapi-somun-onions-kajmak", "greek-style-lamb-moussaka-eggplant-bechamel", "balkan-style-meat-burek-beef-yogurt"],
+        "eyebrow": "Balkan meat dinners by structure",
+        "title": "Compare tavë kosi, ćevapi, moussaka and meat burek",
+        "copy": "Compare Albanian bone-in lamb baked with rice and yogurt-egg custard, grilled Novi Pazar beef-and-lamb ćevapi with somun, Greek lamb moussaka layered with roasted eggplant and béchamel, and spiral phyllo meat burek by cooking vessel, meat form, dairy role, safe doneness cue and make-ahead value.",
     },
     "south-african-lamb-bobotie-raisin-rice-chutney": {
         "slugs": ["south-african-milk-tart-melktert-cinnamon", "durban-chicken-curry-bunny-chow-potatoes", "south-african-style-malva-puddings-cream-sauce-ice-cream"],
