@@ -107,6 +107,16 @@ SHOP_CARD_CSS = """<style>
 .shop-card-copy strong{font-family:Georgia,"Times New Roman",serif;font-size:1.18rem;line-height:1.2}
 .shop-card-copy span{margin-top:.45rem;color:var(--ink-soft);font-size:.9rem;line-height:1.45}
 .shop-card-copy b{margin-top:auto;padding-top:.8rem;color:var(--plum);font-size:.84rem}
+.comparison-scroll{margin:1.5rem 0 2rem;overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--paper);box-shadow:var(--shadow-sm)}
+.comparison-table{width:100%;min-width:720px;border-collapse:collapse;font-size:.92rem;line-height:1.45}
+.comparison-table th,.comparison-table td{padding:.8rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.comparison-table th{color:var(--ink);background:var(--cream);font-family:Georgia,"Times New Roman",serif;font-size:1rem}
+.comparison-table tr:last-child td{border-bottom:0}
+.guide-recipe-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0 2rem}
+.guide-recipe-card{display:block;padding:1rem 1.1rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:16px;text-decoration:none}
+.guide-recipe-card:hover{border-color:var(--tomato);box-shadow:var(--shadow-sm)}
+.guide-recipe-card strong{display:block;font-family:Georgia,"Times New Roman",serif;font-size:1.08rem}
+.guide-recipe-card span{display:block;margin-top:.35rem;color:var(--ink-soft);font-size:.9rem;line-height:1.45}
 @media(max-width:860px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.shop-grid{grid-template-columns:1fr}.shop-card{display:grid;grid-template-columns:124px minmax(0,1fr)}.shop-card-media{height:100%;min-height:168px;aspect-ratio:auto}.shop-card-copy{padding:.9rem}.shop-card-media::after{display:none}}
 </style>"""
@@ -524,12 +534,35 @@ def amazon_link(query: str, label: str, note: str = "") -> str:
       <span class="shop-card-copy"><small>Compare on Amazon</small><strong>{esc(label)}</strong>{f'<span>{esc(note)}</span>' if note else ''}<b>See current options →</b></span>
     </a>"""
 
+def recipe_guide_link(recipe) -> str:
+    links = {
+        "north-indian-gajar-ka-halwa-cardamom-cashews": (
+            "Why a box grater beats a fine rasp here",
+            "This tool guide compares the exact coarse carrot cut used in this halwa with fine zesting, aromatics and cheese jobs.",
+        ),
+        "ukrainian-meat-filled-deruny-sour-cream": (
+            "Choose the right grater for potato structure",
+            "Compare box-grater and fine-rasp results, safe stopping points and cleaning before your next batch of deruny.",
+        ),
+    }
+    item = links.get(recipe.get("slug", ""))
+    if not item:
+        return ""
+    heading, copy = item
+    return f'''<div class="recipe-panel"><p class="eyebrow">Technique guide</p><h2>{esc(heading)}</h2><p>{esc(copy)}</p><a class="btn btn-outline" href="{href('/guides/box-grater-vs-microplane-guide/')}">Box grater vs. Microplane guide</a></div>'''
+
 def recipe_shop(recipe) -> str:
     haystack = " ".join([
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "albanian tavë kosi" in haystack or "albanian tave kosi" in haystack or "yogurt custard" in haystack and "bone-in lamb" in haystack:
+    if "gajar ka halwa" in haystack or "carrot halwa" in haystack and "cardamom" in haystack:
+        products = [
+            ("stainless steel box grater nonslip large holes", "Sturdy nonslip box grater", "Large holes create the visible carrot strands this halwa needs; a grippy base keeps the tool stable while you work through two pounds."),
+            ("5 quart wide stainless steel saute pan with lid", "Wide heavy sauté pan", "A broad 5-quart pan speeds milk evaporation and gives a spatula room to sweep the corners before milk solids scorch."),
+            ("heat resistant silicone spatula long handle", "Heatproof silicone spatula", "A flexible edge scrapes concentrated milk solids from the base and lets you test the two-second track without scratching the pan."),
+        ]
+    elif "albanian tavë kosi" in haystack or "albanian tave kosi" in haystack or "yogurt custard" in haystack and "bone-in lamb" in haystack:
         products = [
             ("3 quart oval ceramic casserole baking dish", "3-quart oval ceramic baker", "The low oval shape keeps the yogurt custard shallow enough to brown while leaving the bone-in lamb exposed like the photographed dish."),
             ("12 inch stainless steel skillet oven safe", "Heavy 12-inch skillet", "A broad skillet browns the lamb in uncrowded batches and captures the fond that becomes the measured braising liquid."),
@@ -3221,6 +3254,7 @@ def build_recipe_pages():
             <div class="recipe-panel"><h2>Directions</h2><ol class="step-list">{steps}</ol></div>
             <div class="recipe-panel"><h2>Why this works</h2><div class="tip-grid">{tips}</div></div>
             {recipe_shop(recipe)}
+            {recipe_guide_link(recipe)}
             <div class="recipe-panel"><h2>Swaps & notes</h2><h3>Easy swaps</h3><ul class="dot-list">{swaps}</ul><h3>Cook notes</h3><ul class="dot-list">{notes}</ul><h3>Storage</h3><p>{esc(recipe.get('storage','Store covered in the refrigerator and reheat until hot.'))}</p></div>
             <div class="recipe-panel"><h2>Questions</h2><div class="faq-list">{faqs}</div></div>
           </div>
@@ -3494,6 +3528,28 @@ def build_guides():
     write_page("/guides/", page("Kitchen Picks & Buying Guides", "Practical DishGal kitchen buying guides covering cookware, appliances, prep tools, storage, and meal-planning systems.", "/guides/", body, schema=hub_schema))
     for article in ARTICLES:
         sections = "".join(f"<h2>{esc(sec[0])}</h2><p>{esc(sec[1])}</p>" for sec in article.get("sections",[]))
+        comparison = ""
+        comparison_rows = article.get("comparison", [])
+        if comparison_rows:
+            header = "".join(f"<th scope=\"col\">{esc(cell)}</th>" for cell in comparison_rows[0])
+            rows = "".join("<tr>" + "".join(f"<td>{esc(cell)}</td>" for cell in row) + "</tr>" for row in comparison_rows[1:])
+            comparison = f'''<h2>Job-by-job comparison</h2><div class="comparison-scroll"><table class="comparison-table"><thead><tr>{header}</tr></thead><tbody>{rows}</tbody></table></div>'''
+        recipe_examples = ""
+        recipe_links = article.get("recipe_links", [])
+        if recipe_links:
+            recipe_cards = "".join(
+                f'''<a class="guide-recipe-card" href="{href('/recipes/' + slug + '/')}"><strong>{esc(label)}</strong><span>{esc(note)}</span></a>'''
+                for slug, label, note in recipe_links
+                if any(recipe.get("slug") == slug for recipe in RECIPES)
+            )
+            if recipe_cards:
+                recipe_examples = f'''<h2>See the cuts in real recipes</h2><div class="guide-recipe-grid">{recipe_cards}</div>'''
+        article_published = article.get("date_published", "2026-08-24")
+        article_modified = article.get("date_modified", article_published)
+        try:
+            article_modified_label = datetime.strptime(article_modified, "%Y-%m-%d").strftime("%B %d, %Y").replace(" 0", " ")
+        except ValueError:
+            article_modified_label = article_modified
         disclosure = '<div class="disclosure-box"><strong>Paid links:</strong> As an Amazon Associate I earn from qualifying purchases. You pay no additional cost.</div>' if article.get("affiliate") else ""
         shop = ""
         if article.get("affiliate"):
@@ -3509,9 +3565,9 @@ def build_guides():
             related.extend(candidate for candidate in ARTICLES if candidate["slug"] != article["slug"] and candidate["slug"] not in related_slugs) 
             related = related[:3]
         related_html = f'''<section class="section section-paper"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Keep choosing well</p><h2>Related kitchen guides</h2></div><a class="btn btn-outline" href="{href('/guides/')}">All Kitchen Picks</a></div><div class="article-grid">{''.join(article_card(candidate) for candidate in related)}</div></div></section>'''
-        body = f'''<section class="page-hero"><div class="narrow">{breadcrumbs([("Kitchen Picks","/guides/"),(article.get("title","Guide"),None)])}<p class="eyebrow">{esc(article.get("category","Guide"))}</p><h1>{esc(article.get("title","Guide"))}</h1><p class="lede">{esc(article.get("dek",""))}</p><p class="muted">{int(article.get("read_minutes",5))} minute read · Updated August 24, 2026</p></div></section>
+        body = f'''<section class="page-hero"><div class="narrow">{breadcrumbs([("Kitchen Picks","/guides/"),(article.get("title","Guide"),None)])}<p class="eyebrow">{esc(article.get("category","Guide"))}</p><h1>{esc(article.get("title","Guide"))}</h1><p class="lede">{esc(article.get("dek",""))}</p><p class="muted">{int(article.get("read_minutes",5))} minute read · Updated {esc(article_modified_label)}</p></div></section>
         <div class="wrap"><img class="article-hero-image" src="{esc(article.get('image',''))}" alt="{esc(article.get('image_alt', article.get('title','Guide')))}" width="1080" height="675" fetchpriority="high" decoding="async"></div>
-        <section class="section-tight"><article class="narrow prose">{disclosure}<p>{esc(article.get("dek",""))}</p>{sections}{shop}</article></section>
+        <section class="section-tight"><article class="narrow prose">{disclosure}<p>{esc(article.get("dek",""))}</p>{comparison}{sections}{recipe_examples}{shop}</article></section>
         {related_html}
         {newsletter_block()}'''
         article_schema = {
@@ -3520,8 +3576,8 @@ def build_guides():
             "headline": article.get("title", "Guide"),
             "description": article.get("dek", ""),
             "image": [article.get("image", "")],
-            "datePublished": "2026-08-24",
-            "dateModified": "2026-08-24",
+            "datePublished": article_published,
+            "dateModified": article_modified,
             "author": {"@type": "Organization", "name": "DishGal"},
             "publisher": {"@type": "Organization", "name": "DishGal"},
             "mainEntityOfPage": canonical('/guides/' + article['slug'] + '/'),
@@ -3539,8 +3595,8 @@ def build_guides():
             schema=schema,
             image=article.get("image"),
             page_type="article",
-            published="2026-08-24",
-            modified="2026-08-24",
+            published=article_published,
+            modified=article_modified,
         ))
 
 def build_category_indexes():
@@ -3653,13 +3709,14 @@ def build_machine_files():
             url_path = "/" + rel
         html_paths.append(url_path)
     recipe_dates = {f"/recipes/{recipe['slug']}/": recipe.get("date_modified", recipe.get("date_published", "2026-08-17")) for recipe in RECIPES}
+    article_dates = {f"/guides/{article['slug']}/": article.get("date_modified", article.get("date_published", "2026-08-24")) for article in ARTICLES}
     latest_recipe_date = max(recipe_dates.values(), default="2026-08-17")
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in html_paths:
         if path in recipe_dates:
             lastmod = recipe_dates[path]
         elif path.startswith("/guides/"):
-            lastmod = "2026-08-24"
+            lastmod = article_dates.get(path, "2026-08-24")
         else:
             lastmod = latest_recipe_date
         sitemap.append(f"  <url><loc>{esc(canonical(path))}</loc><lastmod>{esc(lastmod)}</lastmod></url>")
