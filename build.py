@@ -556,7 +556,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "gajar ka halwa" in haystack or "carrot halwa" in haystack and "cardamom" in haystack:
+    if "reina pepiada" in haystack or "masarepa" in haystack and "chicken" in haystack:
+        products = [
+            ("12 inch cast iron griddle skillet", "Heavy 12-inch griddle or skillet", "A broad, heat-steady surface fits three thick arepas without crowding and creates the distinct golden-brown griddle marks shown in the finished dish."),
+            ("thin probe digital instant read food thermometer", "Thin-probe instant-read thermometer", "Verify the poached chicken reaches 165°F at its thickest point without guessing from color or cutting away moisture."),
+            ("wide slotted stainless steel turner spatula", "Wide slotted turner", "A broad, thin edge supports each soft disk during the first flip so the sealed rim and future filling pocket stay intact."),
+        ]
+    elif "gajar ka halwa" in haystack or "carrot halwa" in haystack and "cardamom" in haystack:
         products = [
             ("stainless steel box grater nonslip large holes", "Sturdy nonslip box grater", "Large holes create the visible carrot strands this halwa needs; a grippy base keeps the tool stable while you work through two pounds."),
             ("5 quart wide stainless steel saute pan with lid", "Wide heavy sauté pan", "A broad 5-quart pan speeds milk evaporation and gives a spatula room to sweep the corners before milk solids scorch."),
@@ -2409,10 +2415,16 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare baked tapioca-starch pão de queijo, griddled fresh-corn cachapas, banana-leaf-lined rice-flour bibingka and steamed chickpea-flour khaman dhokla by starch source, hydration, leavener, shaping, cooking heat and make-ahead behavior.",
     },
     "venezuelan-cachapas-queso-de-mano": {
-        "slugs": ["brazilian-pao-de-queijo-parmesan-mozzarella", "filipino-bibingkang-galapong-salted-egg-coconut", "gujarati-khaman-dhokla-green-tamarind-chutneys"],
-        "eyebrow": "Naturally gluten-free breads and savory cakes",
-        "title": "Compare cassava, corn, rice and chickpea batters by heat and texture",
-        "copy": "Compare griddled fresh-corn cachapas, baked tapioca-starch pão de queijo, banana-leaf-lined rice-flour bibingka and steamed chickpea-flour khaman dhokla by starch source, hydration, leavener, shaping, cooking heat and make-ahead behavior.",
+        "slugs": ["venezuelan-reina-pepiada-arepas-chicken-avocado", "brazilian-pao-de-queijo-parmesan-mozzarella", "filipino-bibingkang-galapong-salted-egg-coconut", "gujarati-khaman-dhokla-green-tamarind-chutneys"],
+        "eyebrow": "Venezuelan corn cakes by grain and structure",
+        "title": "Compare fresh-corn cachapas with filled masarepa arepas",
+        "copy": "Choose sweet fresh-corn cachapas folded around queso de mano or thick precooked-cornmeal arepas split for cool chicken-avocado salad; compare corn form, dough texture, griddle timing, filling temperature, portability and make-ahead behavior, then explore related gluten-free breads and savory cakes.",
+    },
+    "venezuelan-reina-pepiada-arepas-chicken-avocado": {
+        "slugs": ["venezuelan-cachapas-queso-de-mano"],
+        "eyebrow": "Venezuelan corn cakes by grain and structure",
+        "title": "Compare filled masarepa arepas with fresh-corn cachapas",
+        "copy": "Choose thick precooked-cornmeal arepas split for cool chicken-avocado salad or sweet fresh-corn cachapas folded around queso de mano; compare corn form, dough texture, griddle timing, filling temperature, portability and make-ahead behavior.",
     },
     "filipino-bibingkang-galapong-salted-egg-coconut": {
         "slugs": ["brazilian-pao-de-queijo-parmesan-mozzarella", "venezuelan-cachapas-queso-de-mano", "gujarati-khaman-dhokla-green-tamarind-chutneys"],
