@@ -556,7 +556,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "reina pepiada" in haystack or "masarepa" in haystack and "chicken" in haystack:
+    if "tortang talong" in haystack or "eggplant omelet" in haystack:
+        products = [
+            ("10 inch nonstick frying pan skillet", "10-inch nonstick skillet", "One flattened eggplant fits without crowding, and the slick surface releases its delicate egg coating for a clean plate-assisted flip."),
+            ("extra wide flexible silicone turner spatula", "Extra-wide flexible turner", "Full-width support protects the soft eggplant fan and intact stem when the first golden side leaves the pan."),
+            ("12 inch stainless steel locking kitchen tongs", "Long locking tongs", "Turn blackening eggplants beneath the broiler and move blistered chiles while keeping hands away from the high heat."),
+        ]
+    elif "reina pepiada" in haystack or "masarepa" in haystack and "chicken" in haystack:
         products = [
             ("12 inch cast iron griddle skillet", "Heavy 12-inch griddle or skillet", "A broad, heat-steady surface fits three thick arepas without crowding and creates the distinct golden-brown griddle marks shown in the finished dish."),
             ("thin probe digital instant read food thermometer", "Thin-probe instant-read thermometer", "Verify the poached chicken reaches 165°F at its thickest point without guessing from color or cutting away moisture."),
@@ -2697,10 +2703,16 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare griddled masa pupusas, fried fork-sealed wheat empanadas, boiled-and-seared pierogi and soft fresh lumpia by wrapper, filling moisture, sealing method and make-ahead strategy.",
     },
     "filipino-lumpiang-sariwa-garlic-peanut-sauce": {
-        "slugs": ["crispy-fried-beef-empanadas-paprika-cumin", "polish-potato-cheese-pierogi", "salvadoran-style-bean-cheese-pupusas-curtido-salsa-roja"],
-        "eyebrow": "Filled-dough method guide",
-        "title": "Choose a filled-dough dinner by wrapper and cooking method",
-        "copy": "Compare soft fresh lumpia, fried fork-sealed wheat empanadas, boiled-and-seared pierogi and griddled masa pupusas by wrapper, filling moisture, sealing method and make-ahead strategy.",
+        "slugs": ["filipino-tortang-talong-eggplant-omelet-rice"],
+        "eyebrow": "Filipino vegetable meals by wrapper and egg",
+        "title": "Compare soft fresh lumpia with smoky eggplant omelet",
+        "copy": "Choose soft crepe-wrapped vegetables with garlic-peanut sauce or a whole charred eggplant fanned into seasoned egg and pan-fried; compare vegetable prep, protein, wrapper or binder, active work, serving temperature and make-ahead limits.",
+    },
+    "filipino-tortang-talong-eggplant-omelet-rice": {
+        "slugs": ["filipino-lumpiang-sariwa-garlic-peanut-sauce"],
+        "eyebrow": "Filipino vegetable meals by wrapper and egg",
+        "title": "Compare smoky eggplant omelet with soft fresh lumpia",
+        "copy": "Choose a whole charred eggplant fanned into seasoned egg and pan-fried or soft crepe-wrapped vegetables with garlic-peanut sauce; compare vegetable prep, protein, wrapper or binder, active work, serving temperature and make-ahead limits.",
     },
     "soupy-sichuan-style-dan-dan-noodles-pork-sesame": {
         "slugs": ["sichuan-style-mapo-tofu-pork-rice", "taiwanese-style-red-braised-beef-noodle-soup", "flaky-chinese-scallion-pancakes"],
