@@ -560,7 +560,7 @@ def recipe_shop(recipe) -> str:
         products = [
             ("10 inch nonstick frying pan skillet", "10-inch nonstick skillet", "One flattened eggplant fits without crowding, and the slick surface releases its delicate egg coating for a clean plate-assisted flip."),
             ("extra wide flexible silicone turner spatula", "Extra-wide flexible turner", "Full-width support protects the soft eggplant fan and intact stem when the first golden side leaves the pan."),
-            ("12 inch stainless steel locking kitchen tongs", "Long locking tongs", "Turn blackening eggplants beneath the broiler and move blistered chiles while keeping hands away from the high heat."),
+            ("12 inch stainless steel locking kitchen tongs", "Long locking tongs", "Turn blackening eggplants beneath the broiler while keeping hands away from the high heat and the softened flesh intact."),
         ]
     elif "reina pepiada" in haystack or "masarepa" in haystack and "chicken" in haystack:
         products = [
