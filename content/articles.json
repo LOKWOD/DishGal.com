@@ -1403,7 +1403,7 @@
       ],
       [
         "Match the cut to the recipe",
-        "Texture is the decision. Gajar ka halwa benefits from visible large-hole carrot strands that soften during a long milk reduction without becoming paste. Potato pancakes need grated structure and released starch. Parmesan over pasta can be airy and fine; cheese meant to melt through a sauce is faster and more even from a larger face. A tool that can grate an ingredient is not automatically the tool that gives the intended result."
+        "Texture is the decision. Gajar ka halwa benefits from visible large-hole carrot strands that soften during a long milk reduction without becoming paste. Rösti and potato pancakes need grated structure and released starch; a coarse face leaves distinct strands for a broad Swiss cake, while a finer face can make compact pancakes. Parmesan over pasta can be airy and fine; cheese meant to melt through a sauce is faster and more even from a larger face. A tool that can grate an ingredient is not automatically the tool that gives the intended result."
       ],
       [
         "Large holes: carrots, potatoes and melting cheese",
@@ -1448,7 +1448,7 @@
       ]
     ],
     "date_published": "2026-08-24",
-    "date_modified": "2026-12-06",
+    "date_modified": "2026-12-09",
     "comparison": [
       [
         "Kitchen job",
@@ -1463,8 +1463,8 @@
         "Stop at a flat 1-inch end piece"
       ],
       [
-        "Potatoes for pancakes",
-        "Fine or medium face handles volume and releases starch",
+        "Potatoes for rösti or pancakes",
+        "Large holes keep distinct rösti strands; fine or medium holes release more starch for compact pancakes",
         "Too narrow for several potatoes",
         "Use a guard or glove before the piece becomes small"
       ],
@@ -1503,6 +1503,11 @@
         "ukrainian-meat-filled-deruny-sour-cream",
         "Ukrainian deruny: grated potato structure",
         "Compare a savory application where the grater controls both texture and released starch."
+      ],
+      [
+        "crispy-swiss-rosti-potato-cake-butter-parsley",
+        "Swiss rösti: coarse strands for one broad cake",
+        "See how large-hole grating, salting and squeezing turn raw potatoes into a crisp 9-inch skillet cake without eggs or flour."
       ]
     ]
   }

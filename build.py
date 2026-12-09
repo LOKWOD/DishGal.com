@@ -544,6 +544,10 @@ def recipe_guide_link(recipe) -> str:
             "Choose the right grater for potato structure",
             "Compare box-grater and fine-rasp results, safe stopping points and cleaning before your next batch of deruny.",
         ),
+        "crispy-swiss-rosti-potato-cake-butter-parsley": (
+            "Why the large holes matter for rösti",
+            "Compare coarse box-grater strands with fine-rasp results, then use the guide’s safe stopping and cleaning rules before frying this Swiss potato cake.",
+        ),
     }
     item = links.get(recipe.get("slug", ""))
     if not item:
@@ -556,7 +560,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "tortang talong" in haystack or "eggplant omelet" in haystack:
+    if "swiss rösti" in haystack or "swiss rosti" in haystack or "raw potato rösti" in haystack:
+        products = [
+            ("stainless steel box grater nonslip large holes", "Sturdy nonslip box grater", "Large holes make the long potato strands that bind into a crisp cake; a grippy base keeps the tool stable through two pounds of potatoes."),
+            ("10 inch cast iron skillet pre seasoned", "10-inch cast-iron skillet", "Steady heat browns one broad 9-inch rösti evenly while the sloped working area still leaves room to loosen the edge before flipping."),
+            ("wide thin flexible stainless steel turner spatula", "Wide thin turner", "A broad, low-profile blade checks whether the first crust has released and supports the cake as it slides onto the flip plate."),
+        ]
+    elif "tortang talong" in haystack or "eggplant omelet" in haystack:
         products = [
             ("10 inch nonstick frying pan skillet", "10-inch nonstick skillet", "One flattened eggplant fits without crowding, and the slick surface releases its delicate egg coating for a clean plate-assisted flip."),
             ("extra wide flexible silicone turner spatula", "Extra-wide flexible turner", "Full-width support protects the soft eggplant fan and intact stem when the first golden side leaves the pan."),
