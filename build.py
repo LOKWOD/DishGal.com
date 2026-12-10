@@ -68,7 +68,7 @@ INGREDIENT_HUBS = {
     },
     "seafood": {
         "title": "Easy Seafood Recipes",
-        "description": "Approachable seafood dinners featuring shrimp, salmon, fish, tuna, and more, with realistic cook times and no guesswork.",
+        "description": "Approachable seafood dinners featuring shrimp, salmon, fish, tuna, and more, with realistic cook times plus FDA-aligned doneness, thawing, and leftover guidance.",
         "terms": {"seafood", "fish", "salmon", "shrimp", "tuna", "trout", "cod", "tilapia", "calamari"},
     },
 }
@@ -560,7 +560,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "swiss rösti" in haystack or "swiss rosti" in haystack or "raw potato rösti" in haystack:
+    if "moqueca" in haystack and ("shrimp" in haystack or "seafood" in haystack):
+        products = [
+            ("12 inch enameled cast iron braiser with lid", "Wide 12-inch braiser", "A broad cooking surface keeps the fish in one layer while a snug lid supports the recipe’s gentle, even simmer."),
+            ("thin probe digital instant read food thermometer", "Thin-probe instant-read thermometer", "A narrow probe checks the thickest fish piece for 145°F without breaking apart the layered seafood."),
+            ("wide silicone fish spatula slotted", "Wide fish turner", "A broad flexible edge lifts tender fish pieces from the coconut broth with less shredding at serving time."),
+        ]
+    elif "swiss rösti" in haystack or "swiss rosti" in haystack or "raw potato rösti" in haystack:
         products = [
             ("stainless steel box grater nonslip large holes", "Sturdy nonslip box grater", "Large holes make the long potato strands that bind into a crisp cake; a grippy base keeps the tool stable through two pounds of potatoes."),
             ("10 inch cast iron skillet pre seasoned", "10-inch cast-iron skillet", "Steady heat browns one broad 9-inch rösti evenly while the sloped working area still leaves room to loosen the edge before flipping."),
@@ -3486,7 +3492,11 @@ def build_ingredient_hubs():
         collection_link = ""
         if any(recipe.get("collection") == slug for recipe in RECIPES):
             collection_link = f'<p class="muted">Looking for the smaller original selection? <a href="{href("/collections/" + slug + "/")}">View the {esc(slug)} collection</a>.</p>'
+        authority_panel = ""
+        if slug == "seafood":
+            authority_panel = f'''<section class="section-tight section-paper"><div class="wrap"><div class="recipe-panel"><p class="eyebrow">Seafood safety desk reference</p><h2>Doneness cues that replace guesswork</h2><p>Use a clean food thermometer when thickness makes the visual cue uncertain. These minimums and appearance checks come from current U.S. government food-safety guidance.</p><div class="table-wrap"><table><thead><tr><th>Seafood</th><th>Ready when</th></tr></thead><tbody><tr><td>Fin fish</td><td>145°F (63°C), or opaque flesh that separates easily with a fork</td></tr><tr><td>Shrimp, lobster, crab, scallops</td><td>Flesh is pearly or milky white, opaque and firm</td></tr><tr><td>Clams, oysters, mussels</td><td>Shells open during cooking; discard any that stay closed</td></tr><tr><td>Leftover seafood dishes</td><td>Reheat the center to 165°F (74°C)</td></tr></tbody></table></div><ul><li>Thaw frozen seafood in the refrigerator, in cold water in a sealed bag, or in the microwave only when cooking immediately.</li><li>Marinate seafood in the refrigerator—not on the counter.</li><li>Refrigerate cooked seafood within 2 hours, or within 1 hour above 90°F (32°C).</li></ul><p class="muted">Primary references: <a href="https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling" rel="noopener noreferrer">FDA Safe Food Handling</a> and <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" rel="noopener noreferrer">FoodSafety.gov temperature chart</a>. Reviewed December 10, 2026.</p></div></div></section>'''
         body = f'''<section class="page-hero"><div class="wrap">{breadcrumbs([("Recipes", "/recipes/"), (title, None)])}<p class="eyebrow">Recipes by ingredient</p><h1>{esc(title)}</h1><p class="lede">{esc(description)}</p></div></section>
+        {authority_panel}
         <section class="section-tight"><div class="wrap">{collection_link}<div class="recipe-grid">{''.join(recipe_card(recipe) for recipe in recipes)}</div></div></section>'''
         schema = [
             collection_schema(title, description, path, recipes),
