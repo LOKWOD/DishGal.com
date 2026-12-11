@@ -187,6 +187,7 @@ def recipes_for_ingredient(slug: str):
         "ground-beef": {"beef"},
         "ribeye": {"beef"},
         "pork": {"pork", "sausage"},
+        "beans": {"beans"},
         "seafood": {"seafood", "fish", "salmon", "tuna", "shrimp", "cod", "tilapia", "trout", "calamari"},
     }
     matches = []
