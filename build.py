@@ -71,6 +71,11 @@ INGREDIENT_HUBS = {
         "description": "Approachable seafood dinners featuring shrimp, salmon, fish, tuna, and more, with realistic cook times plus FDA-aligned doneness, thawing, and leftover guidance.",
         "terms": {"seafood", "fish", "salmon", "shrimp", "tuna", "trout", "cod", "tilapia", "calamari"},
     },
+    "beans": {
+        "title": "Bean Recipes & Cooking Guide",
+        "description": "Practical bean recipes plus dependable dry-bean yields, soaking guidance, safety notes, and weeknight canned-bean shortcuts.",
+        "terms": {"beans", "bean", "white-bean", "black-bean", "kidney bean", "cannellini", "navy bean"},
+    },
 }
 
 PROTEIN_META = {
