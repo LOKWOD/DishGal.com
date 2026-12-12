@@ -566,7 +566,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "fasolada" in haystack and ("white bean" in haystack or "cannellini" in haystack):
+    if "skolebrød" in haystack or "skolebrod" in haystack or "norwegian school buns" in haystack:
+        products = [
+            ("5 quart stand mixer dough hook", "5-quart stand mixer with dough hook", "The dough hook develops the enriched cardamom dough through the recipe's long knead while leaving both hands free to add softened butter gradually."),
+            ("digital kitchen scale 1 gram baking", "Digital kitchen scale", "Gram measurements keep the flour and custard precise, then divide the dough into twelve equal 105- to 110-gram buns for even proofing and baking."),
+            ("half sheet pan wire cooling rack set", "Half-sheet pans with cooling racks", "Two rimmed pans give the large buns proper spacing, while wire racks cool the custard-filled centers before the icing and coconut are applied."),
+        ]
+    elif "fasolada" in haystack and ("white bean" in haystack or "cannellini" in haystack):
         products = [
             ("5 quart enameled cast iron dutch oven with lid", "5- to 6-quart Dutch oven", "A heavy pot keeps the tomato-bean soup at a steady gentle simmer and leaves enough room to stir without crushing the beans."),
             ("fine mesh stainless steel strainer 8 inch", "Fine-mesh bean strainer", "A fine mesh rinses canned beans thoroughly while keeping the small white beans from slipping through larger colander holes."),
@@ -3205,10 +3211,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare Puerto Rican mofongo's twice-fried green plantains, garlic and shrimp with Dominican mangú's boiled plantain mash, queso frito and salami; Dominican sancocho adds a pressure-cooked stew route for a larger family meal.",
     },
     "norwegian-creamy-salmon-cod-fish-soup": {
-        "slugs": ["finnish-lohikeitto-salmon-potatoes-dill", "norwegian-kvaefjordkake-vanilla-cream-almond-meringue"],
+        "slugs": ["finnish-lohikeitto-salmon-potatoes-dill", "norwegian-kvaefjordkake-vanilla-cream-almond-meringue", "norwegian-skolebrod-cardamom-custard-coconut"],
         "eyebrow": "Scandinavian menu guide",
-        "title": "Compare two Nordic fish soups, then plan a Norwegian dessert",
-        "copy": "Choose this Norwegian bowl for salmon and cod in a lightly thickened celeriac broth, or Finnish lohikeitto for salmon, potatoes and dill in a looser cream broth; add Kvæfjordkake when you need a make-ahead Norwegian celebration dessert.",
+        "title": "Compare two Nordic fish soups, then choose a Norwegian bake",
+        "copy": "Choose this Norwegian bowl for salmon and cod or Finnish lohikeitto for salmon, potatoes and dill; finish with make-ahead Kvæfjordkake for a celebration or individual cardamom skolebrød for a bakery-style coffee break.",
     },
     "finnish-lohikeitto-salmon-potatoes-dill": {
         "slugs": ["norwegian-creamy-salmon-cod-fish-soup", "norwegian-kvaefjordkake-vanilla-cream-almond-meringue"],
@@ -3217,10 +3223,16 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare lohikeitto's salmon, potatoes and dill with a Norwegian-style combination of salmon, cod, celeriac and chives by fish mix, starch, broth body, active time and make-ahead strategy; Kvæfjordkake completes a Norwegian menu.",
     },
     "norwegian-kvaefjordkake-vanilla-cream-almond-meringue": {
-        "slugs": ["norwegian-creamy-salmon-cod-fish-soup", "finnish-lohikeitto-salmon-potatoes-dill"],
-        "eyebrow": "Norwegian menu planning",
-        "title": "Pair a Norwegian celebration cake with a Nordic fish soup",
-        "copy": "Plan a savory course with Norwegian creamy salmon and cod soup, compare it with Finnish salmon-potato lohikeitto, then use Kvæfjordkake as the make-ahead vanilla-cream and almond-meringue finish.",
+        "slugs": ["norwegian-skolebrod-cardamom-custard-coconut", "norwegian-creamy-salmon-cod-fish-soup"],
+        "eyebrow": "Norwegian baking guide",
+        "title": "Choose a Norwegian celebration cake or individual custard bun",
+        "copy": "Compare layered Kvæfjordkake's vanilla cream and almond meringue with cardamom skolebrød's baked custard center, icing and coconut by format, proofing, assembly, portability and make-ahead value; the creamy fish soup adds a savory Norwegian menu route.",
+    },
+    "norwegian-skolebrod-cardamom-custard-coconut": {
+        "slugs": ["norwegian-kvaefjordkake-vanilla-cream-almond-meringue", "norwegian-creamy-salmon-cod-fish-soup"],
+        "eyebrow": "Norwegian baking guide",
+        "title": "Choose an individual custard bun or a layered celebration cake",
+        "copy": "Compare cardamom skolebrød with a baked vanilla-custard center, white icing and coconut against Kvæfjordkake's vanilla cream and almond-meringue layers by active time, proofing, serving format and storage; the fish soup supplies a savory Norwegian pairing.",
     },
     "japanese-tamago-sando-creamy-egg-salad": {
         "slugs": ["japanese-oyakodon-chicken-egg-steamed-rice"],
