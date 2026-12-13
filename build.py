@@ -554,6 +554,10 @@ def recipe_guide_link(recipe) -> str:
             "Why the large holes matter for rösti",
             "Compare coarse box-grater strands with fine-rasp results, then use the guide’s safe stopping and cleaning rules before frying this Swiss potato cake.",
         ),
+        "romanian-mamaliga-sour-cream-brined-cheese": (
+            "Grate brined cheese without compacting it",
+            "Use the box-grater guide to choose the coarse face, keep a slippery cheese block stable and clean the grater promptly after topping the hot mămăligă.",
+        ),
     }
     item = links.get(recipe.get("slug", ""))
     if not item:
@@ -566,7 +570,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "skolebrød" in haystack or "skolebrod" in haystack or "norwegian school buns" in haystack:
+    if ("mămăligă" in haystack or "mamaliga" in haystack) and ("sour cream" in haystack or "brined cheese" in haystack):
+        products = [
+            ("5 quart heavy bottom stainless steel saucepan with lid", "Heavy-bottomed 4- to 5-quart saucepan", "A broad, sturdy base spreads low heat evenly while the cornmeal hydrates and leaves enough headroom for safe stirring when the thick mixture bubbles."),
+            ("stainless steel balloon whisk heat resistant handle", "Heat-resistant balloon whisk", "A comfortable whisk keeps the first stream of cornmeal moving through the hot water before the starch can set into dry lumps."),
+            ("stainless steel box grater nonslip coarse holes", "Nonslip box grater", "The coarse face makes soft snowy shreds of chilled telemea or block feta that match the licensed photograph without compressing the cheese."),
+        ]
+    elif "skolebrød" in haystack or "skolebrod" in haystack or "norwegian school buns" in haystack:
         products = [
             ("5 quart stand mixer dough hook", "5-quart stand mixer with dough hook", "The dough hook develops the enriched cardamom dough through the recipe's long knead while leaving both hands free to add softened butter gradually."),
             ("digital kitchen scale 1 gram baking", "Digital kitchen scale", "Gram measurements keep the flour and custard precise, then divide the dough into twelve equal 105- to 110-gram buns for even proofing and baking."),
@@ -2605,10 +2615,22 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare bell peppers with beef and rice, roasted acorn squash with grains and lentils, baked sweet potatoes with turkey taco filling, and pressure-cooked cabbage rolls by vessel preparation, moisture control, total time and dependable doneness cue.",
     },
     "instant-pot-romanian-sarmale-beef-pork-rice": {
-        "slugs": ["stuffed-acorn-squash-wheat-berries-lentils-walnuts", "turkey-taco-stuffed-sweet-potatoes", "saucy-ground-beef-rice-stuffed-peppers"],
-        "eyebrow": "Filled vegetable dinner methods",
-        "title": "Choose a stuffed vegetable by shell, filling and cooking method",
-        "copy": "Compare pressure-cooked cabbage rolls with beef, pork and rice, roasted acorn squash with grains and lentils, baked sweet potatoes with turkey taco filling, and saucy beef-and-rice peppers by vessel preparation, moisture control, total time and dependable doneness cue.",
+        "slugs": ["romanian-mamaliga-sour-cream-brined-cheese", "stuffed-acorn-squash-wheat-berries-lentils-walnuts", "turkey-taco-stuffed-sweet-potatoes", "saucy-ground-beef-rice-stuffed-peppers"],
+        "eyebrow": "Romanian table and filled dinner methods",
+        "title": "Pair Romanian cabbage rolls with mămăligă, or compare another filled vegetable",
+        "copy": "Use soft mămăligă with sour cream and brined cheese as the traditional cornmeal partner for sarmale, then compare the pressure-cooked cabbage rolls with roasted acorn squash, taco-stuffed sweet potatoes and saucy beef-and-rice peppers by vessel and cooking method.",
+    },
+    "romanian-papanasi-sour-cream-blueberry-preserves": {
+        "slugs": ["romanian-mamaliga-sour-cream-brined-cheese", "instant-pot-romanian-sarmale-beef-pork-rice"],
+        "eyebrow": "Romanian comfort-food guide",
+        "title": "Choose a savory cornmeal meal or a cheese-doughnut dessert",
+        "copy": "Compare hot mămăligă with cool sour cream, salty brined cheese and dill against fried papanași with sour cream and blueberry preserves by course, cornmeal versus cheese dough, active time and make-ahead limits; sarmale completes the savory Romanian table.",
+    },
+    "romanian-mamaliga-sour-cream-brined-cheese": {
+        "slugs": ["instant-pot-romanian-sarmale-beef-pork-rice", "romanian-papanasi-sour-cream-blueberry-preserves"],
+        "eyebrow": "Romanian comfort-food guide",
+        "title": "Build a Romanian meal around hot cornmeal, cabbage rolls or papanași",
+        "copy": "Serve soft mămăligă with sour cream and brined cheese as a budget vegetarian meal or beside sarmale, then compare the savory cornmeal method with pressure-cooked cabbage rolls and fried papanași by course, active time, dairy finish and storage.",
     },
     "thai-style-red-curry-fish-cakes-sweet-chili-dip": {
         "slugs": ["crispy-corn-zucchini-fritters-jalapeno-lime-yogurt", "korean-tteokbokki-fish-cakes-scallions", "malaysian-char-kway-teow-prawns-chicken-bean-sprouts"],
