@@ -2624,7 +2624,7 @@ CURATED_RECIPE_CLUSTERS = {
         "slugs": ["romanian-mamaliga-sour-cream-brined-cheese", "instant-pot-romanian-sarmale-beef-pork-rice"],
         "eyebrow": "Romanian comfort-food guide",
         "title": "Choose a savory cornmeal meal or a cheese-doughnut dessert",
-        "copy": "Compare hot mămăligă with cool sour cream, salty brined cheese and dill against fried papanași with sour cream and blueberry preserves by course, cornmeal versus cheese dough, active time and make-ahead limits; sarmale completes the savory Romanian table.",
+        "copy": "Compare hot mămăligă with cool sour cream and salty brined cheese against fried papanași with sour cream and blueberry preserves by course, cornmeal versus cheese dough, active time and make-ahead limits; sarmale completes the savory Romanian table.",
     },
     "romanian-mamaliga-sour-cream-brined-cheese": {
         "slugs": ["instant-pot-romanian-sarmale-beef-pork-rice", "romanian-papanasi-sour-cream-blueberry-preserves"],
