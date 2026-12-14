@@ -558,6 +558,10 @@ def recipe_guide_link(recipe) -> str:
             "Grate brined cheese without compacting it",
             "Use the box-grater guide to choose the coarse face, keep a slippery cheese block stable and clean the grater promptly after topping the hot mămăligă.",
         ),
+        "turkish-menemen-tomatoes-green-peppers-white-cheese": (
+            "Grate ripe tomatoes without peeling",
+            "Use the box-grater guide to choose the coarse face, steady a juicy tomato safely and stop at the skin before building the menemen base.",
+        ),
     }
     item = links.get(recipe.get("slug", ""))
     if not item:
@@ -570,7 +574,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if ("mămăligă" in haystack or "mamaliga" in haystack) and ("sour cream" in haystack or "brined cheese" in haystack):
+    if "menemen" in haystack and ("green peppers" in haystack or "white cheese" in haystack):
+        products = [
+            ("12 inch nonstick skillet with lid oven safe", "Wide 10- to 12-inch skillet with lid", "A broad cooking surface reduces grated tomato quickly, while the lid warms the cheese for one minute without drying the soft egg curds."),
+            ("heat resistant silicone spatula flexible", "Heat-resistant silicone spatula", "A flexible edge draws slow folds through the egg and tomato without scraping the skillet or breaking the curds into dry fragments."),
+            ("stainless steel box grater nonslip coarse holes", "Nonslip box grater", "The large holes turn ripe tomato into skin-free pulp for the saucy base; a stable nonslip foot matters when the fruit becomes slippery."),
+        ]
+    elif ("mămăligă" in haystack or "mamaliga" in haystack) and ("sour cream" in haystack or "brined cheese" in haystack):
         products = [
             ("5 quart heavy bottom stainless steel saucepan with lid", "Heavy-bottomed 4- to 5-quart saucepan", "A broad, sturdy base spreads low heat evenly while the cornmeal hydrates and leaves enough headroom for safe stirring when the thick mixture bubbles."),
             ("stainless steel balloon whisk heat resistant handle", "Heat-resistant balloon whisk", "A comfortable whisk keeps the first stream of cornmeal moving through the hot water before the starch can set into dry lumps."),
@@ -3267,6 +3277,24 @@ CURATED_RECIPE_CLUSTERS = {
         "eyebrow": "Japanese egg meals by format",
         "title": "Choose a hot rice bowl or a chilled sandwich",
         "copy": "Compare savory chicken-and-egg oyakodon over rice with creamy tamago sando on soft white bread by temperature, active time, portability, make-ahead value and defining egg texture.",
+    },
+    "turkish-menemen-tomatoes-green-peppers-white-cheese": {
+        "slugs": ["turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter", "turkish-spinach-feta-gozleme-lemon"],
+        "eyebrow": "Turkish breakfast and brunch guide",
+        "title": "Choose soft skillet eggs, poached eggs or stuffed flatbread",
+        "copy": "Compare tomato-pepper menemen with white cheese, garlicky-yogurt çılbır and spinach-feta gözleme by egg method, bread component, active time, texture and make-ahead value.",
+    },
+    "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter": {
+        "slugs": ["turkish-menemen-tomatoes-green-peppers-white-cheese", "turkish-spinach-feta-gozleme-lemon"],
+        "eyebrow": "Turkish breakfast and brunch guide",
+        "title": "Choose poached eggs, soft skillet eggs or stuffed flatbread",
+        "copy": "Compare garlicky-yogurt çılbır with tomato-pepper menemen and spinach-feta gözleme by egg method, bread component, active time, texture and make-ahead value.",
+    },
+    "turkish-spinach-feta-gozleme-lemon": {
+        "slugs": ["turkish-menemen-tomatoes-green-peppers-white-cheese", "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter"],
+        "eyebrow": "Turkish breakfast and brunch guide",
+        "title": "Choose stuffed flatbread, soft skillet eggs or poached eggs",
+        "copy": "Compare spinach-feta gözleme with tomato-pepper menemen and garlicky-yogurt çılbır by egg method, bread component, active time, texture and make-ahead value.",
     },
 }
 
