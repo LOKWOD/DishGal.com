@@ -574,7 +574,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "menemen" in haystack and ("green peppers" in haystack or "white cheese" in haystack):
+    if "japanese anpan" in haystack and ("red bean" in haystack or "anko" in haystack):
+        products = [
+            ("digital kitchen scale grams ounces", "Digital kitchen scale", "Equal 72- to 73-gram dough portions and 40-gram anko centers keep every bun balanced and help the wrappers bake at the same rate."),
+            ("stand mixer dough hook 5 quart", "Stand mixer with dough hook", "Steady kneading develops the elastic windowpane needed to stretch the enriched dough around a firm red-bean center without tearing."),
+            ("half sheet pan heavy aluminum", "Rimmed half-sheet pan", "A rigid full-size pan holds all eight buns with the two-inch spacing needed for even proofing, browning and airflow."),
+        ]
+    elif "menemen" in haystack and ("green peppers" in haystack or "white cheese" in haystack):
         products = [
             ("12 inch nonstick skillet with lid oven safe", "Wide 10- to 12-inch skillet with lid", "A broad cooking surface reduces grated tomato quickly, while the lid warms the cheese for one minute without drying the soft egg curds."),
             ("heat resistant silicone spatula flexible", "Heat-resistant silicone spatula", "A flexible edge draws slow folds through the egg and tomato without scraping the skillet or breaking the curds into dry fragments."),
@@ -3265,6 +3271,24 @@ CURATED_RECIPE_CLUSTERS = {
         "eyebrow": "Norwegian baking guide",
         "title": "Choose an individual custard bun or a layered celebration cake",
         "copy": "Compare cardamom skolebrød with a baked vanilla-custard center, white icing and coconut against Kvæfjordkake's vanilla cream and almond-meringue layers by active time, proofing, serving format and storage; the fish soup supplies a savory Norwegian pairing.",
+    },
+    "japanese-anpan-sweet-red-bean-paste-poppy-seeds": {
+        "slugs": ["nagasaki-style-honey-castella-cake", "japanese-dorayaki-sweet-red-bean-filling"],
+        "eyebrow": "Japanese baking and anko guide",
+        "title": "Choose a filled yeast bun, foam-leavened cake or griddled sandwich",
+        "copy": "Compare soft anpan wrapped around a measured anko center with Nagasaki castella's honeyed foam-leavened loaf and dorayaki's two griddled honey pancakes around red bean paste by leavening, filling, active time, portability and storage.",
+    },
+    "nagasaki-style-honey-castella-cake": {
+        "slugs": ["japanese-anpan-sweet-red-bean-paste-poppy-seeds", "japanese-dorayaki-sweet-red-bean-filling"],
+        "eyebrow": "Japanese baking methods",
+        "title": "Compare foam-leavened castella with filled anpan and dorayaki",
+        "copy": "Choose Nagasaki castella for a honeyed whole-egg sponge with a dark caramelized cap, anpan for a soft yeast bun enclosing anko, or dorayaki for griddled honey pancakes with red bean paste; compare leavening, equipment, active time and serving format.",
+    },
+    "japanese-dorayaki-sweet-red-bean-filling": {
+        "slugs": ["japanese-anpan-sweet-red-bean-paste-poppy-seeds", "nagasaki-style-honey-castella-cake"],
+        "eyebrow": "Japanese anko and baking guide",
+        "title": "Choose griddled dorayaki, filled anpan or honey castella",
+        "copy": "Compare dorayaki's paired griddled honey pancakes and anko filling with anpan's soft yeast-bread wrapper and Nagasaki castella's foam-leavened loaf by cooking surface, leavening, filling, portability and make-ahead value.",
     },
     "japanese-tamago-sando-creamy-egg-salad": {
         "slugs": ["japanese-oyakodon-chicken-egg-steamed-rice"],
