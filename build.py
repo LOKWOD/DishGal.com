@@ -542,6 +542,10 @@ def amazon_link(query: str, label: str, note: str = "") -> str:
 
 def recipe_guide_link(recipe) -> str:
     links = {
+        "pakistani-chapli-kebab-tomato-green-chile-anardana": (
+            "Why coarse onion shreds hold together better",
+            "Use the box-grater guide to compare a drainable coarse onion shred with wet fine-rasp paste, then apply its safe stopping and cleaning rules before mixing the kebabs.",
+        ),
         "north-indian-gajar-ka-halwa-cardamom-cashews": (
             "Why a box grater beats a fine rasp here",
             "This tool guide compares the exact coarse carrot cut used in this halwa with fine zesting, aromatics and cheese jobs.",
@@ -574,7 +578,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "japanese anpan" in haystack and ("red bean" in haystack or "anko" in haystack):
+    if "chapli kebab" in haystack and ("ground beef" in haystack or "pakistani" in haystack):
+        products = [
+            ("12 inch cast iron skillet with lid", "12-inch cast-iron skillet or rimmed tawa", "A broad heavy surface holds two or three wide patties at a steady shallow-frying temperature while the craggy edges brown."),
+            ("wide slotted metal spatula fish turner", "Wide slotted metal spatula", "A thin, broad edge slides under the fragile five-inch patties only after the first crust has set, then drains excess oil during transfer."),
+            ("thin probe instant read meat thermometer", "Thin-probe instant-read thermometer", "A narrow probe can enter the shallow patty from the side and confirm the USDA-aligned 160°F ground-beef center without tearing it."),
+        ]
+    elif "japanese anpan" in haystack and ("red bean" in haystack or "anko" in haystack):
         products = [
             ("digital kitchen scale grams ounces", "Digital kitchen scale", "Equal 72- to 73-gram dough portions and 40-gram anko centers keep every bun balanced and help the wrappers bake at the same rate."),
             ("stand mixer dough hook 5 quart", "Stand mixer with dough hook", "Steady kneading develops the elastic windowpane needed to stretch the enriched dough around a firm red-bean center without tearing."),

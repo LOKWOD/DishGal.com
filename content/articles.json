@@ -1406,6 +1406,10 @@
         "Texture is the decision. Gajar ka halwa benefits from visible large-hole carrot strands that soften during a long milk reduction without becoming paste. Rösti and potato pancakes need grated structure and released starch; a coarse face leaves distinct strands for a broad Swiss cake, while a finer face can make compact pancakes. Parmesan over pasta can be airy and fine; cheese meant to melt through a sauce is faster and more even from a larger face. A tool that can grate an ingredient is not automatically the tool that gives the intended result."
       ],
       [
+        "Grated onion for patties and kebabs",
+        "Use the large holes when onion must stay strand-like enough to drain rather than disappear into wet paste. For chapli kebab, grate the onion over a towel, then gather and squeeze until it stops dripping before mixing it with cold beef. A fine rasp ruptures more cells and releases a wetter pulp, which is useful when an aromatic should dissolve into a sauce but makes a shallow-fried patty harder to bind and brown."
+      ],
+      [
         "Large holes: carrots, potatoes and melting cheese",
         "Use the broad face when the finished food should retain strands or when you need several cups. Hold the grater upright on a dry nonslip board or brace it inside a rimmed tray. Work with the food's long axis and moderate pressure. If a soft cheese smears, chill it for 15 minutes; if a carrot flexes, cut it into a straighter, safer length."
       ],
@@ -1448,7 +1452,7 @@
       ]
     ],
     "date_published": "2026-08-24",
-    "date_modified": "2026-12-09",
+    "date_modified": "2026-12-16",
     "comparison": [
       [
         "Kitchen job",
@@ -1467,6 +1471,12 @@
         "Large holes keep distinct rösti strands; fine or medium holes release more starch for compact pancakes",
         "Too narrow for several potatoes",
         "Use a guard or glove before the piece becomes small"
+      ],
+      [
+        "Onion for chapli kebab or meat patties",
+        "Large holes make drainable shreds that disperse without becoming paste",
+        "Releases a wetter pulp that can weaken a shallow-fried patty",
+        "Grate over a towel, then squeeze until it stops dripping"
       ],
       [
         "Cheese for melting",
@@ -1508,6 +1518,11 @@
         "crispy-swiss-rosti-potato-cake-butter-parsley",
         "Swiss rösti: coarse strands for one broad cake",
         "See how large-hole grating, salting and squeezing turn raw potatoes into a crisp 9-inch skillet cake without eggs or flour."
+      ],
+      [
+        "pakistani-chapli-kebab-tomato-green-chile-anardana",
+        "Chapli kebab: coarse onion shreds for a crisp beef patty",
+        "See how grating, squeezing and chilling onion helps wide Pakistani beef patties hold together and brown cleanly."
       ]
     ]
   }
