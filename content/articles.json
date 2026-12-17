@@ -864,7 +864,7 @@
     "image": "https://images.unsplash.com/photo-1622001545761-9bd12a4b465b?auto=format&fit=crop&w=1400&q=82",
     "image_alt": "Digital cooking thermometer beside prepared ingredients",
     "category": "Kitchen Gear",
-    "read_minutes": 6,
+    "read_minutes": 8,
     "affiliate": true,
     "sections": [
       [
@@ -890,6 +890,14 @@
       [
         "Use it correctly",
         "Insert the probe into the thermal center and check more than one location in irregular food. Avoid bones and hot pan surfaces. Clean the probe between foods, especially after contact with raw meat."
+      ],
+      [
+        "Small chicken pieces in a shallow braise",
+        "For bite-size chicken, steady one of the largest pieces so the pan does not steer the probe. Enter from the side into the center; hot sauce or metal can give a misleadingly high number. Check at least two pieces because cut size and position in the pan vary. FoodSafety.gov lists 165°F (74°C) for all poultry."
+      ],
+      [
+        "Find the lowest temperature, not the first acceptable one",
+        "Move the tip slowly through the likely center and watch for the lowest stable reading, then repeat in another large piece. A single 165°F flash near a hot surface is not the same as a confirmed center. For a thin patty, approach horizontally from the side; for a roast, sample more than one deep location; for a shallow braise, wipe the probe between checks so sauce does not hide where the tip enters."
       ]
     ],
     "shop_items": [
@@ -907,6 +915,56 @@
         "wireless meat thermometer probes",
         "Wireless cooking thermometers",
         "Consider range, app dependence, probe limits, and replacement availability."
+      ]
+    ],
+    "date_modified": "2026-12-17",
+    "comparison": [
+      [
+        "Food shape",
+        "Best probe path",
+        "Avoid",
+        "Confirmation plan"
+      ],
+      [
+        "Thin patty or cutlet",
+        "Enter horizontally from the side so more of the sensing tip sits in the center",
+        "Puncturing straight down through shallow food into the hot pan",
+        "Check the center of the thickest piece, then a second piece"
+      ],
+      [
+        "Bite-size chicken in a shallow braise",
+        "Steady a large piece and enter from the side into its center",
+        "Letting the tip sit in hot sauce or touch the pan",
+        "Find the lowest stable reading in at least two large pieces; poultry needs 165°F (74°C)"
+      ],
+      [
+        "Thick roast or whole bird",
+        "Insert into the deepest edible portion from more than one angle",
+        "Fat pockets, cavities and bones",
+        "Sample multiple deep locations and follow the applicable safe-temperature and rest guidance"
+      ],
+      [
+        "Fish fillet",
+        "Enter from the side into the thickest section",
+        "Breaking a delicate fillet by probing repeatedly from above",
+        "Check one thick center and one second substantial piece"
+      ]
+    ],
+    "recipe_links": [
+      [
+        "taiwanese-three-cup-chicken-thai-basil-ginger-garlic",
+        "Three-cup chicken: side-entry checks above a hot sauce",
+        "Apply the guide's two-piece verification method while bite-size chicken simmers in a shallow rice-wine, soy and sesame sauce."
+      ],
+      [
+        "venezuelan-reina-pepiada-arepas-chicken-avocado",
+        "Reina pepiada: verify gently poached chicken",
+        "See how a thin probe protects the moisture of chicken that will be chilled and folded with avocado."
+      ],
+      [
+        "brazilian-seafood-moqueca-shrimp-fish-coconut-milk",
+        "Seafood moqueca: check tender fish without breaking it",
+        "Use a narrow side-entry check in the thickest fish piece before the seafood is folded through coconut broth."
       ]
     ]
   },

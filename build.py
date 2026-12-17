@@ -541,6 +541,8 @@ def amazon_link(query: str, label: str, note: str = "") -> str:
     </a>"""
 
 def recipe_guide_link(recipe) -> str:
+    if recipe.get("slug", "") == "taiwanese-three-cup-chicken-thai-basil-ginger-garlic":
+        return f'''<div class="recipe-panel"><p class="eyebrow">Technique guide</p><h2>Check small chicken pieces accurately</h2><p>Use the instant-read thermometer guide's side-entry method, two-piece verification and hot-sauce cautions while the braising liquid reduces.</p><a class="btn btn-outline" href="{href('/guides/instant-read-thermometer-guide/')}">Instant-read thermometer guide</a></div>'''
     links = {
         "pakistani-chapli-kebab-tomato-green-chile-anardana": (
             "Why coarse onion shreds hold together better",
@@ -578,7 +580,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "chapli kebab" in haystack and ("ground beef" in haystack or "pakistani" in haystack):
+    if "three-cup chicken" in haystack and ("taiwanese" in haystack or "san bei ji" in haystack):
+        products = [
+            ("5 quart wide stainless steel saute pan with lid", "Wide 4- to 5-quart braiser or sauté pan", "A broad base browns thigh pieces in two quick batches, then exposes enough liquid for a controlled reduction to the visible spoonable sauce."),
+            ("thin probe instant read chicken thermometer", "Thin-probe instant-read thermometer", "A narrow probe can enter the largest pieces from the side and confirm 165°F in two centers without reading the hot sauce or pan."),
+            ("12 inch stainless steel locking kitchen tongs", "Long locking tongs", "Tongs turn chicken pieces through the shallow sauce without putting hands near bubbling soy, rice wine and sugar."),
+        ]
+    elif "chapli kebab" in haystack and ("ground beef" in haystack or "pakistani" in haystack):
         products = [
             ("12 inch cast iron skillet with lid", "12-inch cast-iron skillet or rimmed tawa", "A broad heavy surface holds two or three wide patties at a steady shallow-frying temperature while the craggy edges brown."),
             ("wide slotted metal spatula fish turner", "Wide slotted metal spatula", "A thin, broad edge slides under the fragile five-inch patties only after the first crust has set, then drains excess oil during transfer."),
@@ -2370,6 +2378,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "taiwanese-three-cup-chicken-thai-basil-ginger-garlic": {
+        "slugs": ["taiwanese-style-red-braised-beef-noodle-soup", "soupy-sichuan-style-dan-dan-noodles-pork-sesame", "sichuan-style-mapo-tofu-pork-rice", "flaky-chinese-scallion-pancakes"],
+        "eyebrow": "Chinese and Taiwanese pantry techniques",
+        "title": "Compare a saucy chicken braise with soups, noodles, tofu and layered pancakes",
+        "copy": "Compare Taiwanese three-cup chicken simmered with rice wine, soy, sesame oil and basil; long-simmered red-braised beef noodle soup; broth-loosened sesame dan dan noodles; glossy chile-bean mapo tofu; and crisp scallion pancakes by sauce structure, primary protein, cooking vessel and hands-on time.",
+    },
     "german-konigsberger-klopse-caper-cream-sauce-potatoes-green-beans": {
         "slugs": ["classic-black-forest-cake-cherries-whipped-cream", "german-bienenstich-vanilla-cream-almond-caramel"],
         "eyebrow": "German menu guide by meal role",
@@ -2797,28 +2811,28 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Choose a whole charred eggplant fanned into seasoned egg and pan-fried or soft crepe-wrapped vegetables with garlic-peanut sauce; compare vegetable prep, protein, wrapper or binder, active work, serving temperature and make-ahead limits.",
     },
     "soupy-sichuan-style-dan-dan-noodles-pork-sesame": {
-        "slugs": ["sichuan-style-mapo-tofu-pork-rice", "taiwanese-style-red-braised-beef-noodle-soup", "flaky-chinese-scallion-pancakes"],
+        "slugs": ["sichuan-style-mapo-tofu-pork-rice", "taiwanese-style-red-braised-beef-noodle-soup", "flaky-chinese-scallion-pancakes", "taiwanese-three-cup-chicken-thai-basil-ginger-garlic"],
         "eyebrow": "Chinese pantry and texture guide",
         "title": "Choose a Chinese-inspired dinner by sauce and texture",
-        "copy": "Compare broth-loosened sesame dan dan noodles, glossy chile-bean mapo tofu, long-simmered red-braised beef noodle soup and pan-fried layered scallion pancakes by sauce structure, pantry ingredients, texture and hands-on time.",
+        "copy": "Compare broth-loosened sesame dan dan noodles, glossy chile-bean mapo tofu, long-simmered red-braised beef noodle soup and pan-fried layered scallion pancakes alongside saucy Taiwanese three-cup chicken by sauce structure, pantry ingredients, texture and hands-on time.",
     },
     "sichuan-style-mapo-tofu-pork-rice": {
-        "slugs": ["soupy-sichuan-style-dan-dan-noodles-pork-sesame", "taiwanese-style-red-braised-beef-noodle-soup", "flaky-chinese-scallion-pancakes"],
+        "slugs": ["soupy-sichuan-style-dan-dan-noodles-pork-sesame", "taiwanese-style-red-braised-beef-noodle-soup", "flaky-chinese-scallion-pancakes", "taiwanese-three-cup-chicken-thai-basil-ginger-garlic"],
         "eyebrow": "Chinese pantry and texture guide",
         "title": "Choose a Chinese-inspired dinner by sauce and texture",
-        "copy": "Compare glossy chile-bean mapo tofu, broth-loosened sesame dan dan noodles, long-simmered red-braised beef noodle soup and pan-fried layered scallion pancakes by sauce structure, pantry ingredients, texture and hands-on time.",
+        "copy": "Compare glossy chile-bean mapo tofu, broth-loosened sesame dan dan noodles, long-simmered red-braised beef noodle soup and pan-fried layered scallion pancakes alongside saucy Taiwanese three-cup chicken by sauce structure, pantry ingredients, texture and hands-on time.",
     },
     "taiwanese-style-red-braised-beef-noodle-soup": {
-        "slugs": ["soupy-sichuan-style-dan-dan-noodles-pork-sesame", "sichuan-style-mapo-tofu-pork-rice", "flaky-chinese-scallion-pancakes"],
+        "slugs": ["soupy-sichuan-style-dan-dan-noodles-pork-sesame", "sichuan-style-mapo-tofu-pork-rice", "flaky-chinese-scallion-pancakes", "taiwanese-three-cup-chicken-thai-basil-ginger-garlic"],
         "eyebrow": "Chinese pantry and texture guide",
         "title": "Choose a Chinese-inspired dinner by sauce and texture",
-        "copy": "Compare long-simmered red-braised beef noodle soup, broth-loosened sesame dan dan noodles, glossy chile-bean mapo tofu and pan-fried layered scallion pancakes by sauce structure, pantry ingredients, texture and hands-on time.",
+        "copy": "Compare long-simmered red-braised beef noodle soup, broth-loosened sesame dan dan noodles, glossy chile-bean mapo tofu and pan-fried layered scallion pancakes alongside saucy Taiwanese three-cup chicken by sauce structure, pantry ingredients, texture and hands-on time.",
     },
     "flaky-chinese-scallion-pancakes": {
-        "slugs": ["soupy-sichuan-style-dan-dan-noodles-pork-sesame", "sichuan-style-mapo-tofu-pork-rice", "taiwanese-style-red-braised-beef-noodle-soup"],
+        "slugs": ["soupy-sichuan-style-dan-dan-noodles-pork-sesame", "sichuan-style-mapo-tofu-pork-rice", "taiwanese-style-red-braised-beef-noodle-soup", "taiwanese-three-cup-chicken-thai-basil-ginger-garlic"],
         "eyebrow": "Chinese pantry and texture guide",
         "title": "Choose a Chinese-inspired dinner by sauce and texture",
-        "copy": "Compare pan-fried layered scallion pancakes, broth-loosened sesame dan dan noodles, glossy chile-bean mapo tofu and long-simmered red-braised beef noodle soup by sauce structure, pantry ingredients, texture and hands-on time.",
+        "copy": "Compare pan-fried layered scallion pancakes, broth-loosened sesame dan dan noodles, glossy chile-bean mapo tofu and long-simmered red-braised beef noodle soup alongside saucy Taiwanese three-cup chicken by sauce structure, pantry ingredients, texture and hands-on time.",
     },
     "weeknight-aloo-gobi-tomato-cumin-cilantro": {
         "slugs": ["weeknight-palak-paneer-toasted-cumin-ginger", "mumbai-style-pav-bhaji-buttered-rolls-lime", "instant-pot-indian-vegetable-biryani-pomegranate-raita"],
