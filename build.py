@@ -580,7 +580,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "three-cup chicken" in haystack and ("taiwanese" in haystack or "san bei ji" in haystack):
+    if "rice and peas" in haystack and "jamaican" in haystack:
+        products = [
+            ("3 quart heavy saucepan tight fitting lid", "Heavy 3- to 4-quart saucepan with a tight lid", "A heavy base limits scorching while the close lid traps the steam needed to cook the coconut rice evenly without stirring."),
+            ("fine mesh rice strainer 8 inch", "Fine-mesh rice strainer", "A fine screen lets you rinse away loose starch and drain the long-grain rice for the measured 10 minutes without losing grains."),
+            ("heat resistant silicone rice paddle", "Heat-resistant silicone rice paddle", "A broad flexible paddle lifts the rested rice from bottom to top without scratching the pot or crushing the kidney beans."),
+        ]
+    elif "three-cup chicken" in haystack and ("taiwanese" in haystack or "san bei ji" in haystack):
         products = [
             ("5 quart wide stainless steel saute pan with lid", "Wide 4- to 5-quart braiser or sauté pan", "A broad base browns thigh pieces in two quick batches, then exposes enough liquid for a controlled reduction to the visible spoonable sauce."),
             ("thin probe instant read chicken thermometer", "Thin-probe instant-read thermometer", "A narrow probe can enter the largest pieces from the side and confirm 165°F in two centers without reading the hot sauce or pan."),
@@ -2378,6 +2384,30 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "jamaican-rice-and-peas-coconut-kidney-beans": {
+        "slugs": ["instant-pot-jamaican-style-oxtail-butter-beans", "jamaican-style-whole-jerk-chicken-scotch-bonnet-allspice", "jamaican-ackee-saltfish-lime-slaw-tomatoes"],
+        "eyebrow": "Jamaican menu roles and methods",
+        "title": "Pair coconut rice and peas with three distinct Jamaican mains",
+        "copy": "Compare this stovetop coconut-and-kidney-bean side with pressure-cooked oxtail and butter beans, whole jerk chicken and skillet ackee with saltfish by meal role, primary protein, pepper handling, cooking vessel and make-ahead value.",
+    },
+    "instant-pot-jamaican-style-oxtail-butter-beans": {
+        "slugs": ["jamaican-rice-and-peas-coconut-kidney-beans", "jamaican-style-whole-jerk-chicken-scotch-bonnet-allspice", "jamaican-ackee-saltfish-lime-slaw-tomatoes"],
+        "eyebrow": "Jamaican menu roles and methods",
+        "title": "Complete the oxtail plate with rice and peas, then compare Jamaican mains",
+        "copy": "Pair the pressure-cooked oxtail and butter beans with a separate coconut rice-and-peas side, or compare it with whole jerk chicken and skillet ackee with saltfish by primary protein, pepper handling, cooking vessel and make-ahead value.",
+    },
+    "jamaican-style-whole-jerk-chicken-scotch-bonnet-allspice": {
+        "slugs": ["jamaican-rice-and-peas-coconut-kidney-beans", "instant-pot-jamaican-style-oxtail-butter-beans", "jamaican-ackee-saltfish-lime-slaw-tomatoes"],
+        "eyebrow": "Jamaican menu roles and methods",
+        "title": "Build a Jamaican menu around whole jerk chicken",
+        "copy": "Pair whole jerk chicken with coconut rice and peas, or compare it with pressure-cooked oxtail and skillet ackee with saltfish by meal role, primary protein, Scotch bonnet handling, cooking vessel and make-ahead value.",
+    },
+    "jamaican-ackee-saltfish-lime-slaw-tomatoes": {
+        "slugs": ["jamaican-rice-and-peas-coconut-kidney-beans", "instant-pot-jamaican-style-oxtail-butter-beans", "jamaican-style-whole-jerk-chicken-scotch-bonnet-allspice"],
+        "eyebrow": "Jamaican menu roles and methods",
+        "title": "Compare ackee and saltfish with a classic side and two Jamaican mains",
+        "copy": "Compare skillet ackee with saltfish, stovetop coconut rice and peas, pressure-cooked oxtail and whole jerk chicken by meal role, primary protein, pepper handling, cooking vessel and make-ahead value.",
+    },
     "taiwanese-three-cup-chicken-thai-basil-ginger-garlic": {
         "slugs": ["taiwanese-style-red-braised-beef-noodle-soup", "soupy-sichuan-style-dan-dan-noodles-pork-sesame", "sichuan-style-mapo-tofu-pork-rice", "flaky-chinese-scallion-pancakes"],
         "eyebrow": "Chinese and Taiwanese pantry techniques",
