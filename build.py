@@ -544,6 +544,10 @@ def recipe_guide_link(recipe) -> str:
     if recipe.get("slug", "") == "taiwanese-three-cup-chicken-thai-basil-ginger-garlic":
         return f'''<div class="recipe-panel"><p class="eyebrow">Technique guide</p><h2>Check small chicken pieces accurately</h2><p>Use the instant-read thermometer guide's side-entry method, two-piece verification and hot-sauce cautions while the braising liquid reduces.</p><a class="btn btn-outline" href="{href('/guides/instant-read-thermometer-guide/')}">Instant-read thermometer guide</a></div>'''
     links = {
+        "welsh-buck-rarebit-fried-egg-mustard-cabbage-slaw": (
+            "Grate the cheese coarsely for a smooth rarebit",
+            "Use the box-grater guide to choose the coarse face, keep compact cheese blocks stable and avoid fine shreds that clump before melting into the ale base.",
+        ),
         "pakistani-chapli-kebab-tomato-green-chile-anardana": (
             "Why coarse onion shreds hold together better",
             "Use the box-grater guide to compare a drainable coarse onion shred with wet fine-rasp paste, then apply its safe stopping and cleaning rules before mixing the kebabs.",
@@ -580,7 +584,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "rice and peas" in haystack and "jamaican" in haystack:
+    if ("buck rarebit" in haystack or "welsh rarebit" in haystack) and "fried egg" in haystack:
+        products = [
+            ("stainless steel box grater coarse cheese", "Sturdy four-sided box grater", "The coarse face makes loose cheddar and Caerphilly shreds that melt evenly into the warm ale base without compacting."),
+            ("2 quart stainless steel saucepan heavy bottom", "Heavy 2-quart stainless saucepan", "A small heavy pan gives the flour-and-ale base enough depth for steady whisking and limits hot spots while the cheese melts off heat."),
+            ("rimmed broiler safe sheet pan heavy gauge", "Rimmed broiler-safe sheet pan", "A rigid rimmed pan holds all four thick toasts level and contains any cheese drips while the rarebit bubbles six inches below the broiler."),
+        ]
+    elif "rice and peas" in haystack and "jamaican" in haystack:
         products = [
             ("3 quart heavy saucepan tight fitting lid", "Heavy 3- to 4-quart saucepan with a tight lid", "A heavy base limits scorching while the close lid traps the steam needed to cook the coconut rice evenly without stirring."),
             ("fine mesh rice strainer 8 inch", "Fine-mesh rice strainer", "A fine screen lets you rinse away loose starch and drain the long-grain rice for the measured 10 minutes without losing grains."),
@@ -2384,6 +2394,30 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "welsh-buck-rarebit-fried-egg-mustard-cabbage-slaw": {
+        "slugs": ["british-beer-battered-fish-chips-mushy-peas", "smoked-haddock-kedgeree-eggs-peas", "warm-sticky-toffee-pudding-pecan-sauce"],
+        "eyebrow": "British café, pub and pudding traditions",
+        "title": "Compare a Welsh brunch plate with British pub, breakfast and dessert classics",
+        "copy": "Compare broiled Welsh buck rarebit with fried egg, beer-battered fish and chips, curried smoked-haddock kedgeree and warm sticky toffee pudding by meal role, defining technique, primary protein, active time and make-ahead limits.",
+    },
+    "british-beer-battered-fish-chips-mushy-peas": {
+        "slugs": ["welsh-buck-rarebit-fried-egg-mustard-cabbage-slaw", "smoked-haddock-kedgeree-eggs-peas", "warm-sticky-toffee-pudding-pecan-sauce"],
+        "eyebrow": "British café, pub and pudding traditions",
+        "title": "Build a British pub-style menu from fried fish to rarebit and pudding",
+        "copy": "Compare beer-battered fish and chips with broiled Welsh buck rarebit, curried smoked-haddock kedgeree and warm sticky toffee pudding by meal role, defining technique, primary protein, active time and make-ahead limits.",
+    },
+    "smoked-haddock-kedgeree-eggs-peas": {
+        "slugs": ["welsh-buck-rarebit-fried-egg-mustard-cabbage-slaw", "british-beer-battered-fish-chips-mushy-peas", "warm-sticky-toffee-pudding-pecan-sauce"],
+        "eyebrow": "British café, pub and pudding traditions",
+        "title": "Compare kedgeree with three British and Welsh menu roles",
+        "copy": "Compare curried smoked-haddock kedgeree with broiled Welsh buck rarebit, beer-battered fish and chips and warm sticky toffee pudding by meal role, defining technique, primary protein, active time and make-ahead limits.",
+    },
+    "warm-sticky-toffee-pudding-pecan-sauce": {
+        "slugs": ["welsh-buck-rarebit-fried-egg-mustard-cabbage-slaw", "british-beer-battered-fish-chips-mushy-peas", "smoked-haddock-kedgeree-eggs-peas"],
+        "eyebrow": "British café, pub and pudding traditions",
+        "title": "Finish a British menu with sticky toffee pudding",
+        "copy": "Compare warm sticky toffee pudding with broiled Welsh buck rarebit, beer-battered fish and chips and curried smoked-haddock kedgeree by meal role, defining technique, primary protein, active time and make-ahead limits.",
+    },
     "jamaican-rice-and-peas-coconut-kidney-beans": {
         "slugs": ["instant-pot-jamaican-style-oxtail-butter-beans", "jamaican-style-whole-jerk-chicken-scotch-bonnet-allspice", "jamaican-ackee-saltfish-lime-slaw-tomatoes"],
         "eyebrow": "Jamaican menu roles and methods",
