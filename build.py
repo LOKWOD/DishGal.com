@@ -541,6 +541,8 @@ def amazon_link(query: str, label: str, note: str = "") -> str:
     </a>"""
 
 def recipe_guide_link(recipe) -> str:
+    if recipe.get("slug", "") == "passover-chicken-matzo-ball-soup-carrots-celery":
+        return f'''<div class="recipe-panel"><p class="eyebrow">Safety guide</p><h2>Check broth chicken safely without guessing</h2><p>Use the instant-read thermometer guide's side-entry method and two-piece verification before handling or reserving the chicken used to build the broth.</p><a class="btn btn-outline" href="{href('/guides/instant-read-thermometer-guide/')}">Instant-read thermometer guide</a></div>'''
     if recipe.get("slug", "") == "taiwanese-three-cup-chicken-thai-basil-ginger-garlic":
         return f'''<div class="recipe-panel"><p class="eyebrow">Technique guide</p><h2>Check small chicken pieces accurately</h2><p>Use the instant-read thermometer guide's side-entry method, two-piece verification and hot-sauce cautions while the braising liquid reduces.</p><a class="btn btn-outline" href="{href('/guides/instant-read-thermometer-guide/')}">Instant-read thermometer guide</a></div>'''
     links = {
@@ -584,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if ("buck rarebit" in haystack or "welsh rarebit" in haystack) and "fried egg" in haystack:
+    if ("matzo ball soup" in haystack or "matzah ball soup" in haystack) and "chicken" in haystack:
+        products = [
+            ("8 quart stainless steel stockpot heavy bottom lid", "Heavy 8-quart stockpot with lid", "A tall heavy pot holds the chicken and twelve cups of water with enough headroom for slow heating, skimming and a quiet broth-building simmer."),
+            ("fine mesh skimmer shallow soup broth", "Fine-mesh broth skimmer", "A shallow fine screen lifts coagulated protein from the surface during the first simmer without removing useful broth or disturbing the chicken."),
+            ("medium cookie scoop 1 tablespoon", "One-tablespoon cookie scoop", "A consistent scoop portions eighteen similar matzo balls so their centers finish together during the covered thirty-minute simmer."),
+        ]
+    elif ("buck rarebit" in haystack or "welsh rarebit" in haystack) and "fried egg" in haystack:
         products = [
             ("stainless steel box grater coarse cheese", "Sturdy four-sided box grater", "The coarse face makes loose cheddar and Caerphilly shreds that melt evenly into the warm ale base without compacting."),
             ("2 quart stainless steel saucepan heavy bottom", "Heavy 2-quart stainless saucepan", "A small heavy pan gives the flour-and-ale base enough depth for steady whisking and limits hot spots while the cheese melts off heat."),
@@ -2394,6 +2402,30 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "passover-chicken-matzo-ball-soup-carrots-celery": {
+        "slugs": ["instant-pot-chicken-noodle-soup", "instant-pot-lemon-chicken-orzo-soup", "instant-pot-southern-chicken-flat-dumplings"],
+        "eyebrow": "Chicken soup and dumpling comfort",
+        "title": "Compare matzo-ball soup with three practical chicken comfort soups",
+        "copy": "Compare clear from-scratch chicken broth with matzo balls, classic pressure-cooked noodles, lemony orzo and Southern flat dumplings by broth style, starch, active work and make-ahead strategy.",
+    },
+    "instant-pot-chicken-noodle-soup": {
+        "slugs": ["passover-chicken-matzo-ball-soup-carrots-celery", "instant-pot-lemon-chicken-orzo-soup", "instant-pot-southern-chicken-flat-dumplings"],
+        "eyebrow": "Chicken soup and dumpling comfort",
+        "title": "Choose a chicken soup by noodle, grain or dumpling",
+        "copy": "Compare familiar chicken noodle soup with clear Passover matzo-ball soup, lemony chicken orzo and Southern chicken with flat dumplings by cook method, starch, broth character and make-ahead limits.",
+    },
+    "instant-pot-lemon-chicken-orzo-soup": {
+        "slugs": ["passover-chicken-matzo-ball-soup-carrots-celery", "instant-pot-chicken-noodle-soup", "instant-pot-southern-chicken-flat-dumplings"],
+        "eyebrow": "Chicken soup and dumpling comfort",
+        "title": "Compare lemon-orzo soup with noodle and dumpling alternatives",
+        "copy": "Compare bright chicken orzo with clear Passover matzo-ball soup, classic chicken noodles and Southern flat dumplings by acidity, starch, cook method and leftover texture.",
+    },
+    "instant-pot-southern-chicken-flat-dumplings": {
+        "slugs": ["passover-chicken-matzo-ball-soup-carrots-celery", "instant-pot-chicken-noodle-soup", "instant-pot-lemon-chicken-orzo-soup"],
+        "eyebrow": "Chicken soup and dumpling comfort",
+        "title": "Compare Southern flat dumplings with three chicken-soup styles",
+        "copy": "Compare creamy Southern chicken and flat dumplings with clear Passover matzo-ball soup, classic chicken noodles and lemony orzo by dumpling structure, broth body, pressure timing and storage.",
+    },
     "welsh-buck-rarebit-fried-egg-mustard-cabbage-slaw": {
         "slugs": ["british-beer-battered-fish-chips-mushy-peas", "smoked-haddock-kedgeree-eggs-peas", "warm-sticky-toffee-pudding-pecan-sauce"],
         "eyebrow": "British café, pub and pudding traditions",
