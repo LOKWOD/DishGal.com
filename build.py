@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if ("matzo ball soup" in haystack or "matzah ball soup" in haystack) and "chicken" in haystack:
+    if ("feteer meshaltet" in haystack or "fateer meshaltet" in haystack) and "egyptian" in haystack:
+        products = [
+            ("extra large silicone pastry mat non slip", "Extra-large silicone pastry mat", "A broad non-slip surface gives each rested dough ball room to stretch into a translucent sheet while keeping ghee contained and the counter easier to clean."),
+            ("wide flexible stainless steel bench scraper dough", "Wide flexible bench scraper", "A thin broad edge lifts the folded packet cleanly from the work surface without puncturing the delicate laminated sheets."),
+            ("14 inch heavy aluminum pizza pan solid", "Heavy 14-inch aluminum pizza pan", "A rigid conductive round supports the twelve-inch pastry and transfers high oven heat quickly for a browned base and fully set center."),
+        ]
+    elif ("matzo ball soup" in haystack or "matzah ball soup" in haystack) and "chicken" in haystack:
         products = [
             ("8 quart stainless steel stockpot heavy bottom lid", "Heavy 8-quart stockpot with lid", "A tall heavy pot holds the chicken and twelve cups of water with enough headroom for slow heating, skimming and a quiet broth-building simmer."),
             ("fine mesh skimmer shallow soup broth", "Fine-mesh broth skimmer", "A shallow fine screen lifts coagulated protein from the surface during the first simmer without removing useful broth or disturbing the chicken."),
@@ -2402,6 +2408,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "egyptian-feteer-meshaltet-honey-cream-feta": {
+        "slugs": ["instant-pot-egyptian-style-ful-medames-breakfast-platter", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-molokhia-golden-chicken-rice", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
+        "eyebrow": "Egyptian breakfast and home-cooking guide",
+        "title": "Build an Egyptian table from flaky breakfast pastry to ful, koshari, molokhia, pasta bake and syrup cake",
+        "copy": "Compare hand-layered feteer meshaltet with pressure-cooked ful medames, pantry-driven koshari, chicken-broth molokhia, macarona béchamel and syrup-soaked basbousa by meal role, defining technique, primary base, active work and make-ahead limits.",
+    },
     "passover-chicken-matzo-ball-soup-carrots-celery": {
         "slugs": ["instant-pot-chicken-noodle-soup", "instant-pot-lemon-chicken-orzo-soup", "instant-pot-southern-chicken-flat-dumplings"],
         "eyebrow": "Chicken soup and dumpling comfort",
@@ -2523,25 +2535,25 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Choose pressure-cooked beet borscht with white beans and dill for a budget-friendly soup that improves after chilling, or skillet-fried grated potato pancakes with a thermometer-checked beef center for a crisp weekend dinner; compare active work, primary vegetable, protein, texture and reheating strategy.",
     },
     "egyptian-molokhia-golden-chicken-rice": {
-        "slugs": ["egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
+        "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
         "eyebrow": "Egyptian menu guide by meal role and method",
         "title": "Build an Egyptian menu from green soup to street-food bowl, pasta bake and syrup cake",
         "copy": "Compare chicken-broth molokhia with browned whole chicken and rice, pantry-driven vegan koshari, layered macarona béchamel with spiced beef, and syrup-soaked basbousa by meal role, core starch, active work, serving temperature and make-ahead strategy.",
     },
     "egyptian-koshari-crispy-onions-garlic-vinegar-sauce": {
-        "slugs": ["egyptian-molokhia-golden-chicken-rice", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
+        "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "egyptian-molokhia-golden-chicken-rice", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
         "eyebrow": "Egyptian menu guide by meal role and method",
         "title": "Build an Egyptian menu from street-food bowl to green soup, pasta bake and syrup cake",
         "copy": "Compare pantry-driven vegan koshari with crisp onions and garlic vinegar, chicken-broth molokhia, layered macarona béchamel with spiced beef, and syrup-soaked basbousa by meal role, core starch, active work, serving temperature and make-ahead strategy.",
     },
     "egyptian-macarona-bechamel-spiced-beef": {
-        "slugs": ["egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-molokhia-golden-chicken-rice", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
+        "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-molokhia-golden-chicken-rice", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
         "eyebrow": "Egyptian menu guide by meal role and method",
         "title": "Build an Egyptian menu from family pasta bake to street food, green soup and syrup cake",
         "copy": "Compare layered macarona béchamel with spiced beef, pantry-driven vegan koshari, chicken-broth molokhia and syrup-soaked basbousa by meal role, core starch, active work, serving temperature and make-ahead strategy.",
     },
     "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts": {
-        "slugs": ["egyptian-molokhia-golden-chicken-rice", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-macarona-bechamel-spiced-beef"],
+        "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "egyptian-molokhia-golden-chicken-rice", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-macarona-bechamel-spiced-beef"],
         "eyebrow": "Egyptian menu guide by meal role and method",
         "title": "Build an Egyptian menu from syrup cake to green soup, street-food bowl and pasta bake",
         "copy": "Compare syrup-soaked basbousa, chicken-broth molokhia, pantry-driven vegan koshari and layered macarona béchamel with spiced beef by meal role, core starch, active work, serving temperature and make-ahead strategy.",
@@ -2829,7 +2841,7 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare sweet baked apple oatmeal with creamy stovetop miso oats, pressure-cooked fava beans, poached eggs over garlicky yogurt and skillet-finished gallo pinto by base, texture, active time and make-ahead limits.",
     },
     "instant-pot-egyptian-style-ful-medames-breakfast-platter": {
-        "slugs": ["miso-savory-oats-poached-eggs-sesame-chive-crunch", "apple-cinnamon-baked-oatmeal", "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter", "costa-rican-gallo-pinto-eggs-cheese-tortillas"],
+        "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "miso-savory-oats-poached-eggs-sesame-chive-crunch", "apple-cinnamon-baked-oatmeal", "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter", "costa-rican-gallo-pinto-eggs-cheese-tortillas"],
         "eyebrow": "Breakfast base and egg guide",
         "title": "Choose a savory or sweet breakfast by base and method",
         "copy": "Compare pressure-cooked fava beans with creamy stovetop miso oats, sweet baked oatmeal, poached eggs over garlicky yogurt and skillet-finished gallo pinto by base, texture, active time and make-ahead limits.",
