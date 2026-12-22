@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if ("feteer meshaltet" in haystack or "fateer meshaltet" in haystack) and "egyptian" in haystack:
+    if "misir wot" in haystack and "gomen besiga" in haystack:
+        products = [
+            ("6 quart enameled cast iron dutch oven", "Heavy 5- to 6-quart Dutch oven", "A broad heavy base browns lamb in uncrowded batches, holds the bulky collards and maintains the quiet covered braise needed for tender shoulder."),
+            ("4 quart stainless steel saucepan heavy bottom lid", "Heavy 3- to 4-quart saucepan with lid", "A thick base and close lid steady the red-lentil simmer while leaving enough room to stir the bottom frequently as the misir wot thickens."),
+            ("8 inch fine mesh strainer stainless steel", "Eight-inch fine-mesh strainer", "A fine screen rinses split red lentils without losing them and drains their surface water before they enter the measured cooking liquid."),
+        ]
+    elif ("feteer meshaltet" in haystack or "fateer meshaltet" in haystack) and "egyptian" in haystack:
         products = [
             ("extra large silicone pastry mat non slip", "Extra-large silicone pastry mat", "A broad non-slip surface gives each rested dough ball room to stretch into a translucent sheet while keeping ghee contained and the counter easier to clean."),
             ("wide flexible stainless steel bench scraper dough", "Wide flexible bench scraper", "A thin broad edge lifts the folded packet cleanly from the work surface without puncturing the delicate laminated sheets."),
@@ -2408,6 +2414,18 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "ethiopian-misir-wot-gomen-besiga-injera": {
+        "slugs": ["instant-pot-ethiopian-doro-wat-eggs-injera"],
+        "eyebrow": "Ethiopian injera-table guide",
+        "title": "Compare a two-stew injera platter with pressure-cooked doro wat",
+        "copy": "Compare berbere-spiced misir wot with lamb-and-collard gomen besiga against chicken doro wat by main protein, lentil or egg component, cook method, active work and make-ahead strategy.",
+    },
+    "instant-pot-ethiopian-doro-wat-eggs-injera": {
+        "slugs": ["ethiopian-misir-wot-gomen-besiga-injera"],
+        "eyebrow": "Ethiopian injera-table guide",
+        "title": "Choose an Ethiopian platter by stew, protein and cook method",
+        "copy": "Compare pressure-cooked chicken doro wat with a stovetop platter of red-lentil misir wot and lamb-and-collard gomen besiga by protein, pot setup, finishing texture, active work and make-ahead strategy.",
+    },
     "egyptian-feteer-meshaltet-honey-cream-feta": {
         "slugs": ["instant-pot-egyptian-style-ful-medames-breakfast-platter", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-molokhia-golden-chicken-rice", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
         "eyebrow": "Egyptian breakfast and home-cooking guide",
