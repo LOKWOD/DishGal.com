@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "misir wot" in haystack and "gomen besiga" in haystack:
+    if "sua gai" in haystack and ("shredded chicken" in haystack or "lao" in haystack):
+        products = [
+            ("4 quart stainless steel saucepan with lid heavy bottom", "Heavy 4-quart saucepan", "One measured pot poaches both chicken cuts gently, then boils the reserved broth dressing after a thorough wash so the warm salad stays streamlined."),
+            ("granite mortar and pestle 2 cup", "Medium granite mortar and pestle", "A rough, stable bowl turns cooled toasted rice into coarse khao khua and the blistered shallots, garlic and chile into the recipe's aromatic paste."),
+            ("thin probe instant read poultry thermometer", "Thin-probe instant-read thermometer", "A narrow probe enters a breast and a thigh from the side to verify 165°F without cutting away the juices needed for clean shreds."),
+        ]
+    elif "misir wot" in haystack and "gomen besiga" in haystack:
         products = [
             ("6 quart enameled cast iron dutch oven", "Heavy 5- to 6-quart Dutch oven", "A broad heavy base browns lamb in uncrowded batches, holds the bulky collards and maintains the quiet covered braise needed for tender shoulder."),
             ("4 quart stainless steel saucepan heavy bottom lid", "Heavy 3- to 4-quart saucepan with lid", "A thick base and close lid steady the red-lentil simmer while leaving enough room to stir the bottom frequently as the misir wot thickens."),
@@ -2414,6 +2420,30 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "lao-sua-gai-shredded-chicken-roasted-shallots-toasted-rice": {
+        "slugs": ["thai-style-shrimp-som-tam-green-papaya-peanuts", "hanoi-style-bun-cha-grilled-pork-noodles-herbs", "burmese-style-tea-leaf-salad-cabbage-peanuts-dried-shrimp"],
+        "eyebrow": "Southeast Asian herb-forward salad guide",
+        "title": "Compare four bright, savory salads by protein, texture and defining dressing",
+        "copy": "Compare Lao shredded-chicken sua gai with shrimp som tam, grilled-pork bún chả and fermented tea-leaf salad by main protein, fresh-herb profile, toasted or crunchy component, active work and make-ahead limits.",
+    },
+    "thai-style-shrimp-som-tam-green-papaya-peanuts": {
+        "slugs": ["lao-sua-gai-shredded-chicken-roasted-shallots-toasted-rice", "hanoi-style-bun-cha-grilled-pork-noodles-herbs", "burmese-style-tea-leaf-salad-cabbage-peanuts-dried-shrimp"],
+        "eyebrow": "Southeast Asian herb-forward salad guide",
+        "title": "Choose a bright Southeast Asian salad by protein and crunch",
+        "copy": "Compare pounded green-papaya som tam with Lao shredded-chicken sua gai, Vietnamese grilled-pork bún chả and Burmese tea-leaf salad by protein, dressing, crisp component, cook method and leftover texture.",
+    },
+    "hanoi-style-bun-cha-grilled-pork-noodles-herbs": {
+        "slugs": ["lao-sua-gai-shredded-chicken-roasted-shallots-toasted-rice", "thai-style-shrimp-som-tam-green-papaya-peanuts", "burmese-style-tea-leaf-salad-cabbage-peanuts-dried-shrimp"],
+        "eyebrow": "Southeast Asian herb-forward salad guide",
+        "title": "Compare an herb-heavy noodle plate with three crisp, savory salads",
+        "copy": "Compare grilled-pork bún chả with Lao shredded-chicken sua gai, green-papaya som tam and Burmese tea-leaf salad by starch, protein, fresh-herb role, sauce structure and make-ahead strategy.",
+    },
+    "burmese-style-tea-leaf-salad-cabbage-peanuts-dried-shrimp": {
+        "slugs": ["lao-sua-gai-shredded-chicken-roasted-shallots-toasted-rice", "thai-style-shrimp-som-tam-green-papaya-peanuts", "hanoi-style-bun-cha-grilled-pork-noodles-herbs"],
+        "eyebrow": "Southeast Asian herb-forward salad guide",
+        "title": "Compare fermented tea-leaf salad with three protein-forward alternatives",
+        "copy": "Compare laphet thoke with Lao shredded-chicken sua gai, shrimp som tam and Vietnamese grilled-pork bún chả by defining fermented or fish-sauce element, crunch, protein, active work and holding time.",
+    },
     "ethiopian-misir-wot-gomen-besiga-injera": {
         "slugs": ["instant-pot-ethiopian-doro-wat-eggs-injera"],
         "eyebrow": "Ethiopian injera-table guide",
