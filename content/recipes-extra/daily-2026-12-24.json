@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "polish-barszcz-czerwony-mushroom-uszka",
+    "title": "Polish Barszcz Czerwony with Mushroom Uszka",
+    "dek": "Clear, tangy beet broth and little porcini-and-cremini dumplings make a meatless Polish Christmas Eve starter. Make either part ahead and bring them together just before serving.",
+    "collection": "vegetarian",
+    "protein": [
+      "vegetarian"
+    ],
+    "difficulty": "Intermediate",
+    "prep_minutes": 50,
+    "cook_minutes": 45,
+    "total_minutes": 95,
+    "servings": 6,
+    "calories": 190,
+    "cost_per_serving": "$2.25",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Barszcz_z_uszkami.jpg",
+    "image_alt": "Clear ruby-red beet broth with small folded uszka dumplings and a parsley sprig in a white bowl",
+    "image_credit": "Michał Lech / Wikimedia Commons",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:Barszcz_z_uszkami.jpg",
+    "image_license": "CC0 1.0",
+    "image_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": [
+      "Polish Christmas Eve",
+      "Wigilia",
+      "clear beet soup",
+      "barszcz czerwony",
+      "mushroom uszka",
+      "vegetarian starter",
+      "make-ahead soup",
+      "meatless holiday"
+    ],
+    "ingredients": [
+      "For the barszcz: 1 3/4 lb (800 g) raw red beets, peeled and sliced 1/4 inch thick",
+      "5 cups (1.2 L) low-sodium vegetable broth, plus up to 1 cup (240 ml) hot water if needed after straining",
+      "1 medium carrot (70 g), sliced",
+      "1 small yellow onion (100 g), halved",
+      "2 garlic cloves, lightly crushed",
+      "1 bay leaf and 3 whole allspice berries",
+      "3/4 tsp fine sea salt, plus more to taste",
+      "2 to 3 tbsp apple cider vinegar, divided",
+      "1 tsp sugar, optional",
+      "For the filling: 1/2 oz (14 g) commercially dried porcini, plus 3/4 cup (180 ml) hot water to soak",
+      "8 oz (225 g) cremini mushrooms, finely chopped",
+      "1 small yellow onion (100 g), finely diced",
+      "1 tbsp neutral oil",
+      "1/4 tsp fine sea salt and 1/4 tsp ground black pepper",
+      "For the dough: 1 1/3 cups (160 g) all-purpose flour, plus up to 2 tbsp for rolling",
+      "1/4 tsp fine sea salt",
+      "1/3 cup (80 ml) warm water, plus up to 2 tsp if needed",
+      "1 tsp neutral oil",
+      "For boiling: 3 qt (2.8 L) water and 2 tsp fine sea salt",
+      "6 small curly parsley sprigs, for serving"
+    ],
+    "instructions": [
+      {
+        "name": "Start the beet broth",
+        "text": "Combine the beets, broth, carrot, onion halves, garlic, bay, allspice and 3/4 teaspoon salt in a 5-quart pot. Bring to a simmer, then cook partially covered over medium-low heat for 30 to 35 minutes, just until the beet slices are tender and the broth is deep red. Aim for a few small bubbles, roughly 185–195°F (85–91°C), not a rolling boil."
+      },
+      {
+        "name": "Soak the porcini and rest the dough",
+        "text": "As the broth heats, cover the dried porcini with 3/4 cup hot water and soak for 20 minutes. In a separate bowl, mix 160 g flour and 1/4 teaspoon salt. Stir in 1/3 cup warm water and 1 teaspoon oil, then knead on the counter for 4 to 5 minutes until smooth. If dry flour will not incorporate, add up to 2 teaspoons water, 1 teaspoon at a time. Cover and rest for at least 20 minutes while you cook the filling."
+      },
+      {
+        "name": "Cook the mushroom filling until dry",
+        "text": "Lift the porcini out of the soaking liquid so any grit stays behind. Rinse briefly if gritty, blot dry and mince. Heat 1 tablespoon oil in a skillet over medium heat. Cook the diced onion for 4 to 5 minutes until soft but not brown. Add both mushrooms, 1/4 teaspoon salt and the pepper. Cook over medium-high heat for 8 to 12 minutes, stirring frequently, until the mushrooms have softened, no liquid pools, and a spatula leaves a dry path across the pan. Spread on a plate to cool completely."
+      },
+      {
+        "name": "Strain and balance the barszcz",
+        "text": "Pour the red broth through a fine-mesh strainer into a clean heatproof vessel; do not press the solids. If the yield is short of 4 1/2 cups (1.1 L), top up with hot water. Stir in 2 tablespoons vinegar, then taste and add up to 1 tablespoon more and the optional sugar if the acidity is sharp. Keep covered off the heat while you shape; reserve the strained beets for a separate salad if you like."
+      },
+      {
+        "name": "Fold 36 little ears",
+        "text": "Divide the dough into three pieces and keep two covered. On a lightly floured surface roll one piece about 1/16 inch (1.5–2 mm) thick and cut 12 roughly 2-inch (5 cm) squares; reroll scraps as needed. Set 3/4 level teaspoon cool filling on each. Fold corner to corner into a triangle, press air out around the filling, then pinch the edges shut. Wrap the two long corners around a fingertip and pinch them together. If a seam is dry, dab it with water before pinching. Repeat with the remaining dough and filling; set the dumplings on a lightly floured tray."
+      },
+      {
+        "name": "Boil the uszka separately",
+        "text": "Bring the 3 quarts water and 2 teaspoons salt to a boil in the cleaned pot. Add half the uszka, stir gently to release any stuck to the base, then reduce to a lively simmer. Once the dumplings float, cook 2 to 3 minutes more. Cut one open to check that the thick seam is tender with no raw flour line and that the center is hot. Lift out with a slotted spoon. Repeat for the second batch."
+      },
+      {
+        "name": "Serve in warm bowls",
+        "text": "While the second batch cooks, warm the strained broth until steaming. Set six dumplings in each shallow bowl and add about 3/4 cup ruby broth. Top each with a small curly parsley sprig. Serve without cream or vegetables in the bowl so the clear broth and folded dumplings stay distinct."
+      }
+    ],
+    "why_it_works": [
+      "A gentle simmer extracts color and flavor from thin beet slices. Straining without squeezing leaves a clearer broth.",
+      "Adding vinegar at the end lets you set the tartness after the actual broth yield is known. Sugar is optional because beets vary in sweetness.",
+      "Cooling and drying the mushroom filling protects the seam. Once hot, the filling will steam inside rather than leak through the wrapper.",
+      "Resting the dough makes it easier to roll thin without snapping back. Small squares fold into the classic ear shape without a cutter.",
+      "Cooking the uszka in separate salted water prevents surface flour from clouding the ruby broth."
+    ],
+    "swaps": [
+      "For a zakwas finish, replace the vinegar and up to 1/2 cup of the strained broth with 1/4 to 1/2 cup prepared Polish fermented beet starter. Add it off the heat in increments and adjust salt after tasting.",
+      "Dried boletes or dried shiitake can stand in for porcini by weight. Use commercially identified dried mushrooms and remove tough shiitake stems before mincing.",
+      "White button mushrooms work in place of cremini. Cook until the pan is dry, even if they take a minute or two longer.",
+      "For a faster holiday first course, cook purchased mushroom uszka according to their package in a separate pot. Check the ingredient label if you need the meal to remain vegetarian."
+    ],
+    "storage": "Refrigerate the broth and cooked uszka separately in shallow covered containers within 2 hours; use within 3 to 4 days. For best texture, freeze uncooked uszka on a tray, then transfer to a bag for up to 2 months; simmer from frozen and cut one open to check the seam, allowing an extra 2 to 3 minutes. Freeze strained broth separately for up to 2 months and thaw it in the refrigerator. Bring leftover broth to a boil, then take it off the heat. Reheat cooked dumplings separately to 165°F (74°C) before adding them to the bowls.",
+    "notes": [
+      "The Polish Tourism Organisation’s guide to Christmas Eve describes barszcz with small mushroom dumplings among Wigilia dishes. This same-day, vinegar-finished version is a shortcut for cooks without fermented beet starter, not a claim that every household uses vinegar.",
+      "Make-ahead plan: strain and chill the broth a day ahead; shape and freeze uncooked uszka on a tray. On serving day, reheat the broth, boil the dumplings separately and assemble at the table.",
+      "If the mushroom pan is wet, keep cooking before you season or chill the filling. A teaspoon of cold, dry filling should mound without leaving a puddle.",
+      "Use plain red beets, not golden beets or pre-pickled slices. Strongly colored vegetable broth can darken the soup, so choose a light broth if possible.",
+      "Use a washable board or a rimmed tray for the beets. Wash splashes before they dry.",
+      "Nutrition and US grocery cost are estimates per starter serving of six uszka and 3/4 cup broth; prices vary, especially for dried porcini."
+    ],
+    "faqs": [
+      {
+        "q": "How is clear Polish barszcz different from chunky beet borscht?",
+        "a": "This version is a strained, tart beet broth served as a small first course with mushroom uszka. The beets and aromatics flavor the liquid but are not served in it. For a meal-size bowl with vegetables and beans, choose the site’s Ukrainian-style borscht instead."
+      },
+      {
+        "q": "How can I keep the mushroom dumplings from opening?",
+        "a": "Use no more than 3/4 level teaspoon of cold, dry filling, keep flour off the inner edges, and squeeze air out before pinching. Lower the water from a rolling boil to a steady simmer and use a slotted spoon rather than pouring the dumplings into a colander."
+      },
+      {
+        "q": "What can I do now if dinner is tomorrow?",
+        "a": "Finish, strain and chill the barszcz today. Shape the uncooked uszka and freeze them in a single layer; bag them once firm. Tomorrow, bring the broth to a boil just before serving and cook the frozen dumplings separately so the broth stays clear."
+      }
+    ],
+    "pantry": [
+      "barszcz czerwony",
+      "barszcz z uszkami",
+      "mushroom uszka",
+      "clear Polish beet soup",
+      "Wigilia starter",
+      "red beets",
+      "dried porcini",
+      "cremini mushrooms",
+      "apple cider vinegar",
+      "vegetable broth",
+      "allspice berries",
+      "zakwas buraczany",
+      "make-ahead dumplings"
+    ],
+    "date_published": "2026-12-24",
+    "date_modified": "2026-12-24"
+  }
+]

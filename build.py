@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if "sua gai" in haystack and ("shredded chicken" in haystack or "lao" in haystack):
+    if recipe.get("slug") == "polish-barszcz-czerwony-mushroom-uszka":
+        products = [
+            ("5 quart stainless steel soup pot with lid", "5-quart soup pot", "Use it for a gentle beet simmer, then wash it and boil the uszka separately so flour does not cloud the broth."),
+            ("stainless steel fine mesh kitchen strainer", "Fine-mesh kitchen strainer", "Catch the beet slices and whole spices without pressing them into the broth."),
+            ("smooth wooden rolling pin for dough", "Smooth wooden rolling pin", "Roll the rested dough evenly so the doubled edges of the little dumplings cook through before the centers soften."),
+        ]
+    elif "sua gai" in haystack and ("shredded chicken" in haystack or "lao" in haystack):
         products = [
             ("4 quart stainless steel saucepan with lid heavy bottom", "Heavy 4-quart saucepan", "One measured pot poaches both chicken cuts gently, then boils the reserved broth dressing after a thorough wash so the warm salad stays streamlined."),
             ("granite mortar and pestle 2 cup", "Medium granite mortar and pestle", "A rough, stable bowl turns cooled toasted rice into coarse khao khua and the blistered shallots, garlic and chile into the recipe's aromatic paste."),
@@ -2420,6 +2426,18 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "polish-barszcz-czerwony-mushroom-uszka": {
+        "slugs": ["instant-pot-polish-bigos-pork-kielbasa-sauerkraut","polish-potato-cheese-pierogi","instant-pot-ukrainian-beet-borscht-white-beans-dill"],
+        "eyebrow": "Polish holiday cooking",
+        "title": "Build a Polish winter menu, or choose a different beet soup",
+        "copy": "Serve clear barszcz as a meatless Christmas Eve starter. For another meal, choose potato-cheese pierogi or a hearty bigos with pork and kielbasa. Prefer a full bowl of vegetables and beans? Choose the chunky Ukrainian-style borscht instead.",
+    },
+    "instant-pot-polish-bigos-pork-kielbasa-sauerkraut": {
+        "slugs": ["polish-barszcz-czerwony-mushroom-uszka","polish-potato-cheese-pierogi"],
+        "eyebrow": "Polish holiday cooking",
+        "title": "Choose between hunter’s stew, clear beet soup and pierogi",
+        "copy": "At a holiday table, serve barszcz and mushroom uszka as a small meatless first course; save pork-and-kielbasa bigos for a separate main meal. If cooking both, chill the finished bigos and strained broth separately the day before, and boil the uszka only when ready to serve.",
+    },
     "lao-sua-gai-shredded-chicken-roasted-shallots-toasted-rice": {
         "slugs": ["thai-style-shrimp-som-tam-green-papaya-peanuts", "hanoi-style-bun-cha-grilled-pork-noodles-herbs", "burmese-style-tea-leaf-salad-cabbage-peanuts-dried-shrimp"],
         "eyebrow": "Southeast Asian herb-forward salad guide",
@@ -2577,10 +2595,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Choose skillet-fried grated potato pancakes with a thermometer-checked beef center for a crisp weekend dinner, or pressure-cooked beet borscht with white beans and dill for a budget-friendly soup that improves after chilling; compare active work, primary vegetable, protein, texture and reheating strategy.",
     },
     "instant-pot-ukrainian-beet-borscht-white-beans-dill": {
-        "slugs": ["ukrainian-meat-filled-deruny-sour-cream"],
+        "slugs": ["polish-barszcz-czerwony-mushroom-uszka", "ukrainian-meat-filled-deruny-sour-cream"],
         "eyebrow": "Ukrainian comfort food by technique",
         "title": "Compare make-ahead beet borscht with crisp filled deruny",
-        "copy": "Choose pressure-cooked beet borscht with white beans and dill for a budget-friendly soup that improves after chilling, or skillet-fried grated potato pancakes with a thermometer-checked beef center for a crisp weekend dinner; compare active work, primary vegetable, protein, texture and reheating strategy.",
+        "copy": "Choose pressure-cooked beet borscht with white beans and dill for a budget-friendly soup that improves after chilling, or skillet-fried grated potato pancakes with a thermometer-checked beef center for a crisp weekend dinner; compare active work, primary vegetable, protein, texture and reheating strategy. For a lighter beet starter without beans or cabbage, see Polish barszcz with separately boiled mushroom uszka.",
     },
     "egyptian-molokhia-golden-chicken-rice": {
         "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "egyptian-koshari-crispy-onions-garlic-vinegar-sauce", "egyptian-macarona-bechamel-spiced-beef", "egyptian-style-basbousa-yogurt-lemon-syrup-pine-nuts"],
@@ -2943,10 +2961,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare fried fork-sealed wheat empanadas, boiled-and-seared pierogi, griddled masa pupusas and soft fresh lumpia by wrapper, filling moisture, sealing method and make-ahead strategy.",
     },
     "polish-potato-cheese-pierogi": {
-        "slugs": ["afghan-style-aushak-leek-dumplings-tomato-garlic-yogurt", "afghan-style-potato-scallion-bolani-yogurt", "nepali-style-spinach-vegetable-momos-tomato-sesame-achar"],
+        "slugs": ["polish-barszcz-czerwony-mushroom-uszka", "afghan-style-aushak-leek-dumplings-tomato-garlic-yogurt", "afghan-style-potato-scallion-bolani-yogurt", "nepali-style-spinach-vegetable-momos-tomato-sesame-achar"],
         "eyebrow": "Filled doughs by cooking method",
         "title": "Compare boiled, griddled and steamed filled doughs",
-        "copy": "Compare boiled-then-sautéed potato-cheese pierogi, boiled leek-filled aushak with tomato and yogurt, skillet-crisp Afghan bolani with potato and scallion, and steamed spinach momos with tomato-sesame achar by wrapper, moisture control, sealing method and make-ahead strategy.",
+        "copy": "Compare boiled-then-sautéed potato-cheese pierogi, boiled leek-filled aushak with tomato and yogurt, skillet-crisp Afghan bolani with potato and scallion, and steamed spinach momos with tomato-sesame achar by wrapper, moisture control, sealing method and make-ahead strategy. For a smaller Polish dumpling served in soup, see the square-cut mushroom uszka and their make-ahead instructions.",
     },
     "salvadoran-style-bean-cheese-pupusas-curtido-salsa-roja": {
         "slugs": ["crispy-fried-beef-empanadas-paprika-cumin", "polish-potato-cheese-pierogi", "filipino-lumpiang-sariwa-garlic-peanut-sauce"],
