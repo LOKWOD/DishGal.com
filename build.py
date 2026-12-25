@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "polish-barszcz-czerwony-mushroom-uszka":
+    if recipe.get("slug") == "french-duchess-potatoes-crisp-piped-rosettes":
+        products = [
+            ("stainless steel potato ricer kitchen", "Stainless-steel potato ricer", "Press the hot potatoes through once for smooth mash that won't clog the piping tip."),
+            ("large open star piping tip and piping bags set", "Piping bags with a large open star tip", "Use a tip with an opening about half an inch wide to make deep ridges that brown in the oven."),
+            ("rimmed half sheet baking pan 18 by 13", "Rimmed half-sheet pan", "A flat 18-by-13-inch pan gives the rosettes room to brown without touching."),
+        ]
+    elif recipe.get("slug") == "polish-barszcz-czerwony-mushroom-uszka":
         products = [
             ("5 quart stainless steel soup pot with lid", "5-quart soup pot", "Use it for a gentle beet simmer, then wash it and boil the uszka separately so flour does not cloud the broth."),
             ("stainless steel fine mesh kitchen strainer", "Fine-mesh kitchen strainer", "Catch the beet slices and whole spices without pressing them into the broth."),
@@ -2426,6 +2432,24 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "french-duchess-potatoes-crisp-piped-rosettes": {
+        "slugs": ["instant-pot-french-style-coq-au-vin-mushrooms","garlic-butter-cast-iron-ribeye-steakhouse-mash","individual-beef-cottage-pies-golden-potato-swirls"],
+        "eyebrow": "Potatoes for roast dinners",
+        "title": "When to pipe the potatoes and when to leave them mashed",
+        "copy": "Bake duchess rosettes separately when you want crisp edges alongside a saucy coq au vin. Serve spoonable mash with ribeye if the oven is occupied, or pipe the mash onto individual cottage pies when the potatoes need to cap a filling.",
+    },
+    "instant-pot-french-style-coq-au-vin-mushrooms": {
+        "slugs": ["french-duchess-potatoes-crisp-piped-rosettes"],
+        "eyebrow": "French dinner pairing",
+        "title": "Give the chicken sauce a crisp-edged side",
+        "copy": "Pipe duchess potatoes a day ahead and bake them while the pressure cooker runs. Set the rosettes beside the chicken rather than under the sauce if you want their ridges to stay crisp.",
+    },
+    "garlic-butter-cast-iron-ribeye-steakhouse-mash": {
+        "slugs": ["french-duchess-potatoes-crisp-piped-rosettes"],
+        "eyebrow": "Steakhouse potato sides",
+        "title": "Trade creamy mash for crisp rosettes",
+        "copy": "Keep the spoonable mash for a fast skillet dinner. For a holiday steak dinner, pipe duchess potatoes ahead of time and start frying the steaks as the baked rosettes finish, so both arrive warm without sharing a pan.",
+    },
     "polish-barszcz-czerwony-mushroom-uszka": {
         "slugs": ["instant-pot-polish-bigos-pork-kielbasa-sauerkraut","polish-potato-cheese-pierogi","instant-pot-ukrainian-beet-borscht-white-beans-dill"],
         "eyebrow": "Polish holiday cooking",
@@ -2727,10 +2751,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare saffron seafood paella, dark-roux shrimp and crab gumbo, butter-roux shrimp étouffée and tomato-wine cioppino by thickener, liquid ratio, seafood timing, rice placement and make-ahead limits.",
     },
     "individual-beef-cottage-pies-golden-potato-swirls": {
-        "slugs": ["chilean-pastel-de-choclo-beef-corn-casserole", "greek-style-lamb-moussaka-eggplant-bechamel", "south-african-lamb-bobotie-raisin-rice-chutney"],
+        "slugs": ["french-duchess-potatoes-crisp-piped-rosettes", "chilean-pastel-de-choclo-beef-corn-casserole", "greek-style-lamb-moussaka-eggplant-bechamel", "south-african-lamb-bobotie-raisin-rice-chutney"],
         "eyebrow": "Baked meat pies and casseroles",
         "title": "Choose a baked meat dinner by topping, shell and make-ahead method",
-        "copy": "Compare individual beef cottage pies with pastry and piped potato, Chilean pastel de choclo with a basil-corn cap, Greek lamb moussaka with eggplant and béchamel, and South African bobotie with a savory egg custard by topping structure, moisture control, portioning and freezer suitability.",
+        "copy": "Compare individual beef cottage pies with pastry and piped potato, Chilean pastel de choclo with a basil-corn cap, Greek lamb moussaka with eggplant and béchamel, and South African bobotie with a savory egg custard by topping structure, moisture control, portioning and freezer suitability. For a standalone side that keeps its ridges crisp away from the filling, pipe and bake French duchess potatoes separately.",
     },
     "chilean-pastel-de-choclo-beef-corn-casserole": {
         "slugs": ["individual-beef-cottage-pies-golden-potato-swirls", "greek-style-lamb-moussaka-eggplant-bechamel", "south-african-lamb-bobotie-raisin-rice-chutney"],
