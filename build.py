@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "french-duchess-potatoes-crisp-piped-rosettes":
+    if recipe.get("slug") == "mexican-molletes-refried-pinto-beans-melted-cheese":
+        products = [
+            ("heavy rimmed aluminum half sheet broiler safe baking pan", "Broiler-safe rimmed sheet pan", "Toast and finish all eight halves on one pan; check the manufacturer's broiler rating before using high heat."),
+            ("10 inch heavy stainless steel skillet", "10-inch skillet", "The beans simmer and reduce in a single layer so you can judge when the paste is ready to spread."),
+            ("stainless steel potato masher wire hand kitchen", "Hand potato masher", "Crush the warm pinto beans in the skillet while leaving a few small pieces for texture."),
+        ]
+    elif recipe.get("slug") == "french-duchess-potatoes-crisp-piped-rosettes":
         products = [
             ("stainless steel potato ricer kitchen", "Stainless-steel potato ricer", "Press the hot potatoes through once for smooth mash that won't clog the piping tip."),
             ("large open star piping tip and piping bags set", "Piping bags with a large open star tip", "Use a tip with an opening about half an inch wide to make deep ridges that brown in the oven."),
@@ -2432,6 +2438,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "mexican-molletes-refried-pinto-beans-melted-cheese": {
+        "slugs": ["instant-pot-egyptian-style-ful-medames-breakfast-platter","chicken-chilaquiles-verdes-cotija-red-onion"],
+        "eyebrow": "Savory breakfasts",
+        "title": "Choose toast, a bean bowl, or salsa-softened tortillas",
+        "copy": "Toast bolillos for a crisp base and mash canned pinto beans for a quick meal. If starting with dried favas, choose the make-ahead ful medames bowl instead. To use up tortilla chips and cooked chicken, make green chilaquiles and toss the chips only at the end.",
+    },
     "french-duchess-potatoes-crisp-piped-rosettes": {
         "slugs": ["instant-pot-french-style-coq-au-vin-mushrooms","garlic-butter-cast-iron-ribeye-steakhouse-mash","individual-beef-cottage-pies-golden-potato-swirls"],
         "eyebrow": "Potatoes for roast dinners",
@@ -2931,10 +2943,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare sweet baked apple oatmeal with creamy stovetop miso oats, pressure-cooked fava beans, poached eggs over garlicky yogurt and skillet-finished gallo pinto by base, texture, active time and make-ahead limits.",
     },
     "instant-pot-egyptian-style-ful-medames-breakfast-platter": {
-        "slugs": ["egyptian-feteer-meshaltet-honey-cream-feta", "miso-savory-oats-poached-eggs-sesame-chive-crunch", "apple-cinnamon-baked-oatmeal", "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter", "costa-rican-gallo-pinto-eggs-cheese-tortillas"],
+        "slugs": ["mexican-molletes-refried-pinto-beans-melted-cheese", "egyptian-feteer-meshaltet-honey-cream-feta", "miso-savory-oats-poached-eggs-sesame-chive-crunch", "apple-cinnamon-baked-oatmeal", "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter", "costa-rican-gallo-pinto-eggs-cheese-tortillas"],
         "eyebrow": "Breakfast base and egg guide",
         "title": "Choose a savory or sweet breakfast by base and method",
-        "copy": "Compare pressure-cooked fava beans with creamy stovetop miso oats, sweet baked oatmeal, poached eggs over garlicky yogurt and skillet-finished gallo pinto by base, texture, active time and make-ahead limits.",
+        "copy": "Compare pressure-cooked fava beans with creamy stovetop miso oats, sweet baked oatmeal, poached eggs over garlicky yogurt and skillet-finished gallo pinto by base, texture, active time and make-ahead limits. If you want breakfast from canned pinto beans in 25 minutes, choose molletes: mash the beans into a thick spread and bake them on crisp rolls instead of serving them in a bowl.",
     },
     "turkish-cilbir-poached-eggs-garlicky-yogurt-aleppo-butter": {
         "slugs": ["miso-savory-oats-poached-eggs-sesame-chive-crunch", "apple-cinnamon-baked-oatmeal", "instant-pot-egyptian-style-ful-medames-breakfast-platter", "costa-rican-gallo-pinto-eggs-cheese-tortillas"],
@@ -3207,10 +3219,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare pressure-cooked broccoli-cheddar soup with silky oven-roasted pumpkin and warm spices, roasted sweet potato with ginger and a partially blended vegan corn-potato chowder by vegetable base, texture and richness.",
     },
     "chicken-chilaquiles-verdes-cotija-red-onion": {
-        "slugs": ["rotisserie-chicken-enchilada-casserole", "instant-pot-mexican-beef-birria-tacos-consomme", "weeknight-beef-taco-skillet"],
+        "slugs": ["mexican-molletes-refried-pinto-beans-melted-cheese", "rotisserie-chicken-enchilada-casserole", "instant-pot-mexican-beef-birria-tacos-consomme", "weeknight-beef-taco-skillet"],
         "eyebrow": "Mexican-inspired tortilla formats",
         "title": "Choose a tortilla dinner by texture and method",
-        "copy": "Compare salsa-folded chilaquiles with a layered enchilada casserole, pressure-braised birria tacos and a one-pan beef-and-rice taco skillet by tortilla format, active time and texture.",
+        "copy": "Compare salsa-folded chilaquiles with a layered enchilada casserole, pressure-braised birria tacos and a one-pan beef-and-rice taco skillet by tortilla format, active time and texture. If you have firm rolls instead of tortillas, make bean-and-cheese molletes and put the salsa on the side to keep the bread crisp.",
     },
     "rotisserie-chicken-enchilada-casserole": {
         "slugs": ["chicken-chilaquiles-verdes-cotija-red-onion", "instant-pot-mexican-beef-birria-tacos-consomme", "weeknight-beef-taco-skillet"],
