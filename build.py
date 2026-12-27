@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "mexican-molletes-refried-pinto-beans-melted-cheese":
+    if recipe.get("slug") == "stovetop-japanese-purin-caramel-custard":
+        products = [
+            ("5 ounce heat safe porcelain custard cups ramekins set", "5- to 6-ounce heatproof custard cups", "Choose tapered cups if you want each pudding to release neatly onto a saucer."),
+            ("small stainless steel fine mesh strainer kitchen", "Fine-mesh strainer", "Strain out egg strands before filling the molds for a smoother custard."),
+            ("thin tip instant read digital kitchen food thermometer", "Thin-tip instant-read thermometer", "Check the custard center without relying on a surface jiggle alone."),
+        ]
+    elif recipe.get("slug") == "mexican-molletes-refried-pinto-beans-melted-cheese":
         products = [
             ("heavy rimmed aluminum half sheet broiler safe baking pan", "Broiler-safe rimmed sheet pan", "Toast and finish all eight halves on one pan; check the manufacturer's broiler rating before using high heat."),
             ("10 inch heavy stainless steel skillet", "10-inch skillet", "The beans simmer and reduce in a single layer so you can judge when the paste is ready to spread."),
@@ -2438,6 +2444,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "stovetop-japanese-purin-caramel-custard": {
+        "slugs": ["nagasaki-style-honey-castella-cake","japanese-dorayaki-sweet-red-bean-filling"],
+        "eyebrow": "Japanese desserts by technique",
+        "title": "Choose a chilled custard, sliceable sponge, or griddled sweet",
+        "copy": "Serve caramel purin cold when you want individual desserts and no oven. Choose honey castella if you want a cake that travels, or griddle dorayaki when you want a hand-held sweet with red bean filling.",
+    },
     "mexican-molletes-refried-pinto-beans-melted-cheese": {
         "slugs": ["instant-pot-egyptian-style-ful-medames-breakfast-platter","chicken-chilaquiles-verdes-cotija-red-onion"],
         "eyebrow": "Savory breakfasts",
@@ -3513,16 +3525,16 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare soft anpan wrapped around a measured anko center with Nagasaki castella's honeyed foam-leavened loaf and dorayaki's two griddled honey pancakes around red bean paste by leavening, filling, active time, portability and storage.",
     },
     "nagasaki-style-honey-castella-cake": {
-        "slugs": ["japanese-anpan-sweet-red-bean-paste-poppy-seeds", "japanese-dorayaki-sweet-red-bean-filling"],
+        "slugs": ["stovetop-japanese-purin-caramel-custard", "japanese-anpan-sweet-red-bean-paste-poppy-seeds", "japanese-dorayaki-sweet-red-bean-filling"],
         "eyebrow": "Japanese baking methods",
-        "title": "Compare foam-leavened castella with filled anpan and dorayaki",
-        "copy": "Choose Nagasaki castella for a honeyed whole-egg sponge with a dark caramelized cap, anpan for a soft yeast bun enclosing anko, or dorayaki for griddled honey pancakes with red bean paste; compare leavening, equipment, active time and serving format.",
+        "title": "Choose between honey castella, caramel custard and filled sweets",
+        "copy": "Choose Nagasaki castella for a honeyed whole-egg sponge with a dark caramelized cap, anpan for a soft yeast bun enclosing anko, or dorayaki for griddled honey pancakes with red bean paste; compare leavening, equipment, active time and serving format. For a no-oven alternative, chill individual caramel purin overnight: custard needs gentle water-bath heat and no whipped foam, while castella needs a stable egg foam to rise.",
     },
     "japanese-dorayaki-sweet-red-bean-filling": {
-        "slugs": ["japanese-anpan-sweet-red-bean-paste-poppy-seeds", "nagasaki-style-honey-castella-cake"],
+        "slugs": ["stovetop-japanese-purin-caramel-custard", "japanese-anpan-sweet-red-bean-paste-poppy-seeds", "nagasaki-style-honey-castella-cake"],
         "eyebrow": "Japanese anko and baking guide",
         "title": "Choose griddled dorayaki, filled anpan or honey castella",
-        "copy": "Compare dorayaki's paired griddled honey pancakes and anko filling with anpan's soft yeast-bread wrapper and Nagasaki castella's foam-leavened loaf by cooking surface, leavening, filling, portability and make-ahead value.",
+        "copy": "Compare dorayaki's paired griddled honey pancakes and anko filling with anpan's soft yeast-bread wrapper and Nagasaki castella's foam-leavened loaf by cooking surface, leavening, filling, portability and make-ahead value. If you would rather make dessert the night before than griddle in batches, choose stovetop caramel purin and unmold it just before serving.",
     },
     "japanese-tamago-sando-creamy-egg-salad": {
         "slugs": ["japanese-oyakodon-chicken-egg-steamed-rice"],
