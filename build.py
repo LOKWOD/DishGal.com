@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "stovetop-japanese-purin-caramel-custard":
+    if recipe.get("slug") == "ghanaian-kelewele-ginger-chile-fried-plantains":
+        products = [
+            ("10 inch heavy cast iron skillet", "Heavy 10-inch skillet", "Use a heavy pan to hold the shallow oil at an even temperature between batches."),
+            ("stainless steel slotted turner spatula frying", "Slotted turner", "Turn the pieces and lift them out while letting oil drain back into the skillet."),
+            ("stainless steel wire rack for rimmed quarter sheet baking pan", "Small wire cooling rack", "Drain the fried plantains in a single layer so their browned edges don’t steam."),
+        ]
+    elif recipe.get("slug") == "stovetop-japanese-purin-caramel-custard":
         products = [
             ("5 ounce heat safe porcelain custard cups ramekins set", "5- to 6-ounce heatproof custard cups", "Choose tapered cups if you want each pudding to release neatly onto a saucer."),
             ("small stainless steel fine mesh strainer kitchen", "Fine-mesh strainer", "Strain out egg strands before filling the molds for a smoother custard."),
@@ -2444,6 +2450,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "ghanaian-kelewele-ginger-chile-fried-plantains": {
+        "slugs": ["ghanaian-red-red-black-eyed-pea-stew-fried-plantains", "instant-pot-ghanaian-style-chicken-peanut-stew-sweet-potatoes"],
+        "eyebrow": "Ghanaian snacks and dinners",
+        "title": "Choose a ginger-spiced snack or build a Ghanaian dinner",
+        "copy": "Fry ginger-and-chile plantain bites to eat right away, or use plain ripe plantain slices to balance the heat of red red. For a main dish with a different kind of richness, choose chicken and sweet potatoes simmered in peanut sauce, and serve the kelewele separately so the browned edges stay firm.",
+    },
     "stovetop-japanese-purin-caramel-custard": {
         "slugs": ["nagasaki-style-honey-castella-cake","japanese-dorayaki-sweet-red-bean-filling"],
         "eyebrow": "Japanese desserts by technique",
@@ -2853,10 +2865,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare fresh shrimp rolls with peanut-hoisin sauce, grilled chicken skewers with a warm peanut dip, gado-gado with pourable peanut dressing and pressure-cooked chicken stew with peanuts by heat source, sauce consistency, fresh components and make-ahead limits.",
     },
     "instant-pot-ghanaian-style-chicken-peanut-stew-sweet-potatoes": {
-        "slugs": ["grilled-turmeric-chicken-satay-peanut-sauce-cucumber-salad", "indonesian-gado-gado-tofu-eggs-peanut-sauce", "vietnamese-shrimp-summer-rolls-peanut-hoisin-sauce"],
+        "slugs": ["grilled-turmeric-chicken-satay-peanut-sauce-cucumber-salad", "indonesian-gado-gado-tofu-eggs-peanut-sauce", "vietnamese-shrimp-summer-rolls-peanut-hoisin-sauce", "ghanaian-kelewele-ginger-chile-fried-plantains"],
         "eyebrow": "Peanut sauce dinner methods",
         "title": "Choose a peanut-based dinner by texture and cooking method",
-        "copy": "Compare pressure-cooked chicken stew with peanuts, grilled chicken skewers with a warm peanut dip, gado-gado with pourable peanut dressing and fresh shrimp rolls with peanut-hoisin sauce by heat source, sauce consistency, fresh components and make-ahead limits.",
+        "copy": "Compare pressure-cooked chicken stew with peanuts, grilled chicken skewers with a warm peanut dip, gado-gado with pourable peanut dressing and fresh shrimp rolls with peanut-hoisin sauce by heat source, sauce consistency, fresh components and make-ahead limits. For a Ghanaian side with a contrast in texture, serve ginger-chile kelewele on a separate plate so the fried edges stay firm rather than softening in the stew.",
     },
     "stuffed-acorn-squash-wheat-berries-lentils-walnuts": {
         "slugs": ["turkey-taco-stuffed-sweet-potatoes", "saucy-ground-beef-rice-stuffed-peppers", "instant-pot-romanian-sarmale-beef-pork-rice"],
@@ -3447,10 +3459,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare fresh-poached çılbır, hot protein pancakes, farmer-cheese syrniki, a vegetable-packed frittata, freezer-ready burritos and no-cook chia cups by total time, cost, storage and morning effort.",
     },
     "ghanaian-red-red-black-eyed-pea-stew-fried-plantains": {
-        "slugs": ["nigerian-party-jollof-rice-fried-chicken-coleslaw"],
+        "slugs": ["nigerian-party-jollof-rice-fried-chicken-coleslaw", "ghanaian-kelewele-ginger-chile-fried-plantains"],
         "eyebrow": "West African tomato-and-chile meals by structure",
         "title": "Compare creamy Ghanaian red red with smoky Nigerian party jollof",
-        "copy": "Choose Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains, or Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken; compare primary starch, protein, heat source, texture, active work and make-ahead strategy.",
+        "copy": "Choose Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains, or Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken; compare primary starch, protein, heat source, texture, active work and make-ahead strategy. For a stand-alone snack, fry bite-size plantain pieces with ginger and chile rather than salting plain slices for the stew.",
     },
     "nigerian-party-jollof-rice-fried-chicken-coleslaw": {
         "slugs": ["ghanaian-red-red-black-eyed-pea-stew-fried-plantains"],

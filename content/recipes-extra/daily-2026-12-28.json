@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "ghanaian-kelewele-ginger-chile-fried-plantains",
+    "title": "Ghanaian Kelewele with Ginger & Chile",
+    "dek": "Turn ripe plantains into a 30-minute Ghanaian snack with a fresh ginger and chile coating, deeply browned edges and soft, sweet centers. Fry in two batches so the pieces brown before they soften too much.",
+    "collection": "appetizers",
+    "protein": [],
+    "difficulty": "Easy",
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "total_minutes": 30,
+    "servings": 4,
+    "calories": 175,
+    "cost_per_serving": "$0.75",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kelewele_%28Ghana_Food%29.jpg",
+    "image_alt": "Ginger-and-chile fried plantain pieces with golden centers and dark brown edges, piled on a white plate against a blue background",
+    "image_credit": "Danieljatuat / Wikimedia Commons (resized for web)",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:Kelewele_(Ghana_Food).jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "tags": [
+      "Ghanaian kelewele",
+      "spicy fried plantains",
+      "ripe plantain snack",
+      "Ghanaian street food",
+      "fresh ginger",
+      "30-minute appetizer",
+      "shallow frying"
+    ],
+    "ingredients": [
+      "2 large ripe plantains, yellow with generous black patches and still slightly firm (about 450 g peeled)",
+      "1 tbsp (about 9 g) finely grated fresh ginger",
+      "1 small garlic clove, finely grated",
+      "1/4 tsp ground cayenne",
+      "1/4 tsp freshly ground black pepper",
+      "1/2 tsp fine sea salt",
+      "3/4 cup (180 ml) neutral high-heat oil, such as canola, or enough for about 1/4 inch in the skillet (not all is absorbed)"
+    ],
+    "instructions": [
+      {
+        "name": "Pick ripe but firm plantains and cut them into bites",
+        "text": "Trim the ends, make one shallow cut down each peel and pull it away. Halve the plantains lengthwise, then cut the halves on a slight diagonal into about 3/4-inch (2 cm) pieces. Pat dry if their cut faces are wet. Set a wire rack over a rimmed pan."
+      },
+      {
+        "name": "Heat the oil and mix the ginger coating",
+        "text": "Pour the oil into a heavy 10-inch skillet and heat over medium until it reaches 340–350°F (171–177°C). Use a thermometer that can read shallow oil without touching the pan bottom. While the oil heats, stir the ginger, garlic, cayenne, black pepper and salt into a paste."
+      },
+      {
+        "name": "Season and fry the first batch",
+        "text": "Toss half the plantain pieces with half the paste, rubbing it over the cut surfaces without adding water. Lower the pieces into the oil away from you in one loose layer. Fry undisturbed for about 2 minutes, then turn with a slotted turner and cook another 2 to 3 minutes, turning any pale faces toward the oil. Look for deep golden pieces with brown edges and a tender center that yields when pierced. Transfer to the rack and leave uncovered."
+      },
+      {
+        "name": "Bring the oil back up for the second batch",
+        "text": "Scoop out loose dark spice bits. Bring the oil back to 340–350°F before tossing the remaining plantain with the remaining paste. Fry the second batch the same way and drain on the rack. Serve warm, piled on a plate; no dipping sauce is needed."
+      }
+    ],
+    "why_it_works": [
+      "Ripe plantain browns readily and softens inside; fruit that still feels a little firm holds together when turned.",
+      "Finely grated fresh ginger and garlic supply enough moisture for the ground pepper and salt to cling without a watery marinade.",
+      "Dressing just one batch at a time keeps salt from drawing out moisture while the rest fries.",
+      "A wire rack drains the pieces without trapping steam underneath, keeping the edges firmer."
+    ],
+    "swaps": [
+      "For gentler heat, halve the cayenne but keep all the fresh ginger.",
+      "For a fruitier heat, replace the cayenne with a scant 1/4 teaspoon finely minced Scotch bonnet flesh; wear gloves and avoid touching your face.",
+      "Use refined sunflower or avocado oil instead of canola. Green plantains and dessert bananas are not direct substitutes: the former stay starchy, while the latter tend to collapse."
+    ],
+    "storage": "Best right after frying. Refrigerate leftovers in a shallow covered container at 40°F (4°C) or below within 2 hours and eat within 3 days. Reheat on a rack over a pan in a 375°F (190°C) oven for 6 to 9 minutes, until the centers reach 165°F (74°C). Avoid the microwave if you want firmer edges.",
+    "notes": [
+      "If the coating darkens before the centers soften, lower the heat and turn the next batch a little earlier. If the pan goes quiet when the plantains go in, cook fewer pieces at a time.",
+      "Kelewele is a Ghanaian street snack. The University of Ghana International Students’ Handbook describes ginger-seasoned fried ripe plantains and notes that roasted peanuts are sometimes served alongside.",
+      "Cost and calories are approximate and count only the oil expected to cling to the four portions."
+    ],
+    "faqs": [
+      {
+        "q": "What color plantain should I buy for kelewele?",
+        "a": "Look for yellow skins with generous black patches and fruit that gives slightly near the middle. Green plantains won’t have the same sweetness; completely black fruit that feels mushy is more likely to break when turned."
+      },
+      {
+        "q": "Why did the ginger coating turn black before the plantains cooked?",
+        "a": "The oil was likely too hot, or loose bits of paste burned between batches. Keep the temperature at 340–350°F, grate the aromatics finely and scoop out any dark crumbs before adding the next batch."
+      },
+      {
+        "q": "Is kelewele the same as the fried plantain that comes with red red?",
+        "a": "They use the same ripe fruit, but this kelewele is served on its own in bite-size pieces, coated in ginger, garlic and chile before frying. DishGal’s red red uses plain, salted diagonal plantain slices to go alongside a black-eyed pea stew."
+      }
+    ],
+    "pantry": [
+      "kelewele",
+      "Ghanaian fried plantains",
+      "ginger chile plantains",
+      "ripe plantains",
+      "fresh ginger",
+      "garlic",
+      "cayenne",
+      "black pepper",
+      "neutral frying oil",
+      "vegetarian appetizer"
+    ],
+    "date_published": "2026-12-28",
+    "date_modified": "2026-12-28"
+  }
+]
