@@ -586,7 +586,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "ghanaian-kelewele-ginger-chile-fried-plantains":
+    if recipe.get("slug") == "greek-shrimp-saganaki-tomatoes-feta-flatbread":
+        products = [
+            ("12 inch stainless steel skillet with lid", "12-inch stainless-steel skillet with lid", "Reduce the tomatoes uncovered, then cover to cook the shrimp in one layer and soften the feta."),
+            ("stainless steel seafood kitchen shears shrimp shells", "Kitchen shears for shrimp shells", "Slit the shell just far enough to remove the vein while leaving the shrimp intact."),
+            ("thin tip digital instant read kitchen thermometer", "Thin-tip instant-read thermometer", "Check the flesh through the back slit without pushing the probe through the other side."),
+        ]
+    elif recipe.get("slug") == "ghanaian-kelewele-ginger-chile-fried-plantains":
         products = [
             ("10 inch heavy cast iron skillet", "Heavy 10-inch skillet", "Use a heavy pan to hold the shallow oil at an even temperature between batches."),
             ("stainless steel slotted turner spatula frying", "Slotted turner", "Turn the pieces and lift them out while letting oil drain back into the skillet."),
@@ -2450,6 +2456,30 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "greek-shrimp-saganaki-tomatoes-feta-flatbread": {
+        "slugs": ["brazilian-seafood-moqueca-shrimp-fish-coconut-milk","weeknight-greek-fasolada-white-bean-soup-tomato-olive-oil"],
+        "eyebrow": "Greek tomato dinners and seafood",
+        "title": "Choose shrimp in a thick sauce or a spoonable stew",
+        "copy": "Saganaki reduces two kinds of tomatoes before the shrimp go in; spoon it onto flatbread. For a softer coconut broth with fish and shrimp, make Brazilian moqueca and serve it with rice. If you want a meatless Greek dinner, keep the tomatoes and olive oil and simmer white beans for fasolada.",
+    },
+    "brazilian-seafood-moqueca-shrimp-fish-coconut-milk": {
+        "slugs": ["greek-shrimp-saganaki-tomatoes-feta-flatbread","instant-pot-brazilian-style-feijoada-collards-farofa"],
+        "eyebrow": "Seafood and Brazilian dinner routes",
+        "title": "When to choose moqueca, saganaki or feijoada",
+        "copy": "Moqueca’s coconut-and-dendê broth calls for rice and a spoon. For a thicker shellfish sauce that clings to flatbread, reduce the tomatoes first for Greek saganaki. If you’re planning a Brazilian bean platter rather than a seafood dinner, make feijoada, with collards and farofa ready to serve beside it.",
+    },
+    "weeknight-greek-fasolada-white-bean-soup-tomato-olive-oil": {
+        "slugs": ["greek-shrimp-saganaki-tomatoes-feta-flatbread"],
+        "eyebrow": "Two Greek tomato dinners",
+        "title": "From pantry white beans to a shrimp skillet",
+        "copy": "Fasolada starts with canned beans and makes a forgiving reheatable lunch. If you have raw shrimp instead, use the same tomatoes-and-olive-oil pantry starting point for saganaki, but reduce the sauce before adding seafood and serve it right away.",
+    },
+    "instant-pot-brazilian-style-feijoada-collards-farofa": {
+        "slugs": ["brazilian-seafood-moqueca-shrimp-fish-coconut-milk"],
+        "eyebrow": "Brazilian dinner planning",
+        "title": "Choose a make-ahead bean platter or a last-minute fish stew",
+        "copy": "Feijoada makes sense when you can cook the beans ahead and finish collards and farofa near serving time. For a shorter Brazilian dinner, use the stovetop and choose moqueca: start the rice early, then poach the seafood only when everyone is ready to eat.",
+    },
     "ghanaian-kelewele-ginger-chile-fried-plantains": {
         "slugs": ["ghanaian-red-red-black-eyed-pea-stew-fried-plantains", "instant-pot-ghanaian-style-chicken-peanut-stew-sweet-potatoes"],
         "eyebrow": "Ghanaian snacks and dinners",
