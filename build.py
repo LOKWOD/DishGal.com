@@ -233,6 +233,8 @@ def rss_date(value: str) -> str:
     return format_datetime(parsed)
 
 def recipe_meta_description(recipe) -> str:
+    if recipe.get("meta_description"):
+        return truncate_description(recipe["meta_description"])
     minutes = int(recipe.get("total_minutes", int(recipe.get("prep_minutes", 0)) + int(recipe.get("cook_minutes", 0))))
     return truncate_description(f"Make {recipe.get('title', 'this recipe')} in {minutes} minutes. {recipe.get('dek', '')}")
 
@@ -586,7 +588,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "greek-shrimp-saganaki-tomatoes-feta-flatbread":
+    if recipe.get("slug") == "romanian-salata-de-vinete-roasted-eggplant-spread":
+        products = [
+            ("13 by 18 rimmed aluminum half sheet pan", "Rimmed half-sheet pan", "Roast both eggplants with room to turn them and a rim to catch their juices."),
+            ("stainless steel fine mesh strainer 8 inch kitchen", "8-inch fine-mesh strainer", "Drain both eggplants in one layer over a bowl before adding oil."),
+            ("12 inch stainless steel kitchen tongs silicone tips high heat", "Long heat-safe kitchen tongs", "Turn the hot eggplants and hold them steady while you open the skins."),
+        ]
+    elif recipe.get("slug") == "greek-shrimp-saganaki-tomatoes-feta-flatbread":
         products = [
             ("12 inch stainless steel skillet with lid", "12-inch stainless-steel skillet with lid", "Reduce the tomatoes uncovered, then cover to cook the shrimp in one layer and soften the feta."),
             ("stainless steel seafood kitchen shears shrimp shells", "Kitchen shears for shrimp shells", "Slit the shell just far enough to remove the vein while leaving the shrimp intact."),
@@ -1490,7 +1498,7 @@ def recipe_shop(recipe) -> str:
         products = [
             ("digital kitchen scale grams ounces", "Digital kitchen scale", "Weighed sugar and bread flour keep the foam-leavened sponge repeatable when small errors matter."),
             ("stand mixer balloon whisk", "Stand mixer with whisk", "Steady high-speed whipping builds the whole-egg ribbon before a low-speed finish refines its bubbles."),
-            ("8.5 x 4.5 metal loaf pan", "8½-by-4½-inch metal loaf pan", "Straight metal sides support the tall crumb and conduct enough heat for castella's dark caramelized cap."),
+            ("8.5 x 4.5 metal loaf pan", "8½-by-4½-inch metal loaf pan", "Check the inside dimensions at the top. A wider 9-by-5-inch pan makes a shorter cake that can finish sooner."),
         ]
     elif "malaysian-style char kway teow" in haystack:
         products = [
@@ -2171,10 +2179,14 @@ def recipe_shop(recipe) -> str:
             ("large nonslip cutting board", "Large cutting board", "Enough stable workspace makes prep faster and safer."),
         ]
     cards = "".join(amazon_link(*product) for product in products)
-    return f'''<div class="recipe-panel recipe-shop"><p class="eyebrow">Useful kitchen gear</p><h2>Tools that make this easier.</h2>
+    guide_links = ""
+    if recipe.get("slug") == "nagasaki-style-honey-castella-cake":
+        guide_links = f'''<p>Compare features before replacing gear you already have: <a href="{href('/guides/stand-mixer-size-guide/')}">stand mixer size guide</a> and <a href="{href('/guides/digital-kitchen-scale-guide/')}">digital kitchen scale guide</a>.</p>'''
+    return f'''<div class="recipe-panel recipe-shop" id="recipe-equipment" style="scroll-margin-top:100px"><p class="eyebrow">Useful kitchen gear</p><h2>Tools that make this easier.</h2>
       <p>Compare the function and specifications first; skip anything your kitchen already handles well.</p>
       <div class="disclosure-box"><strong>Paid links:</strong> As an Amazon Associate I earn from qualifying purchases. You pay no additional cost.</div>
       <div class="shop-grid">{cards}</div>
+      {guide_links}
     </div>'''
 
 def newsletter_block() -> str:
@@ -2456,6 +2468,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "romanian-salata-de-vinete-roasted-eggplant-spread": {
+        "slugs": ["instant-pot-romanian-sarmale-beef-pork-rice", "romanian-mamaliga-sour-cream-brined-cheese"],
+        "eyebrow": "Romanian make-ahead starter and mains",
+        "title": "Build a Romanian meal that doesn’t all need the oven",
+        "copy": "Roast and chill the eggplant spread the day before. Serve it cool while sarmale finish in the pressure cooker. If you prefer a meatless main or want a starch for the cabbage rolls, cook mămăligă near serving time; it’s creamiest hot.",
+    },
     "greek-shrimp-saganaki-tomatoes-feta-flatbread": {
         "slugs": ["brazilian-seafood-moqueca-shrimp-fish-coconut-milk","weeknight-greek-fasolada-white-bean-soup-tomato-olive-oil"],
         "eyebrow": "Greek tomato dinners and seafood",
@@ -2919,10 +2937,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare bell peppers with beef and rice, roasted acorn squash with grains and lentils, baked sweet potatoes with turkey taco filling, and pressure-cooked cabbage rolls by vessel preparation, moisture control, total time and dependable doneness cue.",
     },
     "instant-pot-romanian-sarmale-beef-pork-rice": {
-        "slugs": ["romanian-mamaliga-sour-cream-brined-cheese", "stuffed-acorn-squash-wheat-berries-lentils-walnuts", "turkey-taco-stuffed-sweet-potatoes", "saucy-ground-beef-rice-stuffed-peppers"],
+        "slugs": ["romanian-mamaliga-sour-cream-brined-cheese", "stuffed-acorn-squash-wheat-berries-lentils-walnuts", "turkey-taco-stuffed-sweet-potatoes", "saucy-ground-beef-rice-stuffed-peppers", "romanian-salata-de-vinete-roasted-eggplant-spread"],
         "eyebrow": "Romanian table and filled dinner methods",
         "title": "Pair Romanian cabbage rolls with mămăligă, or compare another filled vegetable",
-        "copy": "Use soft mămăligă with sour cream and brined cheese as the traditional cornmeal partner for sarmale, then compare the pressure-cooked cabbage rolls with roasted acorn squash, taco-stuffed sweet potatoes and saucy beef-and-rice peppers by vessel and cooking method.",
+        "copy": "Use soft mămăligă with sour cream and brined cheese as the traditional cornmeal partner for sarmale, then compare the pressure-cooked cabbage rolls with roasted acorn squash, taco-stuffed sweet potatoes and saucy beef-and-rice peppers by vessel and cooking method. For a make-ahead starter that won’t compete for the pressure cooker, roast eggplant the day before and serve the spread cool with sliced tomatoes.",
     },
     "romanian-papanasi-sour-cream-blueberry-preserves": {
         "slugs": ["romanian-mamaliga-sour-cream-brined-cheese", "instant-pot-romanian-sarmale-beef-pork-rice"],
@@ -2931,10 +2949,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare hot mămăligă with cool sour cream and salty brined cheese against fried papanași with sour cream and blueberry preserves by course, cornmeal versus cheese dough, active time and make-ahead limits; sarmale completes the savory Romanian table.",
     },
     "romanian-mamaliga-sour-cream-brined-cheese": {
-        "slugs": ["instant-pot-romanian-sarmale-beef-pork-rice", "romanian-papanasi-sour-cream-blueberry-preserves"],
+        "slugs": ["instant-pot-romanian-sarmale-beef-pork-rice", "romanian-papanasi-sour-cream-blueberry-preserves", "romanian-salata-de-vinete-roasted-eggplant-spread"],
         "eyebrow": "Romanian comfort-food guide",
         "title": "Build a Romanian meal around hot cornmeal, cabbage rolls or papanași",
-        "copy": "Serve soft mămăligă with sour cream and brined cheese as a budget vegetarian meal or beside sarmale, then compare the savory cornmeal method with pressure-cooked cabbage rolls and fried papanași by course, active time, dairy finish and storage.",
+        "copy": "Serve soft mămăligă with sour cream and brined cheese as a budget vegetarian meal or beside sarmale, then compare the savory cornmeal method with pressure-cooked cabbage rolls and fried papanași by course, active time, dairy finish and storage. If you are serving a crowd, make the roasted eggplant starter the day before so you only need to stir the cornmeal near serving time.",
     },
     "thai-style-red-curry-fish-cakes-sweet-chili-dip": {
         "slugs": ["crispy-corn-zucchini-fritters-jalapeno-lime-yogurt", "korean-tteokbokki-fish-cakes-scallions", "malaysian-char-kway-teow-prawns-chicken-bean-sprouts"],
@@ -3641,6 +3659,8 @@ def build_recipe_pages():
             topic_links.append(f'<a href="{href("/collections/" + collection_slug + "/")}">{esc(collection_title)}</a>')
         for hub_slug in ingredient_hubs_for_recipe(recipe)[:2]:
             topic_links.append(f'<a href="{href("/ingredients/" + hub_slug + "/")}">{esc(INGREDIENT_HUBS[hub_slug]["title"])}</a>')
+        if slug == "nagasaki-style-honey-castella-cake":
+            topic_links.append('<a href="#recipe-equipment">Equipment</a>')
         related = related_recipes(recipe)
         photo_credit = ""
         if recipe.get("image_credit") and recipe.get("image_credit_url") and recipe.get("image_license") and recipe.get("image_license_url"):
