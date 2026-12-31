@@ -392,7 +392,7 @@ def page(title: str, description: str, path: str, body: str, *, schema=None, noi
   {footer()}
   <script>window.DISHGAL_BASE={json.dumps(BASE)};</script>
   {recipe_data_script}
-  <script defer src="{href('/assets/js/site.js?v=20261012images1')}"></script>
+  <script defer src="{href('/assets/js/site.js?v=20261231planner1')}"></script>
   {cloudflare}
 </body>
 </html>'''

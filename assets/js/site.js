@@ -259,30 +259,49 @@
     const build = () => {
       const max = Number(planner.querySelector('[name="planner-time"]')?.value || 999);
       const vegetarian = planner.querySelector('[name="planner-vegetarian"]')?.checked;
-      let pool = window.DISHGAL_RECIPES.filter(r => (r.total_minutes ?? r.prep_minutes + r.cook_minutes) <= max && (!vegetarian || (r.tags || []).includes('vegetarian') || (r.tags || []).includes('vegan')));
-      if (pool.length < 5) pool = window.DISHGAL_RECIPES.filter(r => (r.total_minutes ?? r.prep_minutes + r.cook_minutes) <= max);
-      const shuffled = [...pool].sort(() => Math.random() - .5);
+      const pool = window.DISHGAL_RECIPES.filter(r => (r.total_minutes ?? r.prep_minutes + r.cook_minutes) <= max && (!vegetarian || (r.tags || []).includes('vegetarian') || (r.tags || []).includes('vegan')));
+      const shuffled = [...new Map(pool.map(r => [r.slug, r])).values()];
+      for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
+      const previous = new Set(current.map(r => r.slug));
+      // On a reroll, try recipes not in the previous week first.
+      const fresh = shuffled.filter(r => !previous.has(r.slug));
+      const candidates = fresh.length >= 5 ? fresh : [...fresh, ...shuffled.filter(r => previous.has(r.slug))];
       const chosen = [];
       const collections = new Set();
-      for (const recipe of shuffled) {
-        if (chosen.length >= 5) break;
-        if (!collections.has(recipe.collection) || chosen.length >= 3) {
+      for (const recipe of candidates) {
+        if (chosen.length >= 3) break;
+        if (!collections.has(recipe.collection)) {
           chosen.push(recipe); collections.add(recipe.collection);
         }
       }
-      current = chosen.slice(0,5);
+      for (const recipe of candidates) {
+        if (chosen.length >= 5) break;
+        if (!chosen.includes(recipe)) chosen.push(recipe);
+      }
+      // With no unused recipes, change the order whenever possible.
+      if (chosen.length > 1 && chosen.length === current.length && chosen.every((r, i) => r.slug === current[i].slug)) {
+        chosen.push(chosen.shift());
+      }
+      current = chosen;
       const grid = planner.querySelector('[data-plan-grid]');
-      grid.innerHTML = current.map((r, i) => `<div class="plan-day"><img src="${r.image}" alt="${escapeHtml(r.image_alt)}" ${r.image_srcset ? `srcset="${r.image_srcset}" sizes="(max-width: 600px) 100vw, 240px"` : ''} loading="lazy" decoding="async"><small>${dayNames[i]}</small><strong><a href="/recipes/${r.slug}/">${escapeHtml(r.title)}</a></strong><span class="muted">${(r.total_minutes ?? r.prep_minutes + r.cook_minutes)} min</span></div>`).join('');
+      const notice = current.length < 5 ? `<p class="result-count" role="status" style="grid-column:1/-1">${current.length ? `Only ${current.length} matching dinner${current.length === 1 ? '' : 's'} available.` : 'No dinners match your preferences.'} Try increasing the time limit or changing your preferences.</p>` : '';
+      grid.innerHTML = notice + current.map((r, i) => `<div class="plan-day"><img src="${r.image}" alt="${escapeHtml(r.image_alt)}" ${r.image_srcset ? `srcset="${r.image_srcset}" sizes="(max-width: 600px) 100vw, 240px"` : ''} loading="lazy" decoding="async"><small>${dayNames[i]}</small><strong><a href="/recipes/${r.slug}/">${escapeHtml(r.title)}</a></strong><span class="muted">${(r.total_minutes ?? r.prep_minutes + r.cook_minutes)} min</span></div>`).join('');
       planner.querySelector('[data-shopping-wrap]').hidden = true;
+      planner.querySelector('[data-shopping-list]').innerHTML = '';
+      planner.querySelector('[data-build-list]').disabled = !current.length;
     };
     const shopping = () => {
+      if (!current.length) return;
       const all = current.flatMap(r => r.ingredients.map(item => ({item, recipe:r.title})));
       const target = planner.querySelector('[data-shopping-list]');
       target.innerHTML = all.map(x => `<li><label><input type="checkbox"> ${escapeHtml(x.item)} <small class="muted">(${escapeHtml(x.recipe)})</small></label></li>`).join('');
       planner.querySelector('[data-shopping-wrap]').hidden = false;
       planner.querySelector('[data-shopping-wrap]').scrollIntoView({behavior:'smooth'});
     };
-    planner.querySelector('[data-build-plan]')?.addEventListener('click', build);
+    planner.querySelectorAll('[data-build-plan]').forEach(button => button.addEventListener('click', build));
     planner.querySelector('[data-build-list]')?.addEventListener('click', shopping);
     build();
   }
