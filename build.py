@@ -392,7 +392,7 @@ def page(title: str, description: str, path: str, body: str, *, schema=None, noi
   {footer()}
   <script>window.DISHGAL_BASE={json.dumps(BASE)};</script>
   {recipe_data_script}
-  <script defer src="{href('/assets/js/site.js?v=20261231planner1')}"></script>
+  <script defer src="{href('/assets/js/site.js?v=20261231diet1')}"></script>
   {cloudflare}
 </body>
 </html>'''
@@ -588,7 +588,12 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "romanian-salata-de-vinete-roasted-eggplant-spread":
+    if recipe.get("slug") == "norwegian-krumkake-crisp-cardamom-wafer-cones":
+        products = [
+            ("Norwegian krumkake iron cone roller", "Krumkake iron", "Choose shallow patterned plates made to press a thin wafer. A deep waffle iron won’t make the same shell."),
+            ("wooden Norwegian krumkake cone roller", "Wooden krumkake cone roller", "A handled cone helps roll the hot wafer quickly; check if one already comes with your iron."),
+        ]
+    elif recipe.get("slug") == "romanian-salata-de-vinete-roasted-eggplant-spread":
         products = [
             ("13 by 18 rimmed aluminum half sheet pan", "Rimmed half-sheet pan", "Roast both eggplants with room to turn them and a rim to catch their juices."),
             ("stainless steel fine mesh strainer 8 inch kitchen", "8-inch fine-mesh strainer", "Drain both eggplants in one layer over a bowl before adding oil."),
@@ -2468,6 +2473,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "norwegian-krumkake-crisp-cardamom-wafer-cones": {
+        "slugs": ["norwegian-kvaefjordkake-vanilla-cream-almond-meringue", "norwegian-skolebrod-cardamom-custard-coconut"],
+        "eyebrow": "Norwegian desserts by equipment and timing",
+        "title": "Choose crisp wafers, an almond-meringue cake, or a custard bun",
+        "copy": "Krumkake needs a shallow iron and quick shaping but can be made ahead and stored dry. Kvæfjordkake needs an oven and refrigerator space for its cream layer. Skolebrød needs time for yeast to rise and is best served the day it is baked.",
+    },
     "romanian-salata-de-vinete-roasted-eggplant-spread": {
         "slugs": ["instant-pot-romanian-sarmale-beef-pork-rice", "romanian-mamaliga-sour-cream-brined-cheese"],
         "eyebrow": "Romanian make-ahead starter and mains",
@@ -3567,16 +3578,16 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare lohikeitto's salmon, potatoes and dill with a Norwegian-style combination of salmon, cod, celeriac and chives by fish mix, starch, broth body, active time and make-ahead strategy; Kvæfjordkake completes a Norwegian menu.",
     },
     "norwegian-kvaefjordkake-vanilla-cream-almond-meringue": {
-        "slugs": ["norwegian-skolebrod-cardamom-custard-coconut", "norwegian-creamy-salmon-cod-fish-soup"],
+        "slugs": ["norwegian-skolebrod-cardamom-custard-coconut", "norwegian-creamy-salmon-cod-fish-soup", "norwegian-krumkake-crisp-cardamom-wafer-cones"],
         "eyebrow": "Norwegian baking guide",
         "title": "Choose a Norwegian celebration cake or individual custard bun",
-        "copy": "Compare layered Kvæfjordkake's vanilla cream and almond meringue with cardamom skolebrød's baked custard center, icing and coconut by format, proofing, assembly, portability and make-ahead value; the creamy fish soup adds a savory Norwegian menu route.",
+        "copy": "Compare layered Kvæfjordkake's vanilla cream and almond meringue with cardamom skolebrød's baked custard center, icing and coconut by format, proofing, assembly, portability and make-ahead value; the creamy fish soup adds a savory Norwegian menu route. For a crisp make-ahead option that needs no refrigerator space, press thin krumkake wafers and roll them while warm.",
     },
     "norwegian-skolebrod-cardamom-custard-coconut": {
-        "slugs": ["norwegian-kvaefjordkake-vanilla-cream-almond-meringue", "norwegian-creamy-salmon-cod-fish-soup"],
+        "slugs": ["norwegian-kvaefjordkake-vanilla-cream-almond-meringue", "norwegian-creamy-salmon-cod-fish-soup", "norwegian-krumkake-crisp-cardamom-wafer-cones"],
         "eyebrow": "Norwegian baking guide",
         "title": "Choose an individual custard bun or a layered celebration cake",
-        "copy": "Compare cardamom skolebrød with a baked vanilla-custard center, white icing and coconut against Kvæfjordkake's vanilla cream and almond-meringue layers by active time, proofing, serving format and storage; the fish soup supplies a savory Norwegian pairing.",
+        "copy": "Compare cardamom skolebrød with a baked vanilla-custard center, white icing and coconut against Kvæfjordkake's vanilla cream and almond-meringue layers by active time, proofing, serving format and storage; the fish soup supplies a savory Norwegian pairing. For a dessert without dough proofing or custard, make iron-pressed krumkake and store the cooled cones in a tin.",
     },
     "japanese-anpan-sweet-red-bean-paste-poppy-seeds": {
         "slugs": ["nagasaki-style-honey-castella-cake", "japanese-dorayaki-sweet-red-bean-filling"],

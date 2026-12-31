@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "norwegian-krumkake-crisp-cardamom-wafer-cones",
+    "title": "Norwegian Krumkake (Crisp Cardamom Wafer Cones)",
+    "dek": "Press a simple cardamom batter into thin patterned wafers, roll them while warm, and let them cool into crisp cones. The recipe gives you a timing check for the first cookie and shows how to keep the rest crisp.",
+    "collection": "dessert",
+    "protein": [
+      "eggs"
+    ],
+    "difficulty": "Intermediate",
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "total_minutes": 60,
+    "servings": 24,
+    "calories": 70,
+    "cost_per_serving": "$0.15",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Krumkaker.JPG",
+    "image_alt": "Five thin golden krumkake wafer cones with stamped patterns and a dusting of powdered sugar on a wooden plate",
+    "image_credit": "Jonathunder / Wikimedia Commons (resized for web)",
+    "image_credit_url": "https://commons.wikimedia.org/wiki/File:Krumkaker.JPG",
+    "image_license": "CC BY-SA 3.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "tags": [
+      "Norwegian krumkake",
+      "cardamom wafer cones",
+      "Christmas cookies",
+      "krumkake iron",
+      "rolled waffle cookies",
+      "make ahead dessert"
+    ],
+    "ingredients": [
+      "6 tbsp (85 g) unsalted butter, melted and cooled to lukewarm",
+      "2 large eggs",
+      "1/2 cup (100 g) granulated sugar",
+      "1/2 tsp ground cardamom",
+      "1/4 tsp fine sea salt",
+      "1 cup (125 g) all-purpose flour",
+      "3 tbsp (45 ml) whole milk, plus up to 1 tbsp more if needed",
+      "1 tsp neutral oil, only if the iron needs greasing",
+      "1 tbsp (8 g) powdered sugar, for dusting"
+    ],
+    "instructions": [
+      {
+        "name": "Mix a slow-falling batter",
+        "text": "Whisk the eggs, sugar, cardamom and salt by hand for about 1 minute, until the sugar is mostly dissolved and the mixture is a little foamy. Whisk in the lukewarm melted butter in a thin stream. Stir in the flour in two additions, alternating with the 3 tablespoons milk. Rest 10 minutes. The batter should fall from a spoon in a thick ribbon; if it falls in clumps, add milk 1 teaspoon at a time, up to 1 tablespoon."
+      },
+      {
+        "name": "Heat the iron and cook a test wafer",
+        "text": "Set a cone roller, thin heat-safe spatula and wire rack beside the stove. Preheat a stovetop krumkake iron over medium-low according to its instructions, warming both faces, or use the manufacturer’s preheat setting on an electric iron. Brush lightly with oil only if the manual recommends it. Drop a rounded tablespoon (about 18 g) just off center toward the hinge, then close gently. On a stovetop iron, cook about 30 to 45 seconds per side, flipping by the handle. On an electric iron, start checking at 50 seconds and follow its cues. Aim for a dry-looking, pale gold center and a slightly darker rim; cook another 10 seconds if wet batter remains."
+      },
+      {
+        "name": "Roll the wafer before it turns brittle",
+        "text": "Lift the hot wafer with the spatula and set it on a clean board. While it still bends, roll it loosely around the cone form, overlapping the edges. Use the spatula to guide the hot edge and avoid touching the iron or the hot wafer with bare fingers. Hold the seam against the board for 5 to 10 seconds, then slide the cone onto the rack seam-side down."
+      },
+      {
+        "name": "Repeat, cool, and dust",
+        "text": "Cook and roll the remaining batter one wafer at a time. If edges darken before the center dries, turn the heat down a little; if batter leaks, use slightly less for the next wafer. Cool in a single layer, then dust lightly with powdered sugar just before serving. Serve unfilled so they stay crisp."
+      }
+    ],
+    "why_it_works": [
+      "Resting lets the flour hydrate before you decide whether the batter needs more milk.",
+      "A small, measured scoop spreads into a thin layer that cooks evenly and takes the iron’s pattern.",
+      "Fresh wafers bend briefly, then firm as they cool. A rack lets steam escape instead of trapping it beneath the cones."
+    ],
+    "swaps": [
+      "Use 1 teaspoon vanilla extract instead of cardamom for a milder cookie.",
+      "Use water in place of milk if needed. The wafers may take a little longer to brown.",
+      "An electric iron made for thin wafers can work, but a deep Belgian waffle iron cannot press this batter thin enough. For true krumkake patterns, use a krumkake iron."
+    ],
+    "storage": "Cool the cones completely before storing. Keep unfilled cones in an airtight tin at cool room temperature for up to 5 days. If they soften, warm unfilled cones on a tray at 250°F (120°C) for 3 to 5 minutes, then cool on a rack before dusting. Fill only just before serving if you choose to add whipped cream.",
+    "notes": [
+      "Time assumes a single-wafer iron and includes a 10-minute batter rest. A two-wafer iron can be faster, but start with one until you can roll it before it hardens.",
+      "Each serving is one unfilled cookie. Yield varies a little with the iron’s diameter and scoop size.",
+      "Watch the first wafer instead of relying on a universal iron temperature. Never taste raw batter."
+    ],
+    "faqs": [
+      {
+        "q": "Why do my krumkake split when I roll them?",
+        "a": "They likely cooled too long or were cooked too dark. Have the cone form beside the iron, lift the wafer as soon as it is pale gold, and start rolling immediately. If it has already hardened, serve it flat instead of forcing the roll."
+      },
+      {
+        "q": "Why are the wafers soft after cooling?",
+        "a": "They may have been undercooked or stacked while warm. Cook the next wafer until the center looks dry, cool it alone on a rack, and seal the tin only when every wafer is cool."
+      },
+      {
+        "q": "Can I fill the cones ahead of time?",
+        "a": "Keep the empty cones in a sealed tin and add any whipped cream or fruit immediately before serving. Moist fillings soften the thin shells quickly."
+      }
+    ],
+    "pantry": [
+      "Norwegian krumkake",
+      "krumkaker",
+      "wafer cookies",
+      "cardamom",
+      "eggs",
+      "butter",
+      "granulated sugar",
+      "all-purpose flour",
+      "powdered sugar",
+      "krumkake iron"
+    ],
+    "date_published": "2026-12-31",
+    "date_modified": "2026-12-31"
+  }
+]

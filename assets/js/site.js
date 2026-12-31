@@ -207,10 +207,15 @@
   if (decider && window.DISHGAL_RECIPES) {
     const state = { time: '', collection: '', tag: '' };
     decider.querySelectorAll('[data-choice]').forEach(button => {
+      button.setAttribute('aria-pressed', 'false');
       button.addEventListener('click', () => {
         const key = button.dataset.choice;
-        state[key] = button.dataset.value;
-        decider.querySelectorAll(`[data-choice="${key}"]`).forEach(b => b.classList.toggle('is-active', b === button));
+        state[key] = state[key] === button.dataset.value ? '' : button.dataset.value;
+        decider.querySelectorAll(`[data-choice="${key}"]`).forEach(b => {
+          const selected = b.dataset.value === state[key];
+          b.classList.toggle('is-active', selected);
+          b.setAttribute('aria-pressed', String(selected));
+        });
       });
     });
     const show = recipe => {
@@ -220,14 +225,19 @@
       target.scrollIntoView({behavior:'smooth', block:'center'});
     };
     const choose = () => {
-      let pool = window.DISHGAL_RECIPES.filter(r => {
+      const pool = window.DISHGAL_RECIPES.filter(r => {
         const minutes = (r.total_minutes ?? r.prep_minutes + r.cook_minutes);
+        const tags = r.tags || [];
         return (!state.time || minutes <= Number(state.time)) &&
           (!state.collection || r.collection === state.collection) &&
-          (!state.tag || (r.tags || []).includes(state.tag));
+          (!state.tag || tags.includes(state.tag) || (state.tag === 'vegetarian' && tags.includes('vegan')));
       });
-      if (!pool.length) pool = window.DISHGAL_RECIPES.filter(r => !state.time || (r.total_minutes ?? r.prep_minutes + r.cook_minutes) <= Number(state.time));
-      if (!pool.length) pool = window.DISHGAL_RECIPES;
+      if (!pool.length) {
+        const target = decider.querySelector('[data-decider-result]');
+        target.innerHTML = '<div class="empty-state is-visible" role="status"><h3>No recipes match these choices</h3><p>Adjust your cook time, collection, or preference above and try again. To clear a filter, select its highlighted option again.</p></div>';
+        target.scrollIntoView({behavior:'smooth', block:'center'});
+        return;
+      }
       show(pool[Math.floor(Math.random() * pool.length)]);
     };
     decider.querySelector('[data-decide]')?.addEventListener('click', choose);
