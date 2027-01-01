@@ -588,7 +588,13 @@ def recipe_shop(recipe) -> str:
         recipe.get("title", ""), recipe.get("dek", ""), recipe.get("collection", ""),
         " ".join(recipe.get("tags", [])), " ".join(recipe.get("ingredients", [])),
     ]).lower()
-    if recipe.get("slug") == "norwegian-krumkake-crisp-cardamom-wafer-cones":
+    if recipe.get("slug") == "quick-hoppin-john-black-eyed-peas-smoked-ham-rice":
+        products = [
+            ("3 quart stainless steel heavy bottom saucepan", "Heavy 3- to 4-quart saucepan", "Use a broad base to brown the smoked ham and enough room to simmer the peas without crowding."),
+            ("2 quart stainless steel saucepan tight fitting lid", "2-quart saucepan with a tight lid", "A snug lid holds steam so the rice cooks evenly and stays fluffy."),
+            ("stainless steel fine mesh strainer rice 6 inch", "Fine-mesh strainer", "Rinse the long-grain rice without losing grains through a wide colander."),
+        ]
+    elif recipe.get("slug") == "norwegian-krumkake-crisp-cardamom-wafer-cones":
         products = [
             ("Norwegian krumkake iron cone roller", "Krumkake iron", "Choose shallow patterned plates made to press a thin wafer. A deep waffle iron won’t make the same shell."),
             ("wooden Norwegian krumkake cone roller", "Wooden krumkake cone roller", "A handled cone helps roll the hot wafer quickly; check if one already comes with your iron."),
@@ -2473,6 +2479,12 @@ def build_recipe_index():
 
 
 CURATED_RECIPE_CLUSTERS = {
+    "quick-hoppin-john-black-eyed-peas-smoked-ham-rice": {
+        "slugs": ["ghanaian-red-red-black-eyed-pea-stew-fried-plantains", "instant-pot-brazilian-style-feijoada-collards-farofa"],
+        "eyebrow": "Bean dinners by time and serving style",
+        "title": "Choose brothy peas over rice, tomato stew, or a full bean platter",
+        "copy": "For a quick dinner, simmer canned black-eyed peas and spoon them over separately cooked rice. For plantains instead of rice, turn black-eyed peas into Ghanaian red red with tomato and chile. For a longer pressure-cooker project, make Brazilian-style feijoada with black beans, collards and farofa.",
+    },
     "norwegian-krumkake-crisp-cardamom-wafer-cones": {
         "slugs": ["norwegian-kvaefjordkake-vanilla-cream-almond-meringue", "norwegian-skolebrod-cardamom-custard-coconut"],
         "eyebrow": "Norwegian desserts by equipment and timing",
@@ -2504,10 +2516,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Fasolada starts with canned beans and makes a forgiving reheatable lunch. If you have raw shrimp instead, use the same tomatoes-and-olive-oil pantry starting point for saganaki, but reduce the sauce before adding seafood and serve it right away.",
     },
     "instant-pot-brazilian-style-feijoada-collards-farofa": {
-        "slugs": ["brazilian-seafood-moqueca-shrimp-fish-coconut-milk"],
+        "slugs": ["brazilian-seafood-moqueca-shrimp-fish-coconut-milk", "quick-hoppin-john-black-eyed-peas-smoked-ham-rice"],
         "eyebrow": "Brazilian dinner planning",
         "title": "Choose a make-ahead bean platter or a last-minute fish stew",
-        "copy": "Feijoada makes sense when you can cook the beans ahead and finish collards and farofa near serving time. For a shorter Brazilian dinner, use the stovetop and choose moqueca: start the rice early, then poach the seafood only when everyone is ready to eat.",
+        "copy": "Feijoada makes sense when you can cook the beans ahead and finish collards and farofa near serving time. For a shorter Brazilian dinner, use the stovetop and choose moqueca: start the rice early, then poach the seafood only when everyone is ready to eat. For a faster meal built around canned black-eyed peas rather than pressure-cooked black beans, make Hoppin’ John and cook the rice separately.",
     },
     "ghanaian-kelewele-ginger-chile-fried-plantains": {
         "slugs": ["ghanaian-red-red-black-eyed-pea-stew-fried-plantains", "instant-pot-ghanaian-style-chicken-peanut-stew-sweet-potatoes"],
@@ -3518,10 +3530,10 @@ CURATED_RECIPE_CLUSTERS = {
         "copy": "Compare fresh-poached çılbır, hot protein pancakes, farmer-cheese syrniki, a vegetable-packed frittata, freezer-ready burritos and no-cook chia cups by total time, cost, storage and morning effort.",
     },
     "ghanaian-red-red-black-eyed-pea-stew-fried-plantains": {
-        "slugs": ["nigerian-party-jollof-rice-fried-chicken-coleslaw", "ghanaian-kelewele-ginger-chile-fried-plantains"],
+        "slugs": ["nigerian-party-jollof-rice-fried-chicken-coleslaw", "ghanaian-kelewele-ginger-chile-fried-plantains", "quick-hoppin-john-black-eyed-peas-smoked-ham-rice"],
         "eyebrow": "West African tomato-and-chile meals by structure",
         "title": "Compare creamy Ghanaian red red with smoky Nigerian party jollof",
-        "copy": "Choose Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains, or Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken; compare primary starch, protein, heat source, texture, active work and make-ahead strategy. For a stand-alone snack, fry bite-size plantain pieces with ginger and chile rather than salting plain slices for the stew.",
+        "copy": "Choose Ghanaian red red for a budget plant-based black-eyed pea stew with fried ripe plantains, or Nigerian party jollof for a celebratory tomato-pepper rice platter with fried chicken; compare primary starch, protein, heat source, texture, active work and make-ahead strategy. For a stand-alone snack, fry bite-size plantain pieces with ginger and chile rather than salting plain slices for the stew. For another way to use black-eyed peas, make Southern Hoppin’ John: simmer them with smoked ham and serve over rice rather than frying plantains.",
     },
     "nigerian-party-jollof-rice-fried-chicken-coleslaw": {
         "slugs": ["ghanaian-red-red-black-eyed-pea-stew-fried-plantains"],
