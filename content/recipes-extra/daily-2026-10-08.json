@@ -44,7 +44,7 @@
       {"name": "Soften the mild chiles", "text": "Toast the guajillo and ancho chiles in a dry skillet over medium heat for 20 seconds per side without blackening. Cover them with hot water for 15 minutes, then drain. This version keeps the shared pot mild; reserve hot chile for the table."},
       {"name": "Brown the beef", "text": "Season beef with 1 1/2 teaspoons salt and pepper. Select Sauté High on a 6-quart electric pressure cooker, add 1 tablespoon oil and brown the beef in three uncrowded batches for about 3 minutes per side. Transfer each batch to a clean plate."},
       {"name": "Blend the chile broth", "text": "Blend the softened chiles, quartered onion, garlic, vinegar, oregano, cumin, cinnamon and 2 cups broth until completely smooth. For a silkier consommé, press the mixture through a fine-mesh strainer."},
-      {"name": "Deglaze and layer", "text": "Pour the remaining 1 cup broth into the hot cooker and scrape until the heating plate is completely smooth. Return the beef and its juices, add bay leaves, then pour the thin chile-broth mixture over the meat. Do not add tortillas or stir any settled solids against the base."},
+      {"name": "Deglaze and layer", "text": "Pour the remaining 1 cup broth into the hot inner pot and scrape up any browned bits from its bottom. Return the beef and its juices, add bay leaves, then pour the thin chile-broth mixture over the meat. Do not add tortillas or stir any settled solids against the bottom of the inner pot."},
       {"name": "Pressure-cook and release", "text": "Lock the lid and cook on High Pressure for 45 minutes; allow about 15 minutes to reach pressure. Let pressure release naturally for 20 minutes, then vent the remainder in short controlled pulses. Open only after the float valve drops."},
       {"name": "Verify tenderness and shred", "text": "Check several beef pieces: they must be at least 145°F with a 3-minute rest, but chuck is properly shreddable closer to 195–205°F. If still firm, pressure-cook 8 minutes more with a 10-minute natural release. Discard bay leaves, shred the tender beef and season the broth with the remaining 1/2 teaspoon salt as needed."},
       {"name": "Separate the consommé", "text": "Skim excess fat into a shallow bowl, reserving 2 tablespoons for crisping. Ladle 1 1/2 cups broth into small dipping bowls and moisten the shredded beef with enough remaining broth to keep it juicy."},
@@ -127,7 +127,7 @@
     "instructions": [
       {"name": "Rinse and soak the rice", "text": "Rinse basmati in several changes of cool water until nearly clear. Soak in fresh water for 20 minutes, then drain in a fine-mesh strainer for 10 minutes so the pressure-cooker liquid ratio remains accurate."},
       {"name": "Brown the onion", "text": "Select Sauté Normal on a 6-quart electric pressure cooker. Heat 1 tablespoon ghee and cook the onion with 1/4 teaspoon salt for 10 to 12 minutes until deeply golden. Transfer half to a plate for garnish."},
-      {"name": "Bloom and deglaze", "text": "Add remaining ghee, cinnamon, cardamom, cloves and bay leaf for 30 seconds. Stir in ginger, garlic, ground cumin, coriander and turmeric for 20 seconds. Immediately pour in 1 cup broth and scrape until the heating plate is completely smooth."},
+      {"name": "Bloom and deglaze", "text": "Add remaining ghee, cinnamon, cardamom, cloves and bay leaf for 30 seconds. Stir in ginger, garlic, ground cumin, coriander and turmeric for 20 seconds. Immediately pour 1 cup broth into the inner pot and scrape up any browned bits from its bottom."},
       {"name": "Layer without compacting", "text": "Add cauliflower, carrot and green beans in an even layer. Scatter drained rice over the vegetables without pressing, sprinkle with 1/2 teaspoon salt and pour the remaining 1 cup broth evenly over the rice. Do not stir after layering."},
       {"name": "Pressure-cook and release", "text": "Lock the lid and cook on High Pressure for 5 minutes; allow about 10 minutes to reach pressure. Let pressure release naturally for 10 minutes, then vent any remainder in short controlled pulses. Open only after the float valve drops."},
       {"name": "Steam the peas", "text": "Scatter frozen peas over the rice, replace the lid without pressure and rest 5 minutes. Remove the whole spices as you find them, then gently fluff from the edges with a fork, folding in half the cilantro, half the mint and lemon juice."},
@@ -148,7 +148,7 @@
     "notes": [
       "Total time includes the rice soak and drain, onion browning, about 10 minutes to pressurize, the 5-minute cycle, a 10-minute natural release and a 5-minute covered pea rest.",
       "Rice expands and can foam. Keep the cooker at or below the one-half line, follow the exact model manual and never double this recipe in a 6-quart cooker.",
-      "Use the full 2 cups thin broth and scrape the base completely clean before layering. Do not stir the rice down onto the heating plate.",
+      "Use the full 2 cups thin broth and scrape the bottom of the inner pot clean before layering. Do not stir the rice down onto the bottom of the inner pot.",
       "Refrigerate cooked rice promptly; reheating does not correct toxins that can form when rice is held warm for too long."
     ],
     "faqs": [

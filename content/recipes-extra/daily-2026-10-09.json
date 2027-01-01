@@ -42,7 +42,7 @@
     "instructions": [
       {"name": "Season and brown the chicken", "text": "Pat chicken very dry and season with 1 teaspoon salt and the pepper. Select Sauté High on a 6-quart electric pressure cooker. Cook bacon until crisp, 5 to 6 minutes, then transfer it to a plate. Brown chicken skin-side down in two batches, 5 minutes per batch, using a little oil only if the pot is dry. Transfer chicken to a clean plate."},
       {"name": "Brown the vegetables", "text": "Pour off all but 1 tablespoon fat. Add mushrooms and pearl onions and cook 5 minutes until spotted brown. Transfer them to the bacon plate so they keep their shape during the pressure cycle."},
-      {"name": "Build a clean thin base", "text": "Add carrot and garlic and cook 1 minute. Stir in tomato paste for 30 seconds, then pour in wine. Scrape every browned bit from the heating plate and simmer 3 minutes. Add 1 cup broth, thyme, bay leaf and remaining 1/2 teaspoon salt; scrape once more until the base is completely smooth."},
+      {"name": "Build a clean thin base", "text": "Add carrot and garlic and cook 1 minute. Stir in tomato paste for 30 seconds, then pour the wine into the inner pot. Scrape up the browned bits from the bottom of the pot and simmer 3 minutes. Add 1 cup broth, thyme, bay leaf and remaining 1/2 teaspoon salt; scrape the bottom of the inner pot once more."},
       {"name": "Layer and pressure-cook", "text": "Set the chicken in the thin liquid, skin-side up, without stirring tomato solids underneath it. Lock the lid and cook on High Pressure for 10 minutes; allow about 12 minutes to reach pressure."},
       {"name": "Release in two stages", "text": "Let pressure release naturally for 10 minutes. Then vent the remainder in short controlled pulses, keeping hands and face away from steam. Open only after the float valve drops."},
       {"name": "Verify chicken and finish vegetables", "text": "Check the thickest part of several thighs without touching bone; each must reach 165°F. Transfer chicken to a clean platter. Discard the bay leaf, stir mushrooms, onions and bacon into the pot, and simmer on Sauté Normal for 5 to 7 minutes until the onions are tender."},
@@ -68,7 +68,7 @@
     ],
     "faqs": [
       {"q": "Does all the alcohol cook out?", "a": "No method guarantees zero alcohol. The wine simmers before pressure and cooks again in the sauce, but use the broth-and-vinegar swap when complete avoidance matters."},
-      {"q": "Why is the sauce thickened after pressure cooking?", "a": "Flour and other starches can settle on the heating plate and trigger a burn warning. Keeping the pressure liquid thin is safer and gives better control over the final consistency."},
+      {"q": "Why is the sauce thickened after pressure cooking?", "a": "Flour and other starches can settle on the bottom of the inner pot and trigger a burn warning. Keeping the pressure liquid thin is safer and gives better control over the final consistency."},
       {"q": "Can I make coq au vin ahead?", "a": "Yes. Chill it promptly, then lift off any firm surface fat and reheat gently to 165°F. The flavor deepens overnight and the sauce can be loosened with broth."}
     ],
     "pantry": ["dry red wine", "chicken broth", "tomato paste", "dried thyme", "bay leaf", "all-purpose flour"],
@@ -115,7 +115,7 @@
     ],
     "instructions": [
       {"name": "Soften the aromatics", "text": "Select Sauté Normal on a 6-quart electric pressure cooker. Heat oil, then cook onion, carrots and celery with 1/2 teaspoon salt for 5 minutes. Add garlic, smoked paprika and thyme and stir for 30 seconds."},
-      {"name": "Deglaze completely", "text": "Pour in 1 cup broth and scrape until the heating plate is perfectly smooth. Cancel Sauté. Add remaining 3 cups broth, potatoes and 4 cups corn; stir only to distribute in the thin liquid."},
+      {"name": "Deglaze completely", "text": "Pour 1 cup broth into the inner pot and scrape up any browned bits from its bottom. Cancel Sauté. Add remaining 3 cups broth, potatoes and 4 cups corn; stir only to distribute in the thin liquid."},
       {"name": "Pressure-cook", "text": "Lock the lid and cook on High Pressure for 5 minutes; allow about 12 minutes to reach pressure. Keep the pot below the two-thirds line and do not reduce the four cups of thin broth."},
       {"name": "Use a controlled quick release", "text": "Wait 5 minutes after the cycle, then vent in short controlled pulses. If starchy steam sputters, close the valve, wait 2 minutes and continue more slowly. Open only after the float valve drops."},
       {"name": "Blend for natural body", "text": "Scoop 3 cups soup into a heat-safe blender, vent the lid and blend in small pulses, or use an immersion blender directly in the pot for 8 to 10 short pulses. Leave plenty of potato and corn intact."},

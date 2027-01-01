@@ -42,7 +42,7 @@
     "instructions": [
       {"name": "Mix and rest the dough", "text": "Whisk flour, baking powder and 1/2 teaspoon salt. Cut in cold butter until pea-size crumbs form, stir in 1/3 cup milk, and knead just until smooth. Cover and rest 20 minutes while the chicken cooks."},
       {"name": "Brown the chicken", "text": "Season chicken with 1 teaspoon salt and pepper. Select Sauté High on a 6-quart electric pressure cooker, add oil and brown chicken in two batches for about 3 minutes per side. Transfer to a clean plate."},
-      {"name": "Build a thin, clean base", "text": "Reduce Sauté to Normal. Cook onion, celery and carrots for 4 minutes; add garlic and thyme for 30 seconds. Pour in 1 cup broth and scrape until the heating plate is completely smooth. Add the remaining 3 cups broth and bay leaf, then return chicken without adding milk or cream."},
+      {"name": "Build a thin, clean base", "text": "Reduce Sauté to Normal. Cook onion, celery and carrots for 4 minutes; add garlic and thyme for 30 seconds. Pour 1 cup broth into the inner pot and scrape up any browned bits from its bottom. Add the remaining 3 cups broth and bay leaf, then return chicken without adding milk or cream."},
       {"name": "Pressure-cook and release", "text": "Lock the lid and cook on High Pressure for 8 minutes; allow about 12 minutes to reach pressure. Let pressure release naturally for 10 minutes, then vent the remainder in short controlled pulses. Open only after the float valve drops."},
       {"name": "Verify and shred", "text": "Check several thigh pieces in the thickest part for at least 165°F. Transfer chicken to a clean board, shred it and discard the bay leaf. If any piece is below 165°F, return it to the simmering broth until it reaches the safe temperature."},
       {"name": "Roll and cut flat dumplings", "text": "On a lightly floured surface roll dough about 1/8 inch thick and cut into 1-by-2-inch strips. Select Sauté Low and bring the broth to a gentle simmer. Drop in dumplings one at a time, stirring carefully so they do not clump."},
@@ -67,7 +67,7 @@
       "Keep the pot below the maximum-fill line and do not double this recipe in a 6-quart cooker."
     ],
     "faqs": [
-      {"q": "Why are the dumplings cooked after pressure releases?", "a": "Thin flour strips need only a gentle simmer. Adding them afterward prevents them from dissolving or sticking to the heating plate during pressure cooking."},
+      {"q": "Why are the dumplings cooked after pressure releases?", "a": "Thin flour strips need only a gentle simmer. Adding them afterward prevents them from dissolving or sticking to the bottom of the inner pot during pressure cooking."},
       {"q": "How do I know flat dumplings are done?", "a": "Cut the thickest strip: it should be tender and opaque throughout, without a chalky or gummy flour center."},
       {"q": "Can I use chicken breasts?", "a": "Yes. Use breasts of similar thickness, keep the 8-minute cycle, and check every piece for 165°F before shredding so lean meat is not overcooked."}
     ],
@@ -113,7 +113,7 @@
     ],
     "instructions": [
       {"name": "Sweat the aromatics", "text": "Select Sauté Normal on a 6-quart electric pressure cooker. Melt butter and cook onion 5 minutes until soft. Add garlic, cumin and annatto for 30 seconds without browning."},
-      {"name": "Deglaze and layer", "text": "Pour in 1 cup broth and scrape until the heating plate is completely smooth. Add remaining broth, potatoes and 1 teaspoon salt. Stir once and keep the contents below the maximum-fill line; do not add milk or cheese before pressure."},
+      {"name": "Deglaze and layer", "text": "Pour 1 cup broth into the inner pot and scrape up any browned bits from its bottom. Add remaining broth, potatoes and 1 teaspoon salt. Stir once and keep the contents below the maximum-fill line; do not add milk or cheese before pressure."},
       {"name": "Pressure-cook", "text": "Lock the lid and cook on High Pressure for 7 minutes; allow about 12 minutes to reach pressure. Use a controlled quick release in short pulses, pausing immediately if starchy liquid sputters. Open only after the float valve drops."},
       {"name": "Create the creamy body", "text": "Mash roughly one-third of the potatoes against the pot wall, leaving the rest chunky. Select Sauté Low and stir often across the base for 2 to 3 minutes."},
       {"name": "Add dairy safely", "text": "Stir in milk and 6 ounces queso fresco. Heat gently, stirring, until the soup reaches 165°F and the cheese softens; do not boil hard. Add up to the remaining 1/4 teaspoon salt after tasting the cheese."},

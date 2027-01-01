@@ -40,8 +40,8 @@
     "instructions": [
       {"name": "Soak the beans", "text": "Cover the beans with at least 3 inches of cool water and soak 8 to 12 hours. Drain, rinse and discard the soaking water; do not count it as the cooker liquid."},
       {"name": "Soften the vegetables", "text": "Select Sauté Normal on a 6-quart electric pressure cooker. Add oil, onion and green pepper and cook for 5 minutes. Stir in garlic for 30 seconds."},
-      {"name": "Deglaze to a clean base", "text": "Pour in 1 cup broth and scrape the heating plate until completely smooth. Cancel Sauté, then add the remaining 4 cups broth, soaked beans, paprika, mint, bay leaf, 1 teaspoon salt and black pepper."},
-      {"name": "Float the tomato seasonings", "text": "Whisk tomato paste, red pepper paste if using, sugar and 1/2 cup of the liquid from the pot in a small bowl. Spoon the mixture over the beans and do not stir it down onto the heating plate."},
+      {"name": "Deglaze to a clean base", "text": "Pour 1 cup broth into the inner pot and scrape up any browned bits from its bottom. Cancel Sauté, then add the remaining 4 cups broth, soaked beans, paprika, mint, bay leaf, 1 teaspoon salt and black pepper."},
+      {"name": "Float the tomato seasonings", "text": "Whisk tomato paste, red pepper paste if using, sugar and 1/2 cup of the liquid from the pot in a small bowl. Spoon the mixture over the beans and do not stir it down onto the bottom of the inner pot."},
       {"name": "Pressure-cook below half full", "text": "Confirm beans and liquid remain below the cooker's half-full line because beans foam and expand. Lock the lid and cook on High Pressure for 25 minutes; allow about 15 minutes for the cooker to reach pressure."},
       {"name": "Release naturally, then vent", "text": "Let pressure release naturally for 20 minutes. Vent any remainder in short controlled pulses, keeping hands and face away from steam. If foam or liquid sputters, close the valve, wait 2 minutes and resume slowly. Open only after the float valve drops."},
       {"name": "Check and finish the beans", "text": "Discard the bay leaf and taste several beans; they should be creamy through with no chalky center. If firm, simmer on Sauté with the lid off for 5 to 10 minutes, adding hot water as needed. Stir in lemon juice and the remaining 1/2 teaspoon salt."},
@@ -109,7 +109,7 @@
     ],
     "instructions": [
       {"name": "Season and brown the lamb", "text": "Pat the lamb dry and season with 1 teaspoon salt. Select Sauté High on a 6-quart electric pressure cooker, heat the oil and brown the lamb in three uncrowded batches, about 3 minutes per batch. Transfer each batch to a clean plate."},
-      {"name": "Deglaze completely", "text": "Pour in 1 cup broth and scrape every browned bit from the heating plate. Cancel Sauté and add the remaining 1/2 cup broth."},
+      {"name": "Deglaze completely", "text": "Pour 1 cup broth into the inner pot and scrape up the browned bits from its bottom. Cancel Sauté and add the remaining 1/2 cup broth."},
       {"name": "Layer lamb and cabbage", "text": "Arrange half the cabbage above the thin broth, followed by half the lamb, half the peppercorns and one bay leaf. Repeat the layers with the remaining cabbage, lamb, peppercorns and bay leaf. Do not pack the cabbage tightly or stir it down onto the base."},
       {"name": "Pressure-cook", "text": "Check that the contents remain below the two-thirds line. Lock the lid and cook on High Pressure for 20 minutes; allow about 15 minutes for the cooker to reach pressure."},
       {"name": "Cook the potatoes separately", "text": "While the cooker runs, cover the potatoes with cool water in a saucepan and add 1/2 teaspoon salt. Bring to a boil, then simmer 15 to 18 minutes until a knife slides in easily. Drain and toss with butter and parsley."},

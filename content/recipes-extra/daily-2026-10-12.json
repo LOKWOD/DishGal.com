@@ -39,8 +39,8 @@
     "instructions": [
       {"name": "Season the chicken", "text": "Pat the chicken dry, toss with lemon juice and 1/2 teaspoon salt, and let stand while the onions cook."},
       {"name": "Build the onion base", "text": "Select Sauté Normal on a 6-quart electric pressure cooker. Melt the butter, add onions and cook 10 minutes, stirring often, until very soft and lightly golden. Add garlic and ginger for 30 seconds."},
-      {"name": "Deglaze completely", "text": "Pour in the broth and scrape the heating plate until no browned or sticky spots remain. Cancel Sauté. Stir mild berbere, paprika, cardamom, cinnamon and the remaining 1/2 teaspoon salt into the thin broth."},
-      {"name": "Layer without scorching", "text": "Nestle chicken in one layer. Whisk tomato paste with 1/2 cup liquid from the pot, spoon it over the chicken and do not stir it down onto the heating plate."},
+      {"name": "Deglaze completely", "text": "Pour the broth into the inner pot and scrape up any browned or sticky spots from its bottom. Cancel Sauté. Stir mild berbere, paprika, cardamom, cinnamon and the remaining 1/2 teaspoon salt into the thin broth."},
+      {"name": "Layer without scorching", "text": "Nestle chicken in one layer. Whisk tomato paste with 1/2 cup liquid from the pot, spoon it over the chicken and do not stir it down onto the bottom of the inner pot."},
       {"name": "Pressure-cook", "text": "Confirm the contents are below the model's maximum-fill line. Lock the lid and cook on High Pressure for 10 minutes; allow about 12 to 15 minutes to reach pressure."},
       {"name": "Release in stages", "text": "Let pressure release naturally for 10 minutes, then vent the remainder in short controlled pulses. If liquid sputters, close the valve, wait 2 minutes and resume slowly. Open only after the float valve drops."},
       {"name": "Verify and finish", "text": "Check several chicken pieces beside but not touching bone; each must reach 165°F. Transfer chicken briefly if needed, select Sauté and simmer sauce 5 to 8 minutes until it coats a spoon. Add the hard-cooked eggs and chicken and heat through."},
@@ -48,7 +48,7 @@
     ],
     "why_it_works": [
       "Long sautéing concentrates the onions before pressure cooking, creating body without flour or a risky cornstarch thickener.",
-      "A fully scraped base and 1 1/2 cups of thin broth support steam production; diluted tomato paste stays above the heating plate.",
+      "A clean inner-pot bottom and 1 1/2 cups of thin broth support steam production; diluted tomato paste stays above the bottom of the inner pot.",
       "The timed natural release protects the sauce from violent boiling while bone-in chicken stays succulent."
     ],
     "swaps": [
@@ -109,7 +109,7 @@
     "instructions": [
       {"name": "Brown the sausage", "text": "Select Sauté Normal on a 6-quart electric pressure cooker. Heat oil, brown the chouriço coins for 3 minutes and transfer them to a plate, leaving the flavored oil behind."},
       {"name": "Soften aromatics", "text": "Add onion and cook 4 minutes. Stir in garlic for 30 seconds."},
-      {"name": "Deglaze and load", "text": "Pour in 1 cup broth and scrape the heating plate completely smooth. Cancel Sauté, add remaining broth, potatoes, bay leaf, salt and pepper, and stir. Keep all contents below the maximum-fill line."},
+      {"name": "Deglaze and load", "text": "Pour 1 cup broth into the inner pot and scrape up any browned bits from its bottom. Cancel Sauté, add remaining broth, potatoes, bay leaf, salt and pepper, and stir. Keep all contents below the maximum-fill line."},
       {"name": "Pressure-cook", "text": "Lock the lid and cook on High Pressure for 5 minutes; allow about 10 to 12 minutes to reach pressure."},
       {"name": "Release carefully", "text": "Let pressure release naturally for 10 minutes, then vent any remainder in controlled pulses. If starchy liquid sputters, close the valve, wait 2 minutes and try again. Open only after the float valve drops."},
       {"name": "Create the creamy broth", "text": "Discard the bay leaf. Mash roughly half the potatoes directly in the pot, leaving some chunks, or blend two cups of soup and return it. Do not blend the sausage."},

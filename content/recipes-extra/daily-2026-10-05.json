@@ -47,7 +47,7 @@
       {"name": "Season and dry the oxtail", "text": "Pat the oxtail very dry and season all over with 1 1/2 teaspoons salt and the black pepper. Wash hands and sanitize the board, knife and sink area after handling the raw beef."},
       {"name": "Brown in small batches", "text": "Select Sauté on High on a 6-quart electric pressure cooker. Add 1 tablespoon oil and brown half the oxtail for 6 to 8 minutes, turning to color several sides. Transfer to a clean plate and repeat with the remaining oil and oxtail."},
       {"name": "Build the aromatic base", "text": "Reduce Sauté to Normal. Add onion and scallion whites and cook 4 minutes. Stir in garlic, ginger, allspice, thyme and tomato paste for 45 seconds. Pour in 1 cup broth and scrape the base until completely smooth, then add the remaining broth, Worcestershire, soy sauce and brown sugar."},
-      {"name": "Layer for pressure", "text": "Return the oxtail and its juices and stir once. Scatter carrots around the meat, then spoon the diced tomatoes over the top without stirring them against the heating plate. Confirm that the contents remain below the cooker's maximum-fill line."},
+      {"name": "Layer for pressure", "text": "Return the oxtail and its juices and stir once. Scatter carrots around the meat, then spoon the diced tomatoes over the top without stirring them against the bottom of the inner pot. Confirm that the contents remain below the cooker's maximum-fill line."},
       {"name": "Pressure-cook and release", "text": "Lock the lid and cook on High Pressure for 45 minutes; allow about 15 minutes to reach pressure. Let pressure release naturally for 20 minutes, then vent any remainder in short controlled pulses. Open only after the float valve drops, keeping hands and face clear of steam."},
       {"name": "Verify tenderness and defat", "text": "Check several pieces: beef is safe at 145°F followed by a 3-minute rest, but oxtail should also pull readily from the bone and commonly reaches 195 to 205°F when tender. If firm, repressurize for 8 minutes with a 10-minute natural release. Spoon excess surface fat into a heatproof container; never pour it down the drain."},
       {"name": "Finish the beans and gravy", "text": "Stir in butter beans and select Sauté Low for 6 to 8 minutes, until hot. Add lime juice, scallion greens and the remaining 1/2 teaspoon salt to taste. For a tighter gravy, stir in the cornstarch slurry and simmer 1 minute."},
@@ -131,7 +131,7 @@
       {"name": "Balance and serve", "text": "Stir in lime juice, remaining 1/2 teaspoon salt and honey only if the tomatoes taste sharp. Ladle over rice, scatter with peanuts and offer cayenne or hot sauce at the table so the shared stew remains gentle."}
     ],
     "why_it_works": [
-      "Broth reaches the heating plate first and peanut butter waits until after pressure, preventing thick nut paste from triggering a burn warning.",
+      "Broth reaches the bottom of the inner pot first and peanut butter waits until after pressure, preventing thick nut paste from triggering a burn warning.",
       "Large sweet-potato chunks finish tender in the same short cycle that cooks bite-size chicken thigh pieces safely.",
       "Tempering peanut butter with hot broth creates a smooth emulsion instead of oily clumps."
     ],
